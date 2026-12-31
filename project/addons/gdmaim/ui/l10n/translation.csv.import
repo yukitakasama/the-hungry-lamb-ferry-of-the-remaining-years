@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://mtrda3d3er0n"
+
+[deps]
+
+files=["res://addons/gdmaim/ui/l10n/translation.en.translation", "res://addons/gdmaim/ui/l10n/translation.zh_CN.translation"]
+
+source_file="res://addons/gdmaim/ui/l10n/translation.csv"
+dest_files=["res://addons/gdmaim/ui/l10n/translation.en.translation", "res://addons/gdmaim/ui/l10n/translation.zh_CN.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

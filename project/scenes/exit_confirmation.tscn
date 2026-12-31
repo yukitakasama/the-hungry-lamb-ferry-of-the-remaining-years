@@ -1,0 +1,81 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/exit_confirmation.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/ui/exit_confirmation/smallwindow_b_bg.png" id="2_bg"]
+[ext_resource type="Texture2D" path="res://assets/ui/exit_confirmation/smallwindow_button_sure_normal.png" id="3_sure_n"]
+[ext_resource type="Texture2D" path="res://assets/ui/exit_confirmation/smallwindow_button_sure_click.png" id="4_sure_p"]
+[ext_resource type="Texture2D" path="res://assets/ui/exit_confirmation/smallwindow_button_cancel_normal.png" id="5_cancel_n"]
+[ext_resource type="Texture2D" path="res://assets/ui/exit_confirmation/smallwindow_button_cancel_click.png" id="6_cancel_p"]
+[ext_resource type="Texture2D" path="res://assets/ui/exit_confirmation/smallwindow_text.png" id="7_text"]
+
+[node name="ExitConfirmation" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+script = ExtResource("1_script")
+
+[node name="Background" type="TextureRect" parent="."]
+texture_filter = 2
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_bg")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Text" type="TextureRect" parent="."]
+unique_name_in_owner = true
+texture_filter = 2
+layout_mode = 0
+offset_left = 784.0
+offset_top = 423.0
+offset_right = 1086.0
+offset_bottom = 466.0
+mouse_filter = 2
+texture = ExtResource("7_text")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="ConfirmButton" type="TextureButton" parent="."]
+unique_name_in_owner = true
+texture_filter = 2
+layout_mode = 0
+offset_left = 628.0
+offset_top = 540.0
+offset_right = 926.0
+offset_bottom = 608.0
+focus_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("3_sure_n")
+texture_pressed = ExtResource("4_sure_p")
+texture_hover = ExtResource("3_sure_n")
+texture_focused = ExtResource("3_sure_n")
+ignore_texture_size = true
+stretch_mode = 0
+tooltip_text = "确认"
+
+[node name="CancelButton" type="TextureButton" parent="."]
+unique_name_in_owner = true
+texture_filter = 2
+layout_mode = 0
+offset_left = 966.0
+offset_top = 540.0
+offset_right = 1264.0
+offset_bottom = 608.0
+focus_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("5_cancel_n")
+texture_pressed = ExtResource("6_cancel_p")
+texture_hover = ExtResource("5_cancel_n")
+texture_focused = ExtResource("5_cancel_n")
+ignore_texture_size = true
+stretch_mode = 0
+tooltip_text = "取消"

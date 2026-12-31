@@ -1,0 +1,411 @@
+[gd_scene load_steps=26 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/story_screen.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/ui/story/dialog/dialog_bg.png" id="2_dialog_bg"]
+[ext_resource type="Texture2D" path="res://assets/ui/story/dialog/dialog_waitingicon.png" id="3_waiting"]
+[ext_resource type="FontFile" path="res://assets/ui/settings/fonts/source_han_serif_sc_semibold.otf" id="4_font_message"]
+[ext_resource type="Texture2D" path="res://assets/ui/story/dialog/dialog_menu_button_flowchart_normal.png" id="5_flowchart"]
+[ext_resource type="Texture2D" path="res://assets/ui/story/dialog/dialog_menu_button_load_normal.png" id="6_load"]
+[ext_resource type="Texture2D" path="res://assets/ui/story/dialog/dialog_menu_button_save_normal.png" id="7_save"]
+[ext_resource type="Texture2D" path="res://assets/ui/story/dialog/dialog_menu_button_automode_normal.png" id="8_auto"]
+[ext_resource type="Texture2D" path="res://assets/ui/story/dialog/dialog_menu_button_skipmode_normal.png" id="9_skip"]
+[ext_resource type="Texture2D" path="res://assets/ui/story/dialog/dialog_menu_button_history_normal.png" id="10_history"]
+[ext_resource type="Texture2D" path="res://assets/ui/story/dialog/dialog_menu_button_sys_normal.png" id="11_sys"]
+[ext_resource type="Texture2D" path="res://assets/ui/story/dialog/dialog_menu_button_closemenu_normal.png" id="12_close"]
+[ext_resource type="Texture2D" path="res://assets/ui/story/dialog/dialog_menu_button_flowchart_click.png" id="13_flowchart_click"]
+[ext_resource type="Texture2D" path="res://assets/ui/story/dialog/dialog_menu_button_load_click.png" id="14_load_click"]
+[ext_resource type="Texture2D" path="res://assets/ui/story/dialog/dialog_menu_button_save_click.png" id="15_save_click"]
+[ext_resource type="Texture2D" path="res://assets/ui/story/dialog/dialog_menu_button_automode_click.png" id="16_auto_click"]
+[ext_resource type="Texture2D" path="res://assets/ui/story/dialog/dialog_menu_button_skipmode_click.png" id="17_skip_click"]
+[ext_resource type="Texture2D" path="res://assets/ui/story/dialog/dialog_menu_button_history_click.png" id="18_history_click"]
+[ext_resource type="Texture2D" path="res://assets/ui/story/dialog/dialog_menu_button_sys_click.png" id="19_sys_click"]
+[ext_resource type="Texture2D" path="res://assets/ui/story/dialog/dialog_menu_button_closemenu_click.png" id="20_close_click"]
+[ext_resource type="Texture2D" path="res://assets/ui/story/dialog/dialog_menu_explaintext_bg.png" id="21_explain_bg"]
+[ext_resource type="PackedScene" path="res://scenes/prologue_intro.tscn" id="22_prologue_intro"]
+[ext_resource type="FontFile" path="res://assets/ui/story/fonts/source_han_serif_cn_bold.otf" id="23_font_speaker"]
+
+[sub_resource type="FontVariation" id="FontVariation_message"]
+base_font = ExtResource("4_font_message")
+spacing_glyph = 2
+
+[sub_resource type="FontVariation" id="FontVariation_speaker"]
+base_font = ExtResource("23_font_speaker")
+spacing_glyph = 2
+
+[node name="StoryScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_script")
+
+[node name="BlackBackground" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Background" type="TextureRect" parent="."]
+unique_name_in_owner = true
+texture_filter = 2
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="SpriteLayer" type="Control" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="LeftSprite" type="TextureRect" parent="SpriteLayer"]
+unique_name_in_owner = true
+visible = false
+texture_filter = 2
+layout_mode = 0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="RightSprite" type="TextureRect" parent="SpriteLayer"]
+unique_name_in_owner = true
+visible = false
+texture_filter = 2
+layout_mode = 0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CgLayer" type="TextureRect" parent="."]
+unique_name_in_owner = true
+visible = false
+texture_filter = 2
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="ItemCard" type="TextureRect" parent="."]
+unique_name_in_owner = true
+visible = false
+texture_filter = 2
+layout_mode = 0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SceneFade" type="ColorRect" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0)
+
+[node name="AdvanceArea" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Dialog" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="DialogBackground" type="TextureRect" parent="Dialog"]
+texture_filter = 2
+layout_mode = 0
+offset_left = 0.0
+offset_top = 652.0
+offset_right = 1920.0
+offset_bottom = 1080.0
+mouse_filter = 2
+texture = ExtResource("2_dialog_bg")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="SpeakerName" type="Label" parent="Dialog"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 201.1
+offset_top = 801.0
+offset_right = 1001.1
+offset_bottom = 852.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(1, 0.95, 0.86, 1)
+theme_override_fonts/font = SubResource("FontVariation_speaker")
+theme_override_font_sizes/font_size = 38
+text = ""
+vertical_alignment = 0
+
+[node name="MessageText" type="Label" parent="Dialog"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 201.1
+offset_top = 868.0
+offset_right = 1809.64
+offset_bottom = 996.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = SubResource("FontVariation_message")
+theme_override_font_sizes/font_size = 34
+text = ""
+autowrap_mode = 3
+clip_text = true
+vertical_alignment = 0
+
+[node name="WaitingIcon" type="TextureRect" parent="Dialog"]
+unique_name_in_owner = true
+visible = false
+texture_filter = 2
+layout_mode = 0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 29.4
+offset_bottom = 28.0
+mouse_filter = 2
+texture = ExtResource("3_waiting")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="MenuButtons" type="Control" parent="Dialog"]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 963.0
+offset_top = 994.5
+offset_right = 1601.0
+offset_bottom = 1051.5
+scale = Vector2(1.5, 1.5)
+mouse_filter = 2
+
+[node name="FlowchartButton" type="TextureButton" parent="Dialog/MenuButtons"]
+unique_name_in_owner = true
+texture_filter = 2
+layout_mode = 0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 64.0
+offset_bottom = 57.0
+focus_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("5_flowchart")
+texture_pressed = ExtResource("13_flowchart_click")
+texture_hover = ExtResource("5_flowchart")
+texture_disabled = ExtResource("5_flowchart")
+texture_focused = ExtResource("5_flowchart")
+ignore_texture_size = true
+stretch_mode = 0
+tooltip_text = "剧情导图"
+
+[node name="LoadButton" type="TextureButton" parent="Dialog/MenuButtons"]
+unique_name_in_owner = true
+texture_filter = 2
+layout_mode = 0
+offset_left = 82.0
+offset_top = 0.0
+offset_right = 146.0
+offset_bottom = 57.0
+focus_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("6_load")
+texture_pressed = ExtResource("14_load_click")
+texture_hover = ExtResource("6_load")
+texture_disabled = ExtResource("6_load")
+texture_focused = ExtResource("6_load")
+ignore_texture_size = true
+stretch_mode = 0
+tooltip_text = "读取存档"
+
+[node name="SaveButton" type="TextureButton" parent="Dialog/MenuButtons"]
+unique_name_in_owner = true
+texture_filter = 2
+layout_mode = 0
+offset_left = 164.0
+offset_top = 0.0
+offset_right = 228.0
+offset_bottom = 57.0
+focus_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("7_save")
+texture_pressed = ExtResource("15_save_click")
+texture_hover = ExtResource("7_save")
+texture_disabled = ExtResource("7_save")
+texture_focused = ExtResource("7_save")
+ignore_texture_size = true
+stretch_mode = 0
+tooltip_text = "保存进度"
+
+[node name="AutoButton" type="TextureButton" parent="Dialog/MenuButtons"]
+unique_name_in_owner = true
+texture_filter = 2
+layout_mode = 0
+offset_left = 246.0
+offset_top = 0.0
+offset_right = 310.0
+offset_bottom = 57.0
+focus_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("8_auto")
+texture_pressed = ExtResource("16_auto_click")
+texture_hover = ExtResource("8_auto")
+texture_disabled = ExtResource("8_auto")
+texture_focused = ExtResource("8_auto")
+ignore_texture_size = true
+stretch_mode = 0
+tooltip_text = "自动播放"
+
+[node name="SkipButton" type="TextureButton" parent="Dialog/MenuButtons"]
+unique_name_in_owner = true
+texture_filter = 2
+layout_mode = 0
+offset_left = 328.0
+offset_top = 0.0
+offset_right = 392.0
+offset_bottom = 57.0
+focus_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("9_skip")
+texture_pressed = ExtResource("17_skip_click")
+texture_hover = ExtResource("9_skip")
+texture_disabled = ExtResource("9_skip")
+texture_focused = ExtResource("9_skip")
+ignore_texture_size = true
+stretch_mode = 0
+tooltip_text = "快进"
+
+[node name="HistoryButton" type="TextureButton" parent="Dialog/MenuButtons"]
+unique_name_in_owner = true
+texture_filter = 2
+layout_mode = 0
+offset_left = 410.0
+offset_top = 0.0
+offset_right = 474.0
+offset_bottom = 57.0
+focus_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("10_history")
+texture_pressed = ExtResource("18_history_click")
+texture_hover = ExtResource("10_history")
+texture_disabled = ExtResource("10_history")
+texture_focused = ExtResource("10_history")
+ignore_texture_size = true
+stretch_mode = 0
+tooltip_text = "历史记录"
+
+[node name="SysButton" type="TextureButton" parent="Dialog/MenuButtons"]
+unique_name_in_owner = true
+texture_filter = 2
+layout_mode = 0
+offset_left = 492.0
+offset_top = 0.0
+offset_right = 556.0
+offset_bottom = 57.0
+focus_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("11_sys")
+texture_pressed = ExtResource("19_sys_click")
+texture_hover = ExtResource("11_sys")
+texture_disabled = ExtResource("11_sys")
+texture_focused = ExtResource("11_sys")
+ignore_texture_size = true
+stretch_mode = 0
+tooltip_text = "系统设置"
+
+[node name="CloseMenuButton" type="TextureButton" parent="Dialog/MenuButtons"]
+unique_name_in_owner = true
+texture_filter = 2
+layout_mode = 0
+offset_left = 574.0
+offset_top = 0.0
+offset_right = 638.0
+offset_bottom = 57.0
+focus_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("12_close")
+texture_pressed = ExtResource("20_close_click")
+texture_hover = ExtResource("12_close")
+texture_disabled = ExtResource("12_close")
+texture_focused = ExtResource("12_close")
+ignore_texture_size = true
+stretch_mode = 0
+tooltip_text = "隐藏界面"
+
+[node name="ExplainImage" type="TextureRect" parent="Dialog"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 760.0
+offset_top = 905.0
+offset_right = 1159.0
+offset_bottom = 974.0
+mouse_filter = 2
+texture_filter = 2
+texture = ExtResource("21_explain_bg")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="ExplainText" type="Label" parent="Dialog/ExplainImage"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.85)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 29
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PanelLayer" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="IntroLayer" parent="." instance=ExtResource("22_prologue_intro")]
+unique_name_in_owner = true

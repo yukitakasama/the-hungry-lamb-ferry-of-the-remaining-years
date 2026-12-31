@@ -1,0 +1,149 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/story_save_slot.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/ui/story/panels/saveload/sl_data_bg.png" id="2_card"]
+[ext_resource type="Texture2D" path="res://assets/ui/story/panels/saveload/sl_data_sub_nodata.png" id="3_nodata"]
+[ext_resource type="Texture2D" path="res://assets/ui/story/panels/saveload/sl_data_sub_number_bg.png" id="4_number_bg"]
+[ext_resource type="Texture2D" path="res://assets/ui/story/panels/saveload/sl_data_sub_load.png" id="5_load"]
+[ext_resource type="FontFile" path="res://assets/ui/story/fonts/source_han_serif_cn_regular.otf" id="6_regular"]
+[ext_resource type="FontFile" path="res://assets/ui/story/fonts/source_han_serif_cn_bold.otf" id="7_bold"]
+
+[node name="StorySaveSlot" type="TextureButton"]
+custom_minimum_size = Vector2(432, 896)
+offset_right = 432.0
+offset_bottom = 896.0
+focus_mode = 2
+texture_filter = 2
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("2_card")
+texture_pressed = ExtResource("2_card")
+texture_hover = ExtResource("2_card")
+texture_focused = ExtResource("2_card")
+ignore_texture_size = true
+stretch_mode = 0
+script = ExtResource("1_script")
+
+[node name="NoDataOverlay" type="TextureRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture_filter = 2
+texture = ExtResource("3_nodata")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Content" type="Control" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Preview" type="TextureRect" parent="Content"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 79.6
+offset_top = 89.6
+offset_right = 379.6
+offset_bottom = 258.5
+mouse_filter = 2
+texture_filter = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="TitleLabel" type="Label" parent="Content"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 79.6
+offset_top = 269.2
+offset_right = 258.56
+offset_bottom = 316.13
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.08, 0.07, 0.06, 1)
+theme_override_fonts/font = ExtResource("7_bold")
+theme_override_font_sizes/font_size = 24
+text = "良·序章"
+vertical_alignment = 1
+clip_text = true
+
+[node name="DateLabel" type="Label" parent="Content"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 100.0
+offset_top = 5.0
+offset_right = 300.0
+offset_bottom = 27.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.897, 0.861, 0.785, 1)
+theme_override_fonts/font = ExtResource("6_regular")
+theme_override_font_sizes/font_size = 16
+text = "2026/12/30 00:00:00"
+vertical_alignment = 1
+clip_text = true
+
+[node name="ExcerptLabel" type="Label" parent="Content"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 107.9
+offset_top = 322.2
+offset_right = 379.6
+offset_bottom = 801.3
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.06, 0.055, 0.05, 1)
+theme_override_fonts/font = ExtResource("6_regular")
+theme_override_font_sizes/font_size = 20
+text = "内容"
+autowrap_mode = 3
+clip_text = true
+
+[node name="NumberBadge" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 54.3
+offset_top = 36.5
+offset_right = 135.3
+offset_bottom = 75.5
+mouse_filter = 2
+texture_filter = 2
+texture = ExtResource("4_number_bg")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="NumberLabel" type="Label" parent="NumberBadge"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -5.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.897, 0.861, 0.785, 1)
+theme_override_fonts/font = ExtResource("6_regular")
+theme_override_font_sizes/font_size = 21
+text = "No.00"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ActionBadge" type="TextureRect" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 0
+offset_left = 245.0
+offset_top = 812.0
+offset_right = 416.0
+offset_bottom = 865.0
+mouse_filter = 2
+texture_filter = 2
+texture = ExtResource("5_load")
+expand_mode = 1
+stretch_mode = 0

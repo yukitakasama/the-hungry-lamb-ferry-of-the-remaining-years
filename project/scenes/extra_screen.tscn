@@ -1,0 +1,278 @@
+[gd_scene load_steps=19 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/extra_screen.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/ui/extra/extra_reference.png" id="2_reference"]
+[ext_resource type="Texture2D" path="res://assets/ui/extra/extra_title_music.png" id="3_music_title"]
+[ext_resource type="Texture2D" path="res://assets/ui/extra/extra_button_allbg_click.png" id="4_allbg_click"]
+[ext_resource type="Texture2D" path="res://assets/ui/extra/extra_button_back_click.png" id="5_back_click"]
+[ext_resource type="Texture2D" path="res://assets/ui/extra/extra_button_gallery_click.png" id="6_gallery_click"]
+[ext_resource type="Texture2D" path="res://assets/ui/extra/extra_button_music_click.png" id="7_music_click"]
+[ext_resource type="Texture2D" path="res://assets/ui/extra/extra_data_music_button_click.png" id="8_music_row_click"]
+[ext_resource type="Texture2D" path="res://assets/ui/extra/extra_button_back_normal.png" id="9_back_normal"]
+[ext_resource type="Texture2D" path="res://assets/ui/extra/extra_button_gallery_normal.png" id="10_gallery_normal"]
+[ext_resource type="Texture2D" path="res://assets/ui/extra/extra_data_music_button_normal.png" id="11_music_row_normal"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gallery_item1"]
+atlas = ExtResource("2_reference")
+region = Rect2(80, 322, 344, 226)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gallery_item2"]
+atlas = ExtResource("2_reference")
+region = Rect2(523, 322, 344, 226)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_allbg"]
+atlas = ExtResource("2_reference")
+region = Rect2(747, 463, 84, 67)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_music_switch"]
+atlas = ExtResource("2_reference")
+region = Rect2(1519, 923, 201, 73)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_back"]
+atlas = ExtResource("2_reference")
+region = Rect2(1719, 923, 201, 73)
+
+[node name="ExtraScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+script = ExtResource("1_script")
+
+[node name="Background" type="TextureRect" parent="."]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("2_reference")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="GalleryView" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="GalleryItem1Button" type="TextureButton" parent="GalleryView"]
+unique_name_in_owner = true
+texture_filter = 1
+layout_mode = 0
+offset_left = 80.0
+offset_top = 322.0
+offset_right = 424.0
+offset_bottom = 548.0
+focus_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = SubResource("AtlasTexture_gallery_item1")
+texture_pressed = SubResource("AtlasTexture_gallery_item1")
+texture_hover = SubResource("AtlasTexture_gallery_item1")
+texture_focused = SubResource("AtlasTexture_gallery_item1")
+ignore_texture_size = true
+stretch_mode = 0
+tooltip_text = "回想 1"
+
+[node name="GalleryItem2Button" type="TextureButton" parent="GalleryView"]
+unique_name_in_owner = true
+texture_filter = 1
+layout_mode = 0
+offset_left = 523.0
+offset_top = 322.0
+offset_right = 867.0
+offset_bottom = 548.0
+focus_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = SubResource("AtlasTexture_gallery_item2")
+texture_pressed = SubResource("AtlasTexture_gallery_item2")
+texture_hover = SubResource("AtlasTexture_gallery_item2")
+texture_focused = SubResource("AtlasTexture_gallery_item2")
+ignore_texture_size = true
+stretch_mode = 0
+tooltip_text = "回想 2"
+
+[node name="AllGalleryButton" type="TextureButton" parent="GalleryView"]
+unique_name_in_owner = true
+texture_filter = 1
+layout_mode = 0
+offset_left = 747.0
+offset_top = 463.0
+offset_right = 831.0
+offset_bottom = 530.0
+focus_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = SubResource("AtlasTexture_allbg")
+texture_pressed = ExtResource("4_allbg_click")
+texture_hover = SubResource("AtlasTexture_allbg")
+texture_focused = SubResource("AtlasTexture_allbg")
+ignore_texture_size = true
+stretch_mode = 0
+tooltip_text = "全部回想"
+
+[node name="MusicSwitchButton" type="TextureButton" parent="GalleryView"]
+unique_name_in_owner = true
+texture_filter = 1
+layout_mode = 0
+offset_left = 1519.0
+offset_top = 923.0
+offset_right = 1720.0
+offset_bottom = 996.0
+focus_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = SubResource("AtlasTexture_music_switch")
+texture_pressed = ExtResource("7_music_click")
+texture_hover = SubResource("AtlasTexture_music_switch")
+texture_focused = SubResource("AtlasTexture_music_switch")
+ignore_texture_size = true
+stretch_mode = 0
+tooltip_text = "乐曲鉴赏"
+
+[node name="GalleryBackButton" type="TextureButton" parent="GalleryView"]
+unique_name_in_owner = true
+texture_filter = 1
+layout_mode = 0
+offset_left = 1719.0
+offset_top = 923.0
+offset_right = 1920.0
+offset_bottom = 996.0
+focus_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = SubResource("AtlasTexture_back")
+texture_pressed = ExtResource("5_back_click")
+texture_hover = SubResource("AtlasTexture_back")
+texture_focused = SubResource("AtlasTexture_back")
+ignore_texture_size = true
+stretch_mode = 0
+tooltip_text = "返回"
+
+[node name="MusicView" type="Control" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Backdrop" type="ColorRect" parent="MusicView"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="MusicTitle" type="TextureRect" parent="MusicView"]
+texture_filter = 1
+layout_mode = 0
+offset_top = 56.0
+offset_right = 475.0
+offset_bottom = 197.0
+mouse_filter = 2
+texture = ExtResource("3_music_title")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="MusicRow1Button" type="TextureButton" parent="MusicView"]
+unique_name_in_owner = true
+texture_filter = 1
+layout_mode = 0
+offset_left = 80.0
+offset_top = 322.0
+offset_right = 712.0
+offset_bottom = 423.0
+focus_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("11_music_row_normal")
+texture_pressed = ExtResource("8_music_row_click")
+texture_hover = ExtResource("11_music_row_normal")
+texture_focused = ExtResource("11_music_row_normal")
+ignore_texture_size = true
+stretch_mode = 0
+tooltip_text = "乐曲 1"
+
+[node name="MusicRow2Button" type="TextureButton" parent="MusicView"]
+unique_name_in_owner = true
+texture_filter = 1
+layout_mode = 0
+offset_left = 80.0
+offset_top = 447.0
+offset_right = 712.0
+offset_bottom = 548.0
+focus_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("11_music_row_normal")
+texture_pressed = ExtResource("8_music_row_click")
+texture_hover = ExtResource("11_music_row_normal")
+texture_focused = ExtResource("11_music_row_normal")
+ignore_texture_size = true
+stretch_mode = 0
+tooltip_text = "乐曲 2"
+
+[node name="MusicRow3Button" type="TextureButton" parent="MusicView"]
+unique_name_in_owner = true
+texture_filter = 1
+layout_mode = 0
+offset_left = 80.0
+offset_top = 572.0
+offset_right = 712.0
+offset_bottom = 673.0
+focus_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("11_music_row_normal")
+texture_pressed = ExtResource("8_music_row_click")
+texture_hover = ExtResource("11_music_row_normal")
+texture_focused = ExtResource("11_music_row_normal")
+ignore_texture_size = true
+stretch_mode = 0
+tooltip_text = "乐曲 3"
+
+[node name="GallerySwitchButton" type="TextureButton" parent="MusicView"]
+unique_name_in_owner = true
+texture_filter = 1
+layout_mode = 0
+offset_left = 1519.0
+offset_top = 923.0
+offset_right = 1720.0
+offset_bottom = 996.0
+focus_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("10_gallery_normal")
+texture_pressed = ExtResource("6_gallery_click")
+texture_hover = ExtResource("10_gallery_normal")
+texture_focused = ExtResource("10_gallery_normal")
+ignore_texture_size = true
+stretch_mode = 0
+tooltip_text = "CG鉴赏"
+
+[node name="MusicBackButton" type="TextureButton" parent="MusicView"]
+unique_name_in_owner = true
+texture_filter = 1
+layout_mode = 0
+offset_left = 1719.0
+offset_top = 923.0
+offset_right = 1920.0
+offset_bottom = 996.0
+focus_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("9_back_normal")
+texture_pressed = ExtResource("5_back_click")
+texture_hover = ExtResource("9_back_normal")
+texture_focused = ExtResource("9_back_normal")
+ignore_texture_size = true
+stretch_mode = 0
+tooltip_text = "返回"

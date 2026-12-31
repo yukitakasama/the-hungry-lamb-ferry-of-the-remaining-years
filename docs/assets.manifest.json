@@ -1,0 +1,3680 @@
+{
+  "schema_version": 1,
+  "project": "饿殍：余生渡",
+  "paths_are_relative_to": "repository root",
+  "license_scope": "素材与游戏剧情内容不在 MIT 许可范围内，不随仓库分发；本清单仅用于本地协作时定位与校验素材。",
+  "required_asset_count": 129,
+  "assets": [
+    {
+      "bytes": 1408158,
+      "sha256": "910edba025df926d1e1794b13f9a3fbc821370178924783164106f5e8bdd4d5c",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGB",
+      "path": "project/assets/ui/continue/continue_background_clean.png",
+      "kind": "image",
+      "category": "“继续旅途”界面素材",
+      "status": "required",
+      "purpose": "“继续旅途”界面背景",
+      "used_by": [
+        "project/scenes/continue_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 1361440,
+      "sha256": "2e02a70f0f6b549d0a7da37b37217de25a3170eefb549b8c42688be4507d3874",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGBA",
+      "path": "project/assets/ui/continue/continue_reference.png",
+      "kind": "image",
+      "category": "“继续旅途”界面素材",
+      "status": "required",
+      "purpose": "图 3 去黑边 1920×1080 还原参考底图（场景必需资源）",
+      "used_by": [
+        "project/scenes/continue_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 3346,
+      "sha256": "130ba0143b8b41c35177eeffea22914f30302edff44b48699855741ed5e59585",
+      "width": 84,
+      "height": 67,
+      "mode": "RGBA",
+      "path": "project/assets/ui/extra/extra_button_allbg_click.png",
+      "kind": "image",
+      "category": "“驻足回想”界面素材",
+      "status": "required",
+      "purpose": "“驻足回想”界面素材：extra_button_allbg_click.png",
+      "used_by": [
+        "project/scenes/extra_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 6787,
+      "sha256": "997124d03bdf5a6c7f58eb84d32a2a06eedee4f1b51db240cbe4f2debe54a982",
+      "width": 84,
+      "height": 67,
+      "mode": "RGBA",
+      "path": "project/assets/ui/extra/extra_button_allbg_confirm.png",
+      "kind": "image",
+      "category": "“驻足回想”界面素材",
+      "status": "required",
+      "purpose": "“驻足回想”界面素材：extra_button_allbg_confirm.png",
+      "used_by": [
+        "project/scenes/continue_screen.tscn",
+        "project/scripts/ui/continue_screen.gd",
+        "project/scripts/ui/story_saveload_panel.gd"
+      ]
+    },
+    {
+      "bytes": 2663,
+      "sha256": "011f1dc75862bf75208968853e14682e9bb2c7d29cd42acf47bc75336d2b6449",
+      "width": 84,
+      "height": 67,
+      "mode": "RGBA",
+      "path": "project/assets/ui/extra/extra_button_allbg_normal.png",
+      "kind": "image",
+      "category": "“驻足回想”界面素材",
+      "status": "required",
+      "purpose": "“驻足回想”界面素材：extra_button_allbg_normal.png",
+      "used_by": [
+        "project/scenes/continue_screen.tscn",
+        "project/scripts/ui/continue_screen.gd",
+        "project/scripts/ui/story_saveload_panel.gd"
+      ]
+    },
+    {
+      "bytes": 8079,
+      "sha256": "035cb0da931ad903601d0198267370b071ff45fcd45b0039d04c79696a276d06",
+      "width": 201,
+      "height": 73,
+      "mode": "RGBA",
+      "path": "project/assets/ui/extra/extra_button_back_click.png",
+      "kind": "image",
+      "category": "“驻足回想”界面素材",
+      "status": "required",
+      "purpose": "“驻足回想”界面素材：extra_button_back_click.png",
+      "used_by": [
+        "project/scenes/extra_screen.tscn",
+        "project/scenes/story_backlog_panel.tscn",
+        "project/scenes/story_plotmap_panel.tscn"
+      ]
+    },
+    {
+      "bytes": 6650,
+      "sha256": "23b05193dd491c670a030a9752ec0cf16aa4c5846c1f2b977e42e32d29687073",
+      "width": 201,
+      "height": 73,
+      "mode": "RGBA",
+      "path": "project/assets/ui/extra/extra_button_back_normal.png",
+      "kind": "image",
+      "category": "“驻足回想”界面素材",
+      "status": "required",
+      "purpose": "“驻足回想”界面素材：extra_button_back_normal.png",
+      "used_by": [
+        "project/scenes/extra_screen.tscn",
+        "project/scenes/story_backlog_panel.tscn",
+        "project/scenes/story_plotmap_panel.tscn"
+      ]
+    },
+    {
+      "bytes": 10326,
+      "sha256": "1f5ed79110fc54b20140ef2d760292ceb58f6051df5e55412f4e3b939ed88692",
+      "width": 201,
+      "height": 73,
+      "mode": "RGBA",
+      "path": "project/assets/ui/extra/extra_button_gallery_click.png",
+      "kind": "image",
+      "category": "“驻足回想”界面素材",
+      "status": "required",
+      "purpose": "“驻足回想”界面素材：extra_button_gallery_click.png",
+      "used_by": [
+        "project/scenes/extra_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 8826,
+      "sha256": "5153af3531ecfb9dcbff0e26e9dc9c8f70d11d32bc4bdd3a9b84c39df4d8c95a",
+      "width": 201,
+      "height": 73,
+      "mode": "RGBA",
+      "path": "project/assets/ui/extra/extra_button_gallery_normal.png",
+      "kind": "image",
+      "category": "“驻足回想”界面素材",
+      "status": "required",
+      "purpose": "“驻足回想”界面素材：extra_button_gallery_normal.png",
+      "used_by": [
+        "project/scenes/extra_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 10241,
+      "sha256": "eddb511d1a8d097d8b4b83c17356c3083f2b4944021e43dc8a949ae57ceaf0f5",
+      "width": 201,
+      "height": 73,
+      "mode": "RGBA",
+      "path": "project/assets/ui/extra/extra_button_music_click.png",
+      "kind": "image",
+      "category": "“驻足回想”界面素材",
+      "status": "required",
+      "purpose": "“驻足回想”界面素材：extra_button_music_click.png",
+      "used_by": [
+        "project/scenes/extra_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 8253,
+      "sha256": "3a6cbb81200b2c92579ff2fc81c613fbc5d034c6b77f7f8ca9cb784ac082bb02",
+      "width": 201,
+      "height": 73,
+      "mode": "RGBA",
+      "path": "project/assets/ui/extra/extra_button_music_normal.png",
+      "kind": "image",
+      "category": "“驻足回想”界面素材",
+      "status": "optional",
+      "purpose": "“驻足回想”界面素材：extra_button_music_normal.png"
+    },
+    {
+      "bytes": 7258,
+      "sha256": "dbd3606b21b1e1699ec4d077c96d9137541a1111f2320d716608bfea71fcf379",
+      "width": 344,
+      "height": 226,
+      "mode": "RGBA",
+      "path": "project/assets/ui/extra/extra_data_gallery_bg.png",
+      "kind": "image",
+      "category": "“驻足回想”界面素材",
+      "status": "optional",
+      "purpose": "“驻足回想”界面素材：extra_data_gallery_bg.png"
+    },
+    {
+      "bytes": 8356,
+      "sha256": "42090fae29517614a67825f34bea971f4a2cc193b5cae805d345ef27b1c2c7df",
+      "width": 344,
+      "height": 226,
+      "mode": "RGBA",
+      "path": "project/assets/ui/extra/extra_data_gallery_nodata.png",
+      "kind": "image",
+      "category": "“驻足回想”界面素材",
+      "status": "optional",
+      "purpose": "“驻足回想”界面素材：extra_data_gallery_nodata.png"
+    },
+    {
+      "bytes": 8225,
+      "sha256": "c2bd4639f6c2f06571dbcb39bdaef084e6fefc7a3f8c8d0c53420357959cfb0a",
+      "width": 632,
+      "height": 101,
+      "mode": "RGBA",
+      "path": "project/assets/ui/extra/extra_data_music_button_click.png",
+      "kind": "image",
+      "category": "“驻足回想”界面素材",
+      "status": "required",
+      "purpose": "“驻足回想”界面素材：extra_data_music_button_click.png",
+      "used_by": [
+        "project/scenes/extra_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 25089,
+      "sha256": "5f7a864dd7c5870a47c6270292cdd1379b46b07e2192331f058c748711a8c4ea",
+      "width": 632,
+      "height": 101,
+      "mode": "RGBA",
+      "path": "project/assets/ui/extra/extra_data_music_button_confirm.png",
+      "kind": "image",
+      "category": "“驻足回想”界面素材",
+      "status": "optional",
+      "purpose": "“驻足回想”界面素材：extra_data_music_button_confirm.png"
+    },
+    {
+      "bytes": 1910,
+      "sha256": "c699860f618391859ca9b33c07987682f071de8e7019afa65b67c28eca52c39f",
+      "width": 632,
+      "height": 101,
+      "mode": "RGBA",
+      "path": "project/assets/ui/extra/extra_data_music_button_nodata.png",
+      "kind": "image",
+      "category": "“驻足回想”界面素材",
+      "status": "optional",
+      "purpose": "“驻足回想”界面素材：extra_data_music_button_nodata.png"
+    },
+    {
+      "bytes": 8212,
+      "sha256": "6f76c6e2ef0c0ad51f86df9892eb2336f5d519693417f6e6170b0cb0c2fd62d6",
+      "width": 632,
+      "height": 101,
+      "mode": "RGBA",
+      "path": "project/assets/ui/extra/extra_data_music_button_normal.png",
+      "kind": "image",
+      "category": "“驻足回想”界面素材",
+      "status": "required",
+      "purpose": "“驻足回想”界面素材：extra_data_music_button_normal.png",
+      "used_by": [
+        "project/scenes/extra_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 2416302,
+      "sha256": "ba190f5d1028dbef1adfc55f43f97c5d7ed42789c7e1203b122b3f97b0e307c5",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGBA",
+      "path": "project/assets/ui/extra/extra_reference.png",
+      "kind": "image",
+      "category": "“驻足回想”界面素材",
+      "status": "required",
+      "purpose": "图 4 去黑边 1920×1080 还原参考底图（场景必需资源）",
+      "used_by": [
+        "project/scenes/extra_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 44763,
+      "sha256": "d071508ec4d299b5010f143cac7d7d95642d102cdd846fb4f7ab465c538fe997",
+      "width": 475,
+      "height": 141,
+      "mode": "RGBA",
+      "path": "project/assets/ui/extra/extra_title_gallery.png",
+      "kind": "image",
+      "category": "“驻足回想”界面素材",
+      "status": "optional",
+      "purpose": "“驻足回想”界面素材：extra_title_gallery.png"
+    },
+    {
+      "bytes": 44118,
+      "sha256": "36cc9d0ea981d8e4236aa797a236f6f0b2defdeb2f0a62ce4743c3d50fc3f7bb",
+      "width": 475,
+      "height": 141,
+      "mode": "RGBA",
+      "path": "project/assets/ui/extra/extra_title_music.png",
+      "kind": "image",
+      "category": "“驻足回想”界面素材",
+      "status": "required",
+      "purpose": "“驻足回想”界面素材：extra_title_music.png",
+      "used_by": [
+        "project/scenes/extra_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 19150892,
+      "sha256": "58cfef290e354fb401cc143b8f94a3dcf7b5424f6e3aa439bf006c220490ed88",
+      "sample_rate": 44100,
+      "channels": 2,
+      "bits": 16,
+      "duration_seconds": 108.565,
+      "path": "project/assets/ui/extra/music_1.wav",
+      "kind": "audio",
+      "category": "“驻足回想”界面素材",
+      "status": "required",
+      "purpose": "“驻足回想”乐曲鉴赏 BGM 1",
+      "used_by": [
+        "project/scripts/ui/extra_screen.gd"
+      ]
+    },
+    {
+      "bytes": 11362236,
+      "sha256": "b0af6045691631ac0cfc658284b6f1edff6cdf888ee1a1528f61654fc9ceb51d",
+      "sample_rate": 48000,
+      "channels": 2,
+      "bits": 16,
+      "duration_seconds": 59.178,
+      "path": "project/assets/ui/extra/music_2.wav",
+      "kind": "audio",
+      "category": "“驻足回想”界面素材",
+      "status": "required",
+      "purpose": "“驻足回想”乐曲鉴赏 BGM 2",
+      "used_by": [
+        "project/scripts/ui/extra_screen.gd"
+      ]
+    },
+    {
+      "bytes": 11354156,
+      "sha256": "981c810fe5a771351ed53beeb0a2231a84af1ec0961afa935257312ae5955c5e",
+      "sample_rate": 48000,
+      "channels": 2,
+      "bits": 16,
+      "duration_seconds": 59.136,
+      "path": "project/assets/ui/extra/music_3.wav",
+      "kind": "audio",
+      "category": "“驻足回想”界面素材",
+      "status": "required",
+      "purpose": "“驻足回想”乐曲鉴赏 BGM 3",
+      "used_by": [
+        "project/scripts/ui/extra_screen.gd"
+      ]
+    },
+    {
+      "bytes": 648,
+      "sha256": "cc41c8095c32bf9cf67e7ff8b8a1e2fdb89c8d69033a1d29ceb510295ec06a2b",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/plotmap/Background.png",
+      "kind": "image",
+      "category": "剧情导图面板素材",
+      "status": "optional",
+      "purpose": "剧情导图面板素材：Background.png"
+    },
+    {
+      "bytes": 216,
+      "sha256": "541967160b8d73ddc86b7e71ca812a744178c4d8a622b2e6073d1212de2417b2",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/plotmap/UIMask.png",
+      "kind": "image",
+      "category": "剧情导图面板素材",
+      "status": "optional",
+      "purpose": "剧情导图面板素材：UIMask.png"
+    },
+    {
+      "bytes": 1282425,
+      "sha256": "059947cd97ce666a612f8809932128df5c1ea3d2a044e1971de08b8ce3f6c53b",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/plotmap/flowchart_bg.png",
+      "kind": "image",
+      "category": "剧情导图面板素材",
+      "status": "required",
+      "purpose": "剧情导图面板素材：flowchart_bg.png",
+      "used_by": [
+        "project/scenes/story_plotmap_panel.tscn"
+      ]
+    },
+    {
+      "bytes": 29228,
+      "sha256": "cc76008bbf42dc1da4077aaf25dbcfab684fb6b3f3d3df6978853a6fbfccd543",
+      "width": 548,
+      "height": 132,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/plotmap/flowchart_data_bg_BE.png",
+      "kind": "image",
+      "category": "剧情导图面板素材",
+      "status": "required",
+      "purpose": "剧情导图面板素材：flowchart_data_bg_BE.png",
+      "used_by": [
+        "project/scripts/ui/story_plotmap_panel.gd"
+      ]
+    },
+    {
+      "bytes": 22472,
+      "sha256": "eb3273fc8f7ea6596a8feb2c02e4493bf94a9eada2bf4b70b825f3d894499393",
+      "width": 548,
+      "height": 132,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/plotmap/flowchart_data_bg_L.png",
+      "kind": "image",
+      "category": "剧情导图面板素材",
+      "status": "required",
+      "purpose": "剧情导图面板素材：flowchart_data_bg_L.png",
+      "used_by": [
+        "project/scripts/ui/story_plotmap_panel.gd"
+      ]
+    },
+    {
+      "bytes": 17778,
+      "sha256": "13f42de95a033baf34dfd575b0f44260682e8a132f36c3418f4543fc8a79b897",
+      "width": 548,
+      "height": 132,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/plotmap/flowchart_data_lock_bg.png",
+      "kind": "image",
+      "category": "剧情导图面板素材",
+      "status": "required",
+      "purpose": "剧情导图面板素材：flowchart_data_lock_bg.png",
+      "used_by": [
+        "project/scripts/ui/story_plotmap_panel.gd"
+      ]
+    },
+    {
+      "bytes": 3989,
+      "sha256": "2e176b52fec5b42db13a3a1b5932922686680dc13f8eec04076edd6ba2ba9d33",
+      "width": 548,
+      "height": 132,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/plotmap/flowchart_data_lock_text_bg.png",
+      "kind": "image",
+      "category": "剧情导图面板素材",
+      "status": "optional",
+      "purpose": "剧情导图面板素材：flowchart_data_lock_text_bg.png"
+    },
+    {
+      "bytes": 20576,
+      "sha256": "accb0a1d1e82fa819166c36afd17f9556a7e342737131a29756c1a430778dc76",
+      "width": 362,
+      "height": 114,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/plotmap/flowchart_data_title_E1.png",
+      "kind": "image",
+      "category": "剧情导图面板素材",
+      "status": "required",
+      "purpose": "剧情导图面板素材：flowchart_data_title_E1.png",
+      "used_by": [
+        "project/scripts/ui/story_plotmap_panel.gd"
+      ]
+    },
+    {
+      "bytes": 17117,
+      "sha256": "54159fe5e896bcff28efa2180ea408f666655f8a304d3e1fd27ad0953a8649f6",
+      "width": 362,
+      "height": 114,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/plotmap/flowchart_data_title_L0.png",
+      "kind": "image",
+      "category": "剧情导图面板素材",
+      "status": "required",
+      "purpose": "剧情导图面板素材：flowchart_data_title_L0.png",
+      "used_by": [
+        "project/scripts/ui/story_plotmap_panel.gd"
+      ]
+    },
+    {
+      "bytes": 17519,
+      "sha256": "f38d085cc0989b366eed36dae72e1cf84cbf6db6c1ccf894b5dcefc78c8a4bea",
+      "width": 362,
+      "height": 114,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/plotmap/flowchart_data_title_L1.png",
+      "kind": "image",
+      "category": "剧情导图面板素材",
+      "status": "required",
+      "purpose": "剧情导图面板素材：flowchart_data_title_L1.png",
+      "used_by": [
+        "project/scripts/ui/story_plotmap_panel.gd"
+      ]
+    },
+    {
+      "bytes": 21153,
+      "sha256": "bb27b1953178484e14846f47c7793b3a63ad4ffeac7195c2e57e89a3a44dbed2",
+      "width": 362,
+      "height": 114,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/plotmap/flowchart_data_title_L2.png",
+      "kind": "image",
+      "category": "剧情导图面板素材",
+      "status": "required",
+      "purpose": "剧情导图面板素材：flowchart_data_title_L2.png",
+      "used_by": [
+        "project/scripts/ui/story_plotmap_panel.gd"
+      ]
+    },
+    {
+      "bytes": 21347,
+      "sha256": "5fd5650e6d047de9dcf2f132f5e6301235243fd96ba1d55599b78d38d0938082",
+      "width": 362,
+      "height": 114,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/plotmap/flowchart_data_title_L3.png",
+      "kind": "image",
+      "category": "剧情导图面板素材",
+      "status": "required",
+      "purpose": "剧情导图面板素材：flowchart_data_title_L3.png",
+      "used_by": [
+        "project/scripts/ui/story_plotmap_panel.gd"
+      ]
+    },
+    {
+      "bytes": 12969,
+      "sha256": "f5e42e5fc4227963986292f82c8117714487e6e12f8aa01bb74dcedf2adf8b1a",
+      "width": 362,
+      "height": 114,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/plotmap/flowchart_data_title_S0.png",
+      "kind": "image",
+      "category": "剧情导图面板素材",
+      "status": "required",
+      "purpose": "剧情导图面板素材：flowchart_data_title_S0.png",
+      "used_by": [
+        "project/scripts/ui/story_plotmap_panel.gd"
+      ]
+    },
+    {
+      "bytes": 37983,
+      "sha256": "ff7e4aa651d34a8d62ca8c8ae096e7e0d5ce3c3b5ff6a71ee2fa93d4d9ebe203",
+      "width": 270,
+      "height": 287,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/plotmap/flowchart_title (2).png",
+      "kind": "image",
+      "category": "剧情导图面板素材",
+      "status": "optional",
+      "purpose": "剧情导图面板素材：flowchart_title (2).png"
+    },
+    {
+      "bytes": 38389,
+      "sha256": "02899cdfe047d1f8a599fc7efc01f814a1993c30aae69ef22ea034bf6e6bc1ef",
+      "width": 270,
+      "height": 287,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/plotmap/flowchart_title.png",
+      "kind": "image",
+      "category": "剧情导图面板素材",
+      "status": "required",
+      "purpose": "剧情导图面板素材：flowchart_title.png",
+      "used_by": [
+        "project/scenes/story_plotmap_panel.tscn"
+      ]
+    },
+    {
+      "bytes": 1878,
+      "sha256": "2aee40fd7e60da373330ead8c3bd913cc21e5f1976fcf7b34af2c2bc26e4c68f",
+      "width": 478,
+      "height": 41,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/plotmap/flowchart_unlockbg.png",
+      "kind": "image",
+      "category": "剧情导图面板素材",
+      "status": "required",
+      "purpose": "剧情导图面板素材：flowchart_unlockbg.png",
+      "used_by": [
+        "project/scripts/ui/story_plotmap_panel.gd"
+      ]
+    },
+    {
+      "bytes": 130,
+      "sha256": "a41fe4b27416dc5ba7a7a8800878cc0f5fe5757a90a5665b0f2d65bccbe22255",
+      "width": 733,
+      "height": 5,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/plotmap/plotmap_progressbar_bg.png",
+      "kind": "image",
+      "category": "剧情导图面板素材",
+      "status": "required",
+      "purpose": "剧情导图面板素材：plotmap_progressbar_bg.png",
+      "used_by": [
+        "project/scenes/story_plotmap_panel.tscn"
+      ]
+    },
+    {
+      "bytes": 1181,
+      "sha256": "c5ed3e3ddd331dd6f360cb6e809bb33ab661c030912503896d2395c166695a84",
+      "width": 48,
+      "height": 46,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/plotmap/plotmap_progressbar_button_normal.png",
+      "kind": "image",
+      "category": "剧情导图面板素材",
+      "status": "required",
+      "purpose": "剧情导图面板素材：plotmap_progressbar_button_normal.png",
+      "used_by": [
+        "project/scenes/story_plotmap_panel.tscn"
+      ]
+    },
+    {
+      "bytes": 181759,
+      "sha256": "f97a519b9dc73c942c1dbcf97cd7d354adaf6cc68d6ef391935251bd8e685929",
+      "path": "project/assets/ui/story/prologue/chapter.json",
+      "kind": "data",
+      "category": "剧情运行数据",
+      "status": "required",
+      "purpose": "序章运行数据：299 句剧情文本、镜头、素材引用与校验哈希（由 tools/build_prologue_vn_data.py 生成）",
+      "used_by": [
+        "project/scripts/ui/story_screen.gd"
+      ]
+    },
+    {
+      "bytes": 710,
+      "sha256": "ed8f09a99f1b67860351020af1d6eed114e3528039306006d730e29cc2343eaf",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/backlog/UISprite.png",
+      "kind": "image",
+      "category": "历史记录面板素材",
+      "status": "optional",
+      "purpose": "历史记录面板素材：UISprite.png"
+    },
+    {
+      "bytes": 2334,
+      "sha256": "30980797b8b2fa0d8d0dc24b825ad2db3137bfa0e7f04607d19f9f4da072fced",
+      "width": 49,
+      "height": 49,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/backlog/history_button_replayvoice_click.png",
+      "kind": "image",
+      "category": "历史记录面板素材",
+      "status": "optional",
+      "purpose": "历史记录面板素材：history_button_replayvoice_click.png"
+    },
+    {
+      "bytes": 2012,
+      "sha256": "46be9ef8551085578a58a3e5b4625e021914b51b8853e4d44f70b95dc89f3a56",
+      "width": 49,
+      "height": 49,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/backlog/history_button_replayvoice_normal.png",
+      "kind": "image",
+      "category": "历史记录面板素材",
+      "status": "optional",
+      "purpose": "历史记录面板素材：history_button_replayvoice_normal.png"
+    },
+    {
+      "bytes": 44898,
+      "sha256": "f065f98a4f5a83ae69e32667575824769da199233f5926b8c8c2d189d9b4a2f7",
+      "width": 276,
+      "height": 131,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/backlog/history_char_liang_sample.png",
+      "kind": "image",
+      "category": "历史记录面板素材",
+      "status": "optional",
+      "purpose": "历史记录示例条目素材（当前仅作为原版面板资源保留）"
+    },
+    {
+      "bytes": 149,
+      "sha256": "d8eef535838a84b9aefe3ed3eb42cc795236acedd645f8cb13b0ee200c36b417",
+      "width": 5,
+      "height": 733,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/backlog/history_progressbar_bg.png",
+      "kind": "image",
+      "category": "历史记录面板素材",
+      "status": "optional",
+      "purpose": "历史记录面板素材：history_progressbar_bg.png"
+    },
+    {
+      "bytes": 1791,
+      "sha256": "3c4ecc2ab1d840104d1e10dac8a9ba2705bdbb9bbb931a9e704ae89878f7e9cc",
+      "width": 46,
+      "height": 48,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/backlog/history_progressbar_button_click.png",
+      "kind": "image",
+      "category": "历史记录面板素材",
+      "status": "optional",
+      "purpose": "历史记录面板素材：history_progressbar_button_click.png"
+    },
+    {
+      "bytes": 1775,
+      "sha256": "d163a1675f82217c49a69b9685b86c0ed5439771e3a3c4be065ea494a868e36d",
+      "width": 46,
+      "height": 48,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/backlog/history_progressbar_button_normal.png",
+      "kind": "image",
+      "category": "历史记录面板素材",
+      "status": "optional",
+      "purpose": "历史记录面板素材：history_progressbar_button_normal.png"
+    },
+    {
+      "bytes": 39788,
+      "sha256": "d3bfd73cce5eb23f092ece5ad9289d3af41829659a5916a5ded693835e650444",
+      "width": 261,
+      "height": 287,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/backlog/history_title.png",
+      "kind": "image",
+      "category": "历史记录面板素材",
+      "status": "required",
+      "purpose": "历史记录面板素材：history_title.png",
+      "used_by": [
+        "project/scenes/story_backlog_panel.tscn"
+      ]
+    },
+    {
+      "bytes": 79,
+      "sha256": "38fb43fbd4b078237a94650903231de41f9ac8ed0c2550b3581cd41b6e9ff501",
+      "width": 8,
+      "height": 8,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/backlog/white.png",
+      "kind": "image",
+      "category": "历史记录面板素材",
+      "status": "optional",
+      "purpose": "历史记录面板素材：white.png"
+    },
+    {
+      "bytes": 423,
+      "sha256": "d8701ef3b59192b5b58da03fea8cbbd2672de817909c4157d676d16a32b4014c",
+      "width": 32,
+      "height": 32,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/saveload/ShiftArrow.png",
+      "kind": "image",
+      "category": "存读档面板素材",
+      "status": "optional",
+      "purpose": "存读档面板素材：ShiftArrow.png"
+    },
+    {
+      "bytes": 481,
+      "sha256": "d6a01f8d1ac23dade7d52d090cdc573d18837de0e62724740d27721edabbe9f1",
+      "width": 48,
+      "height": 32,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/saveload/ShiftArrow2.png",
+      "kind": "image",
+      "category": "存读档面板素材",
+      "status": "optional",
+      "purpose": "存读档面板素材：ShiftArrow2.png"
+    },
+    {
+      "bytes": 1145229,
+      "sha256": "ab6449d9edb6f2ed5cbaf16a4d771ffe96dfd0a4d7abc10019fad9313ef04221",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/saveload/sl_bg.png",
+      "kind": "image",
+      "category": "存读档面板素材",
+      "status": "required",
+      "purpose": "存读档面板素材：sl_bg.png",
+      "used_by": [
+        "project/scenes/story_saveload_panel.tscn"
+      ]
+    },
+    {
+      "bytes": 35774,
+      "sha256": "afb0ac9df771cce6d8fb71e484cea3ac33fe9cd643fb600a8056eee6fa6cf187",
+      "width": 432,
+      "height": 896,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/saveload/sl_data_bg.png",
+      "kind": "image",
+      "category": "存读档面板素材",
+      "status": "required",
+      "purpose": "存读档面板素材：sl_data_bg.png",
+      "used_by": [
+        "project/scenes/story_save_slot.tscn"
+      ]
+    },
+    {
+      "bytes": 3823,
+      "sha256": "22e9dd03f56bbe317be5b051abe46965f2717c30f455ad0498268b16080238dc",
+      "width": 171,
+      "height": 53,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/saveload/sl_data_sub_load.png",
+      "kind": "image",
+      "category": "存读档面板素材",
+      "status": "required",
+      "purpose": "存读档面板素材：sl_data_sub_load.png",
+      "used_by": [
+        "project/scenes/story_save_slot.tscn",
+        "project/scripts/ui/story_save_slot.gd"
+      ]
+    },
+    {
+      "bytes": 13975,
+      "sha256": "9fad2f1a20d0ed81dd31f8947b39bfa1c6dea8dd2399cde09a65ea2961b929a7",
+      "width": 432,
+      "height": 896,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/saveload/sl_data_sub_nodata.png",
+      "kind": "image",
+      "category": "存读档面板素材",
+      "status": "required",
+      "purpose": "存读档面板素材：sl_data_sub_nodata.png",
+      "used_by": [
+        "project/scenes/story_save_slot.tscn"
+      ]
+    },
+    {
+      "bytes": 461,
+      "sha256": "0ff1c72461b2137e982eea222ae109948dd35a43117416a98c6d0c3da8b497ef",
+      "width": 81,
+      "height": 39,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/saveload/sl_data_sub_number_bg.png",
+      "kind": "image",
+      "category": "存读档面板素材",
+      "status": "required",
+      "purpose": "存读档面板素材：sl_data_sub_number_bg.png",
+      "used_by": [
+        "project/scenes/story_save_slot.tscn"
+      ]
+    },
+    {
+      "bytes": 3841,
+      "sha256": "99d468561037e972996ca06249444a048b7d3c7e902262ec6454532d4a1aced4",
+      "width": 171,
+      "height": 53,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/saveload/sl_data_sub_overwrite.png",
+      "kind": "image",
+      "category": "存读档面板素材",
+      "status": "required",
+      "purpose": "存读档面板素材：sl_data_sub_overwrite.png",
+      "used_by": [
+        "project/scripts/ui/story_save_slot.gd"
+      ]
+    },
+    {
+      "bytes": 39038,
+      "sha256": "2cbbe08aaff8a84bfebf45d35821b8f94e4fed8fca92834461d43e45a9ac7616",
+      "width": 261,
+      "height": 287,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/saveload/sl_title_load.png",
+      "kind": "image",
+      "category": "存读档面板素材",
+      "status": "required",
+      "purpose": "存读档面板素材：sl_title_load.png",
+      "used_by": [
+        "project/scenes/story_saveload_panel.tscn"
+      ]
+    },
+    {
+      "bytes": 37729,
+      "sha256": "331a936aaa2fd0daa6897c3bf5429fd77c8c68a9b197b35a81ac8fd864991b72",
+      "width": 261,
+      "height": 287,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/panels/saveload/sl_title_save.png",
+      "kind": "image",
+      "category": "存读档面板素材",
+      "status": "required",
+      "purpose": "存读档面板素材：sl_title_save.png",
+      "used_by": [
+        "project/scenes/story_saveload_panel.tscn"
+      ]
+    },
+    {
+      "bytes": 5857052,
+      "sha256": "7aeadc89ef360fd53085a83a08c0062b08dae43d0b70c367c4170bf1f1f53696",
+      "path": "project/assets/ui/story/intro/MaShanZheng-Regular.ttf",
+      "kind": "font",
+      "category": "序章入场演出素材",
+      "status": "required",
+      "purpose": "序章题签字体（Ma Shan Zheng）",
+      "used_by": [
+        "project/scenes/prologue_intro.tscn"
+      ]
+    },
+    {
+      "bytes": 411452,
+      "sha256": "754f6dbdc3e2edafec7241ec0cd1542cd759276a59b479145409ddf0ff9bef97",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/intro/intro_character.jpg",
+      "kind": "image",
+      "category": "序章入场演出素材",
+      "status": "required",
+      "purpose": "序章入场斜切人物画幅底图",
+      "used_by": [
+        "project/scenes/prologue_intro.tscn"
+      ]
+    },
+    {
+      "bytes": 13153520,
+      "sha256": "04cd127eef790a7bf1b6320586cbd8282a520005f0fcde7296b6612c4c0a6468",
+      "path": "project/assets/ui/story/fonts/source_han_serif_cn_bold.otf",
+      "kind": "font",
+      "category": "序章对白字体",
+      "status": "required",
+      "purpose": "序章角色名/旁白加粗字体",
+      "used_by": [
+        "project/scenes/prologue_intro.tscn",
+        "project/scenes/story_save_slot.tscn",
+        "project/scenes/story_screen.tscn",
+        "project/scripts/ui/story_backlog_panel.gd"
+      ]
+    },
+    {
+      "bytes": 12790992,
+      "sha256": "ca08d3ce4f911aca21699931669238ad2bacfdc2974ed94164061d1cb74e3d04",
+      "path": "project/assets/ui/story/fonts/source_han_serif_cn_regular.otf",
+      "kind": "font",
+      "category": "序章对白字体",
+      "status": "required",
+      "purpose": "历史记录/面板正文字体",
+      "used_by": [
+        "project/scenes/story_backlog_panel.tscn",
+        "project/scenes/story_save_slot.tscn",
+        "project/scripts/ui/story_backlog_panel.gd"
+      ]
+    },
+    {
+      "bytes": 1183,
+      "sha256": "f1b13151a1a70fff76b5ed76841f280651733e7843408277b1b35e07e40b2690",
+      "width": 60,
+      "height": 34,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/dialog/AllowUp.png",
+      "kind": "image",
+      "category": "序章对白舞台素材",
+      "status": "optional",
+      "purpose": "序章对白舞台素材：AllowUp.png"
+    },
+    {
+      "bytes": 327,
+      "sha256": "6c54992f52dc8cce2c9eda13877078fe41d4eacb544a84aade4e437828264d54",
+      "width": 34,
+      "height": 20,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/dialog/Checkmark.png",
+      "kind": "image",
+      "category": "序章对白舞台素材",
+      "status": "optional",
+      "purpose": "序章对白舞台素材：Checkmark.png"
+    },
+    {
+      "bytes": 2525,
+      "sha256": "7afb27dc2fb47b4ec55c25dd12f8c97bc3157b9489e9eb4f69b9025c9c4710c0",
+      "width": 90,
+      "height": 40,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/dialog/SystemButtonSS.png",
+      "kind": "image",
+      "category": "序章对白舞台素材",
+      "status": "optional",
+      "purpose": "序章对白舞台素材：SystemButtonSS.png"
+    },
+    {
+      "bytes": 667771,
+      "sha256": "fed14d68a5c345ca933284ff8468cb45ccf2c4cc9efa68e5c06be1511cfcc4dd",
+      "width": 1920,
+      "height": 428,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/dialog/dialog_bg.png",
+      "kind": "image",
+      "category": "序章对白舞台素材",
+      "status": "required",
+      "purpose": "序章对白舞台素材：dialog_bg.png",
+      "used_by": [
+        "project/scenes/story_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 5037,
+      "sha256": "f9a498b062d69c29841c3644773a662e2b5f35116ebbf71230507564da6b73cb",
+      "width": 64,
+      "height": 57,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/dialog/dialog_menu_button_automode_click.png",
+      "kind": "image",
+      "category": "序章对白舞台素材",
+      "status": "required",
+      "purpose": "序章对白舞台素材：dialog_menu_button_automode_click.png",
+      "used_by": [
+        "project/scenes/story_screen.tscn",
+        "project/scripts/ui/story_screen.gd"
+      ]
+    },
+    {
+      "bytes": 5088,
+      "sha256": "c108024b4a3b3a0b847e92edf7710c62007e67e8e4d72e9ca7e6a4ceb301da53",
+      "width": 64,
+      "height": 57,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/dialog/dialog_menu_button_automode_confirm.png",
+      "kind": "image",
+      "category": "序章对白舞台素材",
+      "status": "required",
+      "purpose": "序章对白舞台素材：dialog_menu_button_automode_confirm.png",
+      "used_by": [
+        "project/scripts/ui/story_screen.gd"
+      ]
+    },
+    {
+      "bytes": 4947,
+      "sha256": "b5d9a9b1256b1a2cba9fc60aa20cfe8b12cdff4a74d01d7c1d068c8ffdd19878",
+      "width": 64,
+      "height": 57,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/dialog/dialog_menu_button_automode_normal.png",
+      "kind": "image",
+      "category": "序章对白舞台素材",
+      "status": "required",
+      "purpose": "序章对白舞台素材：dialog_menu_button_automode_normal.png",
+      "used_by": [
+        "project/scenes/story_screen.tscn",
+        "project/scripts/ui/story_screen.gd"
+      ]
+    },
+    {
+      "bytes": 5667,
+      "sha256": "80f3d5ca6b65cd6c5fbe3fa88c4b82407f52dcfeb4b1e298997c7ad8093f4754",
+      "width": 64,
+      "height": 57,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/dialog/dialog_menu_button_closemenu_click.png",
+      "kind": "image",
+      "category": "序章对白舞台素材",
+      "status": "required",
+      "purpose": "序章对白舞台素材：dialog_menu_button_closemenu_click.png",
+      "used_by": [
+        "project/scenes/story_screen.tscn",
+        "project/scripts/ui/story_screen.gd"
+      ]
+    },
+    {
+      "bytes": 5615,
+      "sha256": "c4bb4cbd897fa59261cb9190a780816f5689ed3a4af377779e47409e0093b6c9",
+      "width": 64,
+      "height": 56,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/dialog/dialog_menu_button_closemenu_confirm.png",
+      "kind": "image",
+      "category": "序章对白舞台素材",
+      "status": "required",
+      "purpose": "序章对白舞台素材：dialog_menu_button_closemenu_confirm.png",
+      "used_by": [
+        "project/scripts/ui/story_screen.gd"
+      ]
+    },
+    {
+      "bytes": 5431,
+      "sha256": "d01d85bee8eacb8e7650919930efb4429c6ae590f4b7e329805753cdfd6db92b",
+      "width": 64,
+      "height": 57,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/dialog/dialog_menu_button_closemenu_normal.png",
+      "kind": "image",
+      "category": "序章对白舞台素材",
+      "status": "required",
+      "purpose": "序章对白舞台素材：dialog_menu_button_closemenu_normal.png",
+      "used_by": [
+        "project/scenes/story_screen.tscn",
+        "project/scripts/ui/story_screen.gd"
+      ]
+    },
+    {
+      "bytes": 5413,
+      "sha256": "c1b83a8502e6272805521274e459ac7cd7df393c102ca8f3bf538abb3839f7cd",
+      "width": 64,
+      "height": 57,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/dialog/dialog_menu_button_flowchart_click.png",
+      "kind": "image",
+      "category": "序章对白舞台素材",
+      "status": "required",
+      "purpose": "序章对白舞台素材：dialog_menu_button_flowchart_click.png",
+      "used_by": [
+        "project/scenes/story_screen.tscn",
+        "project/scripts/ui/story_screen.gd"
+      ]
+    },
+    {
+      "bytes": 5332,
+      "sha256": "66d51877ef6fd7bcf76a2635a9a264cc7841905b3419ace39e8a2515aea7ba16",
+      "width": 64,
+      "height": 57,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/dialog/dialog_menu_button_flowchart_confirm.png",
+      "kind": "image",
+      "category": "序章对白舞台素材",
+      "status": "required",
+      "purpose": "序章对白舞台素材：dialog_menu_button_flowchart_confirm.png",
+      "used_by": [
+        "project/scripts/ui/story_screen.gd"
+      ]
+    },
+    {
+      "bytes": 5282,
+      "sha256": "eb25ec3d078f7ae5444f514f634394bf7c88ace54f8febb8b701372ce9d0ea38",
+      "width": 64,
+      "height": 57,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/dialog/dialog_menu_button_flowchart_normal.png",
+      "kind": "image",
+      "category": "序章对白舞台素材",
+      "status": "required",
+      "purpose": "序章对白舞台素材：dialog_menu_button_flowchart_normal.png",
+      "used_by": [
+        "project/scenes/story_screen.tscn",
+        "project/scripts/ui/story_screen.gd"
+      ]
+    },
+    {
+      "bytes": 4878,
+      "sha256": "ab1fc790a0a1db7f033a36485266624a4603c960c5e6d9b832a58b1a78bd6199",
+      "width": 64,
+      "height": 57,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/dialog/dialog_menu_button_history_click.png",
+      "kind": "image",
+      "category": "序章对白舞台素材",
+      "status": "required",
+      "purpose": "序章对白舞台素材：dialog_menu_button_history_click.png",
+      "used_by": [
+        "project/scenes/story_screen.tscn",
+        "project/scripts/ui/story_screen.gd"
+      ]
+    },
+    {
+      "bytes": 4923,
+      "sha256": "73d5f319b5a4b0f7e1f0c643fe640681fc83a77a2c813111712245c8f5c14325",
+      "width": 64,
+      "height": 57,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/dialog/dialog_menu_button_history_confirm.png",
+      "kind": "image",
+      "category": "序章对白舞台素材",
+      "status": "required",
+      "purpose": "序章对白舞台素材：dialog_menu_button_history_confirm.png",
+      "used_by": [
+        "project/scripts/ui/story_screen.gd"
+      ]
+    },
+    {
+      "bytes": 4739,
+      "sha256": "70542bff66205bf7ccce176c15ea38ef3a92d2869b5053e2495a8769f8789dd6",
+      "width": 64,
+      "height": 57,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/dialog/dialog_menu_button_history_normal.png",
+      "kind": "image",
+      "category": "序章对白舞台素材",
+      "status": "required",
+      "purpose": "序章对白舞台素材：dialog_menu_button_history_normal.png",
+      "used_by": [
+        "project/scenes/story_screen.tscn",
+        "project/scripts/ui/story_screen.gd"
+      ]
+    },
+    {
+      "bytes": 5458,
+      "sha256": "b8ba5a537e353e470fe167347657b7137fd50425df00be75aeb33d25f6c58e97",
+      "width": 64,
+      "height": 57,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/dialog/dialog_menu_button_load_click.png",
+      "kind": "image",
+      "category": "序章对白舞台素材",
+      "status": "required",
+      "purpose": "序章对白舞台素材：dialog_menu_button_load_click.png",
+      "used_by": [
+        "project/scenes/story_screen.tscn",
+        "project/scripts/ui/story_screen.gd"
+      ]
+    },
+    {
+      "bytes": 5269,
+      "sha256": "f5c87466028a629077a48f8122b9ebdc38b80f3eb54517d1fb21dd657b8b4622",
+      "width": 64,
+      "height": 57,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/dialog/dialog_menu_button_load_confirm.png",
+      "kind": "image",
+      "category": "序章对白舞台素材",
+      "status": "required",
+      "purpose": "序章对白舞台素材：dialog_menu_button_load_confirm.png",
+      "used_by": [
+        "project/scripts/ui/story_screen.gd"
+      ]
+    },
+    {
+      "bytes": 5264,
+      "sha256": "778fadf987a92db4541b8807f384cddf3f1c38007fdfa3f2ea80e11626f5d43f",
+      "width": 64,
+      "height": 57,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/dialog/dialog_menu_button_load_normal.png",
+      "kind": "image",
+      "category": "序章对白舞台素材",
+      "status": "required",
+      "purpose": "序章对白舞台素材：dialog_menu_button_load_normal.png",
+      "used_by": [
+        "project/scenes/story_screen.tscn",
+        "project/scripts/ui/story_screen.gd"
+      ]
+    },
+    {
+      "bytes": 5531,
+      "sha256": "a1b5e8b8afc9b94dc6c079432b5f8f2ede4f343e3778b2bb92a6d8104914c6db",
+      "width": 64,
+      "height": 57,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/dialog/dialog_menu_button_save_click.png",
+      "kind": "image",
+      "category": "序章对白舞台素材",
+      "status": "required",
+      "purpose": "序章对白舞台素材：dialog_menu_button_save_click.png",
+      "used_by": [
+        "project/scenes/story_screen.tscn",
+        "project/scripts/ui/story_screen.gd"
+      ]
+    },
+    {
+      "bytes": 5367,
+      "sha256": "2c438d17f066d661d7a25c75093dbae1693d5d88c0379600f2c3656d9bf427cc",
+      "width": 64,
+      "height": 57,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/dialog/dialog_menu_button_save_confirm.png",
+      "kind": "image",
+      "category": "序章对白舞台素材",
+      "status": "required",
+      "purpose": "序章对白舞台素材：dialog_menu_button_save_confirm.png",
+      "used_by": [
+        "project/scripts/ui/story_screen.gd"
+      ]
+    },
+    {
+      "bytes": 5307,
+      "sha256": "f351a9a5a9873e1559941d1ddf361472737a27ce977cc99804bb9654c732ebb7",
+      "width": 64,
+      "height": 57,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/dialog/dialog_menu_button_save_normal.png",
+      "kind": "image",
+      "category": "序章对白舞台素材",
+      "status": "required",
+      "purpose": "序章对白舞台素材：dialog_menu_button_save_normal.png",
+      "used_by": [
+        "project/scenes/story_screen.tscn",
+        "project/scripts/ui/story_screen.gd"
+      ]
+    },
+    {
+      "bytes": 5358,
+      "sha256": "e25adfe5691fdf48fa2cfac248e6ca85bbbba9a42accd783cd04d1183500bc30",
+      "width": 64,
+      "height": 57,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/dialog/dialog_menu_button_skipmode_click.png",
+      "kind": "image",
+      "category": "序章对白舞台素材",
+      "status": "required",
+      "purpose": "序章对白舞台素材：dialog_menu_button_skipmode_click.png",
+      "used_by": [
+        "project/scenes/story_screen.tscn",
+        "project/scripts/ui/story_screen.gd"
+      ]
+    },
+    {
+      "bytes": 5343,
+      "sha256": "31599f36d287054e241b44e005e72b5004f5caf71ccacff25044f24c38e23999",
+      "width": 64,
+      "height": 57,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/dialog/dialog_menu_button_skipmode_confirm.png",
+      "kind": "image",
+      "category": "序章对白舞台素材",
+      "status": "required",
+      "purpose": "序章对白舞台素材：dialog_menu_button_skipmode_confirm.png",
+      "used_by": [
+        "project/scripts/ui/story_screen.gd"
+      ]
+    },
+    {
+      "bytes": 5155,
+      "sha256": "5790e24c03f52bcb4c9ff101ce47064e3682ab7474e54d80479eed603598836f",
+      "width": 64,
+      "height": 57,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/dialog/dialog_menu_button_skipmode_normal.png",
+      "kind": "image",
+      "category": "序章对白舞台素材",
+      "status": "required",
+      "purpose": "序章对白舞台素材：dialog_menu_button_skipmode_normal.png",
+      "used_by": [
+        "project/scenes/story_screen.tscn",
+        "project/scripts/ui/story_screen.gd"
+      ]
+    },
+    {
+      "bytes": 5560,
+      "sha256": "65b2d6447ccb5ccb963b450216272f6484af8201dbd69a629cf6bbb5977f023e",
+      "width": 64,
+      "height": 57,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/dialog/dialog_menu_button_sys_click.png",
+      "kind": "image",
+      "category": "序章对白舞台素材",
+      "status": "required",
+      "purpose": "序章对白舞台素材：dialog_menu_button_sys_click.png",
+      "used_by": [
+        "project/scenes/story_screen.tscn",
+        "project/scripts/ui/story_screen.gd"
+      ]
+    },
+    {
+      "bytes": 5548,
+      "sha256": "9a25918d124e7d7bac05daeba6d7c1a126cec39d296f3881bd67611136102fa1",
+      "width": 64,
+      "height": 57,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/dialog/dialog_menu_button_sys_confirm.png",
+      "kind": "image",
+      "category": "序章对白舞台素材",
+      "status": "required",
+      "purpose": "序章对白舞台素材：dialog_menu_button_sys_confirm.png",
+      "used_by": [
+        "project/scripts/ui/story_screen.gd"
+      ]
+    },
+    {
+      "bytes": 5370,
+      "sha256": "8a2220769d6c733d69cdb7886c8704c5ed2c2535a18c54c011534de62c436ce6",
+      "width": 64,
+      "height": 57,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/dialog/dialog_menu_button_sys_normal.png",
+      "kind": "image",
+      "category": "序章对白舞台素材",
+      "status": "required",
+      "purpose": "序章对白舞台素材：dialog_menu_button_sys_normal.png",
+      "used_by": [
+        "project/scenes/story_screen.tscn",
+        "project/scripts/ui/story_screen.gd"
+      ]
+    },
+    {
+      "bytes": 4172,
+      "sha256": "f25d3a26c985ec7695f9a2c19d8098402f4b6ae6d79cb4820221298869b38562",
+      "width": 266,
+      "height": 46,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/dialog/dialog_menu_explaintext_bg.png",
+      "kind": "image",
+      "category": "序章对白舞台素材",
+      "status": "required",
+      "purpose": "序章对白舞台素材：dialog_menu_explaintext_bg.png",
+      "used_by": [
+        "project/scenes/story_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 2068,
+      "sha256": "2ed2ce11e588cac3596c221ff2d68b87827080c6476e4f4c4f4885c8c37a80ce",
+      "width": 266,
+      "height": 41,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/dialog/dialog_menu_explaintext_highlight.png",
+      "kind": "image",
+      "category": "序章对白舞台素材",
+      "status": "optional",
+      "purpose": "序章对白舞台素材：dialog_menu_explaintext_highlight.png"
+    },
+    {
+      "bytes": 66526,
+      "sha256": "4a6339f6cb2f06d21e186a406a277df7a453ee3b1f682e240f05e141d210137e",
+      "width": 957,
+      "height": 108,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/dialog/dialog_select_button_bg_click.png",
+      "kind": "image",
+      "category": "序章对白舞台素材",
+      "status": "optional",
+      "purpose": "序章对白舞台素材：dialog_select_button_bg_click.png"
+    },
+    {
+      "bytes": 2794,
+      "sha256": "13ec44a84ec2c927886fc211e6d4a067227b7a8b6626588cfbcfcae1deb5fa43",
+      "width": 42,
+      "height": 40,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/dialog/dialog_waitingicon.png",
+      "kind": "image",
+      "category": "序章对白舞台素材",
+      "status": "required",
+      "purpose": "句末动态麦穗（复用等待图标素材）",
+      "used_by": [
+        "project/scenes/story_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 2334,
+      "sha256": "30980797b8b2fa0d8d0dc24b825ad2db3137bfa0e7f04607d19f9f4da072fced",
+      "width": 49,
+      "height": 49,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/dialog/history_button_replayvoice_click.png",
+      "kind": "image",
+      "category": "序章对白舞台素材",
+      "status": "optional",
+      "purpose": "序章对白舞台素材：history_button_replayvoice_click.png"
+    },
+    {
+      "bytes": 2012,
+      "sha256": "46be9ef8551085578a58a3e5b4625e021914b51b8853e4d44f70b95dc89f3a56",
+      "width": 49,
+      "height": 49,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/dialog/history_button_replayvoice_normal.png",
+      "kind": "image",
+      "category": "序章对白舞台素材",
+      "status": "optional",
+      "purpose": "序章对白舞台素材：history_button_replayvoice_normal.png"
+    },
+    {
+      "bytes": 1898498,
+      "sha256": "807de31360664597709304ced86ed38d86adb6470d44036b9ed7355160fd6391",
+      "width": 1672,
+      "height": 941,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_001.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章画面素材；来源 `剧情&CG/meng/mj_1.png`；使用 3 句（L1-L4）",
+      "source_origin": "finished_zip",
+      "source_paths": [
+        "剧情&CG/meng/mj_1.png"
+      ],
+      "chapter_lines": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "bytes": 2967592,
+      "sha256": "c302a2c4791a51336730b7c20880ed9e34c09624a0982da67a2e29278c0e31f0",
+      "width": 2048,
+      "height": 1152,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_002.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章画面素材；来源 `剧情&CG/cg38/cg38.png`；使用 6 句（L5-L10）",
+      "source_origin": "finished_zip",
+      "source_paths": [
+        "剧情&CG/cg38/cg38.png"
+      ],
+      "chapter_lines": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "bytes": 3004245,
+      "sha256": "c076872e554c470364d399376893598c5e49f2cf5e0fb18c736972231f1c0280",
+      "width": 2048,
+      "height": 1152,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_003.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章画面素材；来源 `剧情&CG/meng/mj_3.png`；使用 8 句（L11-L67）",
+      "source_origin": "finished_zip",
+      "source_paths": [
+        "剧情&CG/meng/mj_3.png"
+      ],
+      "chapter_lines": [
+        11,
+        12,
+        13,
+        63,
+        64,
+        65,
+        66,
+        67
+      ]
+    },
+    {
+      "bytes": 2960167,
+      "sha256": "7abf414db61e25e27863af1d687e8480b329125306c260d062fccbf4ada56011",
+      "width": 2048,
+      "height": 1152,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_004.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章画面素材；来源 `剧情&CG/cg49/cg49_1.png`；使用 3 句（L14-L16）",
+      "source_origin": "finished_zip",
+      "source_paths": [
+        "剧情&CG/cg49/cg49_1.png"
+      ],
+      "chapter_lines": [
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "bytes": 2970595,
+      "sha256": "e36b19365217447b242b937935b9cb6534ffc0e7652098b35f87cce3cf3593ef",
+      "width": 2048,
+      "height": 1152,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_005.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章画面素材；来源 `剧情&CG/cg54/cg54_2.png`；使用 5 句（L17-L21）",
+      "source_origin": "finished_zip",
+      "source_paths": [
+        "剧情&CG/cg54/cg54_2.png"
+      ],
+      "chapter_lines": [
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "bytes": 1388540,
+      "sha256": "b534a87a005a4f752816eb7518488fa9f2a690e70efaa770d0ac4f432b61eb9a",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/prologue/assets/asset_006.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章画面素材；来源 `场景图/天空.png`；使用 37 句（L22-L62）",
+      "source_origin": "asset_root",
+      "source_paths": [
+        "场景图/天空.png"
+      ],
+      "chapter_lines": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ]
+    },
+    {
+      "bytes": 1544716,
+      "sha256": "430575c136555283f7e2686f448d1a11c41b666421da6682811c2828596db5cf",
+      "width": 831,
+      "height": 1800,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/prologue/assets/asset_007.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章立绘素材；来源 `角色立绘/满穗/116担忧.png`；使用 43 句（L22-L307）",
+      "source_origin": "asset_root",
+      "source_paths": [
+        "角色立绘/满穗/116担忧.png"
+      ],
+      "chapter_lines": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        51,
+        52,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        263,
+        264,
+        265,
+        266,
+        267,
+        270,
+        271,
+        272,
+        273,
+        274,
+        275,
+        276,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307
+      ]
+    },
+    {
+      "bytes": 2964788,
+      "sha256": "1327e0c3252da41da4da03aca3e6b36080d9553df5171e1ded9d73a6befc8181",
+      "width": 2048,
+      "height": 1152,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_008.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章章节画面素材（当前章节未直接引用，保留的既有素材）"
+    },
+    {
+      "bytes": 1543961,
+      "sha256": "50451a61b95997c4720af9f1153f030eeebce18bb9c077772dbfd076134e3e09",
+      "width": 831,
+      "height": 1800,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/prologue/assets/asset_009.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章立绘素材；来源 `角色立绘/满穗/119俏皮.png`；使用 31 句（L32-L280）",
+      "source_origin": "asset_root",
+      "source_paths": [
+        "角色立绘/满穗/119俏皮.png"
+      ],
+      "chapter_lines": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        141,
+        142,
+        277,
+        278,
+        279,
+        280
+      ]
+    },
+    {
+      "bytes": 3105246,
+      "sha256": "58f9fc4d601d737f4eba9cb2b63b2d54fc02f4d09cdf7e4d45adcc6f95903ce9",
+      "width": 2048,
+      "height": 1152,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_010.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章章节画面素材（当前章节未直接引用，保留的既有素材）"
+    },
+    {
+      "bytes": 1544830,
+      "sha256": "0d67f85a9446a1bb33e0b11ca77b6419911137156ae968493695e060d4de1123",
+      "width": 831,
+      "height": 1800,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/prologue/assets/asset_011.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章立绘素材；来源 `角色立绘/满穗/115通常.png`；使用 27 句（L44-L310）",
+      "source_origin": "asset_root",
+      "source_paths": [
+        "角色立绘/满穗/115通常.png"
+      ],
+      "chapter_lines": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        289,
+        290,
+        291,
+        292,
+        293,
+        309,
+        310
+      ]
+    },
+    {
+      "bytes": 3976282,
+      "sha256": "454b002a7769e7c057b83b63567e73d87dfa85d6a08efa94ee4fb3b1721956f4",
+      "width": 2048,
+      "height": 1152,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_012.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章画面素材；来源 `剧情&CG/cg69/cg69_1.png`；使用 4 句（L53-L56）",
+      "source_origin": "finished_zip",
+      "source_paths": [
+        "剧情&CG/cg69/cg69_1.png"
+      ],
+      "chapter_lines": [
+        53,
+        54,
+        55,
+        56
+      ]
+    },
+    {
+      "bytes": 2964788,
+      "sha256": "1327e0c3252da41da4da03aca3e6b36080d9553df5171e1ded9d73a6befc8181",
+      "width": 2048,
+      "height": 1152,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_013.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章画面素材；来源 `剧情&CG/cg54/cg54_3.png`；使用 12 句（L68-L79）",
+      "source_origin": "finished_zip",
+      "source_paths": [
+        "剧情&CG/cg54/cg54_3.png"
+      ],
+      "chapter_lines": [
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79
+      ]
+    },
+    {
+      "bytes": 3849499,
+      "sha256": "99bce7d158f31e2d89fbcd3f3c37afe9fc1b3228b15c2f439b70e2a2f67092a2",
+      "width": 2048,
+      "height": 1152,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_014.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章画面素材；来源 `剧情&CG/meng/mj_4.png`；使用 1 句（L80-L80）",
+      "source_origin": "finished_zip",
+      "source_paths": [
+        "剧情&CG/meng/mj_4.png"
+      ],
+      "chapter_lines": [
+        80
+      ]
+    },
+    {
+      "bytes": 3105246,
+      "sha256": "58f9fc4d601d737f4eba9cb2b63b2d54fc02f4d09cdf7e4d45adcc6f95903ce9",
+      "width": 2048,
+      "height": 1152,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_015.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章画面素材；来源 `剧情&CG/cg10/cg10_1.png`；使用 15 句（L82-L96）",
+      "source_origin": "finished_zip",
+      "source_paths": [
+        "剧情&CG/cg10/cg10_1.png"
+      ],
+      "chapter_lines": [
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96
+      ]
+    },
+    {
+      "bytes": 4630431,
+      "sha256": "820e31e3caaf4c320dc8d062eb2f31d11dc29ad36b0a4914cd54909943ad9f49",
+      "width": 2048,
+      "height": 1152,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_016.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章画面素材；来源 `场景图/城门前晴.png`；使用 7 句（L98-L104）",
+      "source_origin": "finished_zip",
+      "source_paths": [
+        "场景图/城门前晴.png"
+      ],
+      "chapter_lines": [
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104
+      ]
+    },
+    {
+      "bytes": 3349580,
+      "sha256": "85a49efdcacd6582a5bdbd7783ee5abb30fc1164de9b2113432dedbc77238650",
+      "width": 2048,
+      "height": 1152,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_017.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章画面素材；来源 `剧情&CG/cg54/cg54_1.png`；使用 36 句（L106-L254）",
+      "source_origin": "finished_zip",
+      "source_paths": [
+        "剧情&CG/cg54/cg54_1.png"
+      ],
+      "chapter_lines": [
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        180,
+        181,
+        182,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        236,
+        237,
+        238,
+        239,
+        240,
+        241,
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254
+      ]
+    },
+    {
+      "bytes": 4553860,
+      "sha256": "527ed8516491c8e5ca58acda474adb8d1e9dca61ef3a95218d02799a5814c07c",
+      "width": 2048,
+      "height": 1152,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_018.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章画面素材；来源 `场景图/集市.png`；使用 64 句（L114-L293）",
+      "source_origin": "finished_zip",
+      "source_paths": [
+        "场景图/集市.png"
+      ],
+      "chapter_lines": [
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        169,
+        263,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269,
+        270,
+        271,
+        272,
+        273,
+        274,
+        275,
+        276,
+        277,
+        278,
+        279,
+        280,
+        281,
+        282,
+        283,
+        284,
+        285,
+        286,
+        287,
+        288,
+        289,
+        290,
+        291,
+        292,
+        293
+      ]
+    },
+    {
+      "bytes": 4133249,
+      "sha256": "04e3c86ceb5f249f2f25322b15f3808f780e9092ca59640bc748ecd24ab743a5",
+      "width": 2048,
+      "height": 1152,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_019.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章画面素材；来源 `场景图/杂货铺.png`；使用 10 句（L130-L139）",
+      "source_origin": "finished_zip",
+      "source_paths": [
+        "场景图/杂货铺.png"
+      ],
+      "chapter_lines": [
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139
+      ]
+    },
+    {
+      "bytes": 818418,
+      "sha256": "3dbe4ecc9dad5a8dc94f8ffe7372ef65c3a81a714d6a2d7eee9b9cc0bbe7daa9",
+      "width": 702,
+      "height": 856,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/prologue/assets/asset_020.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章物品素材；来源 `物品/忆-香囊_透明.png`；使用 10 句（L136-L174）",
+      "source_origin": "finished_zip",
+      "source_paths": [
+        "物品/忆-香囊_透明.png"
+      ],
+      "chapter_lines": [
+        136,
+        137,
+        138,
+        139,
+        144,
+        145,
+        146,
+        172,
+        173,
+        174
+      ]
+    },
+    {
+      "bytes": 541881,
+      "sha256": "a8c2553c76709051bc0e664de03f3b0af56bb14225b0aec53cea067736597acf",
+      "width": 640,
+      "height": 640,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/prologue/assets/asset_021.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章物品素材；来源 `物品/记-香囊.png`；使用 4 句（L150-L153）",
+      "source_origin": "asset_root",
+      "source_paths": [
+        "物品/记-香囊.png"
+      ],
+      "chapter_lines": [
+        150,
+        151,
+        152,
+        153
+      ]
+    },
+    {
+      "bytes": 3079911,
+      "sha256": "8549d3f9d52939f003c423302133596f233ed1ba4b829c29c6c2f6c125fd610c",
+      "width": 2048,
+      "height": 1152,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_022.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章画面素材；来源 `剧情&CG/if/1_10.png`；使用 12 句（L157-L168）",
+      "source_origin": "finished_zip",
+      "source_paths": [
+        "剧情&CG/if/1_10.png"
+      ],
+      "chapter_lines": [
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168
+      ]
+    },
+    {
+      "bytes": 4555386,
+      "sha256": "a6e3f9e9a766434254e8ac92d7c020fea783f23ad611bee4570649d099442407",
+      "width": 2048,
+      "height": 1152,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_023.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章画面素材；来源 `场景图/客栈外.png`；使用 2 句（L178-L179）",
+      "source_origin": "finished_zip",
+      "source_paths": [
+        "场景图/客栈外.png"
+      ],
+      "chapter_lines": [
+        178,
+        179
+      ]
+    },
+    {
+      "bytes": 4234436,
+      "sha256": "b17198fac006da6ac2387543066f3a2645dcd857e8acd89e09d4cf67c318a028",
+      "width": 2048,
+      "height": 1152,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_024.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章画面素材；来源 `场景图/包子店.png`；使用 14 句（L190-L203）",
+      "source_origin": "finished_zip",
+      "source_paths": [
+        "场景图/包子店.png"
+      ],
+      "chapter_lines": [
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203
+      ]
+    },
+    {
+      "bytes": 2997360,
+      "sha256": "f8001d0768954ea084e62ead41cfe9e022b8060e912e38cf672566b12d34d15b",
+      "width": 1920,
+      "height": 960,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_025.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章画面素材；来源 `剧情&CG/序章定制/S13_汤包店_顺序01.png`；使用 4 句（L205-L208）",
+      "source_origin": "asset_root",
+      "source_paths": [
+        "剧情&CG/序章定制/S13_汤包店_顺序01.png"
+      ],
+      "chapter_lines": [
+        205,
+        206,
+        207,
+        208
+      ]
+    },
+    {
+      "bytes": 1367637,
+      "sha256": "b9797ee98ecd22dafa782c9bfad7da4c0c6ee564f83150d9b18fd0ddf93585f4",
+      "width": 1280,
+      "height": 640,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_026.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章画面素材；来源 `剧情&CG/序章定制/S13_汤包店_顺序02.png`；使用 16 句（L209-L224）",
+      "source_origin": "asset_root",
+      "source_paths": [
+        "剧情&CG/序章定制/S13_汤包店_顺序02.png"
+      ],
+      "chapter_lines": [
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224
+      ]
+    },
+    {
+      "bytes": 2933732,
+      "sha256": "90fd686dfa532eca2c200269d34a1ed516c9edb5bbee3c69873b4332484c8225",
+      "width": 1920,
+      "height": 960,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_027.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章画面素材；来源 `剧情&CG/序章定制/S13_汤包店_顺序03.png`；使用 10 句（L225-L234）",
+      "source_origin": "asset_root",
+      "source_paths": [
+        "剧情&CG/序章定制/S13_汤包店_顺序03.png"
+      ],
+      "chapter_lines": [
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234
+      ]
+    },
+    {
+      "bytes": 3707705,
+      "sha256": "d46a42f0117797fb18eacd5f2e903458a1aba2432837dd216fe7f6dad366b74f",
+      "width": 2048,
+      "height": 1152,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_028.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章画面素材；来源 `剧情&CG/cg11/cg11_2.png`；使用 8 句（L255-L262）",
+      "source_origin": "finished_zip",
+      "source_paths": [
+        "剧情&CG/cg11/cg11_2.png"
+      ],
+      "chapter_lines": [
+        255,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262
+      ]
+    },
+    {
+      "bytes": 3193548,
+      "sha256": "61c1d14b46dc9765a0071f2125d2e1ff9f94fa8ec6503a29a27367d7e4ca0913",
+      "width": 2048,
+      "height": 1152,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_029.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章画面素材；来源 `剧情&CG/yi/CG2-1静听.png`；使用 5 句（L295-L299）",
+      "source_origin": "finished_zip",
+      "source_paths": [
+        "剧情&CG/yi/CG2-1静听.png"
+      ],
+      "chapter_lines": [
+        295,
+        296,
+        297,
+        298,
+        299
+      ]
+    },
+    {
+      "bytes": 1441715,
+      "sha256": "d1c6dda878e1ef406c19fb85bfae77ea282820b997993445c6ac768850c8b74a",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/prologue/assets/asset_030.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章画面素材；来源 `场景图/客房.png`；使用 11 句（L300-L310）",
+      "source_origin": "asset_root",
+      "source_paths": [
+        "场景图/客房.png"
+      ],
+      "chapter_lines": [
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309,
+        310
+      ]
+    },
+    {
+      "bytes": 3415706,
+      "sha256": "5dde2a760596403975df4025e6270f22a17147607a12a548bc450b698fef8ea6",
+      "width": 2048,
+      "height": 1152,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_031.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章画面素材；来源 `剧情&CG/cg54/cg54_1_系香囊.png`；使用 6 句（L171-L176）",
+      "source_origin": "finished_zip",
+      "source_paths": [
+        "剧情&CG/cg54/cg54_1_系香囊.png"
+      ],
+      "chapter_lines": [
+        171,
+        172,
+        173,
+        174,
+        175,
+        176
+      ]
+    },
+    {
+      "bytes": 1943209,
+      "sha256": "11eab57779a956331b657d0eb774500c3c501235e60c4b9f77bc3281855eb14d",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/prologue/assets/asset_032.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章章节画面素材（当前章节未直接引用，保留的既有素材）"
+    },
+    {
+      "bytes": 3707705,
+      "sha256": "d46a42f0117797fb18eacd5f2e903458a1aba2432837dd216fe7f6dad366b74f",
+      "width": 2048,
+      "height": 1152,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_033.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章章节画面素材（当前章节未直接引用，保留的既有素材）"
+    },
+    {
+      "bytes": 2612606,
+      "sha256": "983589bf92d279fa2e8fb9e3b30518acfacb0a80d38f6b2aff5902414de89870",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_034.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章章节画面素材（当前章节未直接引用，保留的既有素材）"
+    },
+    {
+      "bytes": 3193548,
+      "sha256": "61c1d14b46dc9765a0071f2125d2e1ff9f94fa8ec6503a29a27367d7e4ca0913",
+      "width": 2048,
+      "height": 1152,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_035.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章章节画面素材（当前章节未直接引用，保留的既有素材）"
+    },
+    {
+      "bytes": 1441715,
+      "sha256": "d1c6dda878e1ef406c19fb85bfae77ea282820b997993445c6ac768850c8b74a",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/prologue/assets/asset_036.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章章节画面素材（当前章节未直接引用，保留的既有素材）"
+    },
+    {
+      "bytes": 2242832,
+      "sha256": "4d59cbf728c9f3cf072da3d0bf4d0a9a0df4ab12d04c0f90b25bc28785a6c201",
+      "width": 982,
+      "height": 2372,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/prologue/assets/asset_037.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章章节画面素材（当前章节未直接引用，保留的既有素材）"
+    },
+    {
+      "bytes": 2350111,
+      "sha256": "1b5dad8ad00aa9aa62423f981503030655ed3e9bcbe3285a25fa92f5640f6582",
+      "width": 2160,
+      "height": 1080,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/prologue/assets/asset_038.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章章节画面素材（当前章节未直接引用，保留的既有素材）"
+    },
+    {
+      "bytes": 1544881,
+      "sha256": "df59fa228da1549d8f30735db27b2674f5453240262f3605b31c403fc4779786",
+      "width": 831,
+      "height": 1800,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/prologue/assets/asset_039.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章章节画面素材（当前章节未直接引用，保留的既有素材）"
+    },
+    {
+      "bytes": 1615977,
+      "sha256": "14a03c84bb5434d08477334e7dbb7814fd60e10c883e3995d74d8013674f3204",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/prologue/assets/asset_040.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章章节画面素材（当前章节未直接引用，保留的既有素材）"
+    },
+    {
+      "bytes": 2466379,
+      "sha256": "f41221af056eaeddd6f4ffcba858c1d3ccded57457666e1eca3d1e34fdaed415",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_041.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章章节画面素材（当前章节未直接引用，保留的既有素材）"
+    },
+    {
+      "bytes": 2514131,
+      "sha256": "ae000f4c583ab7c71dd9778924c5e377fa498360df39c1b9319090b2fd666cf7",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_042.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章章节画面素材（当前章节未直接引用，保留的既有素材）"
+    },
+    {
+      "bytes": 2678191,
+      "sha256": "6d559e0f1678d4457892a4b5c6ef79acb08ef7d6a067ecdeaf754920e8de89b9",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_043.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章章节画面素材（当前章节未直接引用，保留的既有素材）"
+    },
+    {
+      "bytes": 2533130,
+      "sha256": "e9feea1905281e85d148a72241cb5490821ff07888d638d654fb2910e220b6d4",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_044.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章章节画面素材（当前章节未直接引用，保留的既有素材）"
+    },
+    {
+      "bytes": 2257617,
+      "sha256": "be9b233e8a145c7689af8f5486d725e3bc5dc4af3d22a2cdfd20b16f83d372bd",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_045.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章章节画面素材（当前章节未直接引用，保留的既有素材）"
+    },
+    {
+      "bytes": 2531097,
+      "sha256": "3074bcbab0567098d7cb08c3226abe320091579af1587eccf0eec0b4fa2b40cf",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_046.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章章节画面素材（当前章节未直接引用，保留的既有素材）"
+    },
+    {
+      "bytes": 2765237,
+      "sha256": "311194a2be301025d629c9adc4245fca55613289f9feca99df521d051fd4edef",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/prologue/assets/asset_047.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章章节画面素材（当前章节未直接引用，保留的既有素材）"
+    },
+    {
+      "bytes": 1278083,
+      "sha256": "431fca5781ecacb0c7bb5fbef4af2fdb448f3044a8188d5aed9f46cf75173f74",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/prologue/assets/asset_048.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章章节画面素材（当前章节未直接引用，保留的既有素材）"
+    },
+    {
+      "bytes": 2665582,
+      "sha256": "45404d57da8c64875073cb3dfc184ca9c360de82978c25506eb35c9e35110c0c",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/prologue/assets/asset_049.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章章节画面素材（当前章节未直接引用，保留的既有素材）"
+    },
+    {
+      "bytes": 2058832,
+      "sha256": "3f2d32abe5109198ec07fd8c36b02c6b2d65028659221133ac62ad3311f0d92a",
+      "width": 2160,
+      "height": 1080,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/prologue/assets/asset_050.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章章节画面素材（当前章节未直接引用，保留的既有素材）"
+    },
+    {
+      "bytes": 978498,
+      "sha256": "31fbeb17aeb3d517c6af769cb2e2e1cb14754ac70c4c9b24ae7b443ad28a6b60",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/prologue/assets/asset_051.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章章节画面素材（当前章节未直接引用，保留的既有素材）"
+    },
+    {
+      "bytes": 2357286,
+      "sha256": "c8d951a4d7200c76baf5f3f7cee40bde12a377bf4a952c1f78279cc6685e0b40",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_052.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章章节画面素材（当前章节未直接引用，保留的既有素材）"
+    },
+    {
+      "bytes": 2507925,
+      "sha256": "26f5d3a4dddd791f5f6bdd2f270a949eb728272e024fce79969dc1014a2c7e08",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_053.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章章节画面素材（当前章节未直接引用，保留的既有素材）"
+    },
+    {
+      "bytes": 2325734,
+      "sha256": "12622545ef24eae548bc9dcc406567faa51f51518254807c6ee09f145487cdfb",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_054.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章章节画面素材（当前章节未直接引用，保留的既有素材）"
+    },
+    {
+      "bytes": 2300102,
+      "sha256": "a7d368f1a1148d9549886e3cd22aea05c0a5ea71a2ecb995b4639e754245a146",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_055.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章章节画面素材（当前章节未直接引用，保留的既有素材）"
+    },
+    {
+      "bytes": 2252082,
+      "sha256": "bc14c67921fa7845f2a45a4b997e10c27be8fef82667ca4abb26d12f75849061",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_056.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章章节画面素材（当前章节未直接引用，保留的既有素材）"
+    },
+    {
+      "bytes": 2713309,
+      "sha256": "79b13970a8744b665964f10172a747206c7f661590bb28255a75d3d2f931dea1",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGBA",
+      "path": "project/assets/ui/story/prologue/assets/asset_057.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章章节画面素材（当前章节未直接引用，保留的既有素材）"
+    },
+    {
+      "bytes": 2138664,
+      "sha256": "4411c0c3253efd2cc6d7f486e9fcaaf90c98a6b762cd3220df32bb76f39308df",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_058.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章章节画面素材（当前章节未直接引用，保留的既有素材）"
+    },
+    {
+      "bytes": 2472441,
+      "sha256": "10f2baac22ac35bd23f6e1bda7401b366af3f9f8efe9a11f5bb91e5b24f07324",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_059.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章章节画面素材（当前章节未直接引用，保留的既有素材）"
+    },
+    {
+      "bytes": 2854947,
+      "sha256": "49a5153447261f6d0c8c87eebadfe66f9105af22d58eb59918dfc9980c220de7",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGB",
+      "path": "project/assets/ui/story/prologue/assets/asset_060.png",
+      "kind": "image",
+      "category": "序章章节画面素材",
+      "status": "optional",
+      "purpose": "序章章节画面素材（当前章节未直接引用，保留的既有素材）"
+    },
+    {
+      "bytes": 396409,
+      "sha256": "08d3cc48191ccb905f01a1f4abcd6a4e9ea49d94473a0ec4ffd9e655ddfea29e",
+      "width": 512,
+      "height": 512,
+      "mode": "RGBA",
+      "path": "project/icon.png",
+      "kind": "image",
+      "category": "应用图标",
+      "status": "required",
+      "purpose": "应用图标（project.godot / Android launcher icon）",
+      "used_by": [
+        "project/project.godot"
+      ]
+    },
+    {
+      "bytes": 4161735,
+      "sha256": "de243744001188df7faf918187a1587fa36a2768c1df371bee19e1da8aac0237",
+      "path": "project/assets/ui/story/movie/liang_prologue.ogv",
+      "kind": "video",
+      "category": "旧版影片资源（当前章节不使用）",
+      "status": "legacy",
+      "purpose": "旧版影片资源（当前章节不使用）：liang_prologue.ogv"
+    },
+    {
+      "bytes": 9344136,
+      "sha256": "52340c00b94ef3e7b5e6e9416bb853a0464ac2a267eaa7265aa09397c1f09fbf",
+      "path": "project/assets/ui/story/movie/liang_prologue.webm",
+      "kind": "video",
+      "category": "旧版影片资源（当前章节不使用）",
+      "status": "legacy",
+      "purpose": "旧版影片资源（当前章节不使用）：liang_prologue.webm"
+    },
+    {
+      "bytes": 65068,
+      "sha256": "568e2e114efc1f8c876702e2c9b2fa5304df5c1c9deece1723730ef8d0f14ddc",
+      "sample_rate": 48000,
+      "channels": 1,
+      "bits": 16,
+      "duration_seconds": 0.677,
+      "path": "project/assets/ui/title/click.wav",
+      "kind": "audio",
+      "category": "标题主界面素材",
+      "status": "required",
+      "purpose": "原版按键反馈声 click（SE 总线）",
+      "used_by": [
+        "project/scripts/ui/ui_sound.gd"
+      ]
+    },
+    {
+      "bytes": 44492,
+      "sha256": "0083047887d78fd1e49aa5998b33da4b8e4c3d132e6d2b3a3f7199fd94e879de",
+      "sample_rate": 48000,
+      "channels": 1,
+      "bits": 16,
+      "duration_seconds": 0.463,
+      "path": "project/assets/ui/title/hover.wav",
+      "kind": "audio",
+      "category": "标题主界面素材",
+      "status": "required",
+      "purpose": "原版按键反馈声 hover（SE 总线）",
+      "used_by": [
+        "project/scripts/ui/ui_sound.gd"
+      ]
+    },
+    {
+      "bytes": 105772,
+      "sha256": "04f85200bb51e8e43b2f9738f2c745d5ede31ba9ddf15c465330f7ed771f33fe",
+      "sample_rate": 48000,
+      "channels": 2,
+      "bits": 16,
+      "duration_seconds": 0.551,
+      "path": "project/assets/ui/title/press_enter.wav",
+      "kind": "audio",
+      "category": "标题主界面素材",
+      "status": "required",
+      "purpose": "原版按键反馈声 enter（SE 总线）",
+      "used_by": [
+        "project/scripts/ui/ui_sound.gd"
+      ]
+    },
+    {
+      "bytes": 88284,
+      "sha256": "e8d22646fe9bf7d4061690fe1943ae2f71884735c10d07811eef204681936b64",
+      "sample_rate": 48000,
+      "channels": 2,
+      "bits": 16,
+      "duration_seconds": 0.46,
+      "path": "project/assets/ui/title/press_exit.wav",
+      "kind": "audio",
+      "category": "标题主界面素材",
+      "status": "required",
+      "purpose": "原版按键反馈声 exit（SE 总线）",
+      "used_by": [
+        "project/scripts/ui/ui_sound.gd"
+      ]
+    },
+    {
+      "bytes": 2952292,
+      "sha256": "3088eb27db4c50dda66d8f2cd4cee08d7050100de574b99ff14cdcb35bcc6f3e",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGB",
+      "path": "project/assets/ui/title/title_bg.png",
+      "kind": "image",
+      "category": "标题主界面素材",
+      "status": "required",
+      "purpose": "标题主界面背景（Shader 动效底图）",
+      "used_by": [
+        "project/scenes/title_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 31486508,
+      "sha256": "1b014fb048b45733d63df97a1a3525b2d15a11f87bb28b2308b79ab3765f2032",
+      "sample_rate": 48000,
+      "channels": 2,
+      "bits": 16,
+      "duration_seconds": 163.992,
+      "path": "project/assets/ui/title/title_bgm.wav",
+      "kind": "audio",
+      "category": "标题主界面素材",
+      "status": "required",
+      "purpose": "标题 BGM（循环播放，受设置页 BGM 音量控制）",
+      "used_by": [
+        "project/scripts/ui/title_screen.gd"
+      ]
+    },
+    {
+      "bytes": 21330,
+      "sha256": "6720389a91c54bd10eaf6a04a68879245ab9975b668684715ebef2904791b22e",
+      "width": 263,
+      "height": 94,
+      "mode": "RGBA",
+      "path": "project/assets/ui/title/title_button_continue_click.png",
+      "kind": "image",
+      "category": "标题主界面素材",
+      "status": "required",
+      "purpose": "标题主界面素材：title_button_continue_click.png",
+      "used_by": [
+        "project/scenes/title_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 18618,
+      "sha256": "57f601761a255d9b67f9cfc67ac8da5ba343da42ca225188843eb302c58e464e",
+      "width": 263,
+      "height": 94,
+      "mode": "RGBA",
+      "path": "project/assets/ui/title/title_button_continue_normal.png",
+      "kind": "image",
+      "category": "标题主界面素材",
+      "status": "required",
+      "purpose": "标题主界面素材：title_button_continue_normal.png",
+      "used_by": [
+        "project/scenes/title_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 5200,
+      "sha256": "3436888332db84ba2a48e74a28d1c27034a9bea1b65bce9cd253dae09daced65",
+      "width": 86,
+      "height": 86,
+      "mode": "RGBA",
+      "path": "project/assets/ui/title/title_button_exit_click.png",
+      "kind": "image",
+      "category": "标题主界面素材",
+      "status": "required",
+      "purpose": "标题主界面素材：title_button_exit_click.png",
+      "used_by": [
+        "project/scenes/title_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 4915,
+      "sha256": "4dea80669530b321f192176f028e415c59edcd43dddb9bc759c55916cda920b4",
+      "width": 86,
+      "height": 86,
+      "mode": "RGBA",
+      "path": "project/assets/ui/title/title_button_exit_normal.png",
+      "kind": "image",
+      "category": "标题主界面素材",
+      "status": "required",
+      "purpose": "标题主界面素材：title_button_exit_normal.png",
+      "used_by": [
+        "project/scenes/title_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 18321,
+      "sha256": "e895cde21953ddde5b1b230ad04ccb9043f002d55898df668f5f246044912db0",
+      "width": 263,
+      "height": 94,
+      "mode": "RGBA",
+      "path": "project/assets/ui/title/title_button_extra_click.png",
+      "kind": "image",
+      "category": "标题主界面素材",
+      "status": "required",
+      "purpose": "标题主界面素材：title_button_extra_click.png",
+      "used_by": [
+        "project/scenes/title_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 16437,
+      "sha256": "7fa84d67dea69fb6b1f526bc4e98d91dad222383186f06486285d3b88dcc1baa",
+      "width": 263,
+      "height": 94,
+      "mode": "RGBA",
+      "path": "project/assets/ui/title/title_button_extra_normal.png",
+      "kind": "image",
+      "category": "标题主界面素材",
+      "status": "required",
+      "purpose": "标题主界面素材：title_button_extra_normal.png",
+      "used_by": [
+        "project/scenes/title_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 20155,
+      "sha256": "e313b46a27104e57e11042ae476609e0ff24f371417577ed45556058c3be078e",
+      "width": 263,
+      "height": 94,
+      "mode": "RGBA",
+      "path": "project/assets/ui/title/title_button_load_click.png",
+      "kind": "image",
+      "category": "标题主界面素材",
+      "status": "required",
+      "purpose": "标题主界面素材：title_button_load_click.png",
+      "used_by": [
+        "project/scenes/title_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 18181,
+      "sha256": "644cecdb313a8cb8229934df49e6c34dbb63c9d54342ea386d77dc5c95675902",
+      "width": 263,
+      "height": 94,
+      "mode": "RGBA",
+      "path": "project/assets/ui/title/title_button_load_normal.png",
+      "kind": "image",
+      "category": "标题主界面素材",
+      "status": "required",
+      "purpose": "标题主界面素材：title_button_load_normal.png",
+      "used_by": [
+        "project/scenes/title_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 18420,
+      "sha256": "186023ea860c239930e951499bbc2bcdbec0dafff3cc546c399ef495a3091d8f",
+      "width": 263,
+      "height": 94,
+      "mode": "RGBA",
+      "path": "project/assets/ui/title/title_button_start_click.png",
+      "kind": "image",
+      "category": "标题主界面素材",
+      "status": "required",
+      "purpose": "标题主界面素材：title_button_start_click.png",
+      "used_by": [
+        "project/scenes/title_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 17172,
+      "sha256": "53cf80c8880281a80c223ded0a33853ac56eefcdf9c66ec5a798241e08433a86",
+      "width": 263,
+      "height": 94,
+      "mode": "RGBA",
+      "path": "project/assets/ui/title/title_button_start_normal.png",
+      "kind": "image",
+      "category": "标题主界面素材",
+      "status": "required",
+      "purpose": "标题主界面素材：title_button_start_normal.png",
+      "used_by": [
+        "project/scenes/title_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 6310,
+      "sha256": "068615c3d0c6581ca4f235dd67c76bc246cadb8629e13eb159191b1f7f78ae02",
+      "width": 86,
+      "height": 86,
+      "mode": "RGBA",
+      "path": "project/assets/ui/title/title_button_sys_click.png",
+      "kind": "image",
+      "category": "标题主界面素材",
+      "status": "required",
+      "purpose": "标题主界面素材：title_button_sys_click.png",
+      "used_by": [
+        "project/scenes/title_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 6168,
+      "sha256": "e4c93a065538ff559c13d98e89729d683de18408e9c25dfd12130ebc3c91558c",
+      "width": 86,
+      "height": 86,
+      "mode": "RGBA",
+      "path": "project/assets/ui/title/title_button_sys_normal.png",
+      "kind": "image",
+      "category": "标题主界面素材",
+      "status": "required",
+      "purpose": "标题主界面素材：title_button_sys_normal.png",
+      "used_by": [
+        "project/scenes/title_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 976572,
+      "sha256": "a0190e228b9676c48b708d10432315fdeaaeba393eb2cedf4b32562dab9bd1cb",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGBA",
+      "path": "project/assets/ui/title/title_characters.png",
+      "kind": "image",
+      "category": "标题主界面素材",
+      "status": "required",
+      "purpose": "标题人物前景素材",
+      "used_by": [
+        "project/scenes/title_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 184635,
+      "sha256": "09dc1a46cd12ab8e41424a915a18c8bdb75c2fd93ec9ee83f74dd013587f5e93",
+      "width": 443,
+      "height": 544,
+      "mode": "RGBA",
+      "path": "project/assets/ui/title/title_logo.png",
+      "kind": "image",
+      "category": "标题主界面素材",
+      "status": "required",
+      "purpose": "标题 Logo",
+      "used_by": [
+        "project/scenes/title_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 618255,
+      "sha256": "861ddde9ca48a01bc159ae0ca103da626491e347f5f47f10556dcfd7f0e9c622",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGBA",
+      "path": "project/assets/ui/title/title_motion_mask.png",
+      "kind": "image",
+      "category": "标题主界面素材",
+      "status": "required",
+      "purpose": "标题人物流动 RGBA 四通道遮罩",
+      "used_by": [
+        "project/scenes/title_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 5970,
+      "sha256": "b7a95c40fc1253ae75ecbe94b160cb2cb7b384eea704b541a0268b693d3cc253",
+      "width": 202,
+      "height": 82,
+      "mode": "RGBA",
+      "path": "project/assets/ui/settings/button_back_normal.png",
+      "kind": "image",
+      "category": "系统设置页素材",
+      "status": "required",
+      "purpose": "系统设置页素材：button_back_normal.png",
+      "used_by": [
+        "project/scenes/settings_screen.tscn",
+        "project/scenes/story_saveload_panel.tscn"
+      ]
+    },
+    {
+      "bytes": 7709,
+      "sha256": "4f5913d41b0775e215f397c728956ff36dc2b81f4808d07f5b4a165117d063d1",
+      "width": 202,
+      "height": 82,
+      "mode": "RGBA",
+      "path": "project/assets/ui/settings/button_back_pressed.png",
+      "kind": "image",
+      "category": "系统设置页素材",
+      "status": "required",
+      "purpose": "系统设置页素材：button_back_pressed.png",
+      "used_by": [
+        "project/scenes/settings_screen.tscn",
+        "project/scenes/story_saveload_panel.tscn"
+      ]
+    },
+    {
+      "bytes": 8359,
+      "sha256": "9f39aac85fe197aa3275629544ac08fb7630423abcf60e9417ab7d1c23cb4bf7",
+      "width": 202,
+      "height": 82,
+      "mode": "RGBA",
+      "path": "project/assets/ui/settings/button_exit_normal.png",
+      "kind": "image",
+      "category": "系统设置页素材",
+      "status": "required",
+      "purpose": "系统设置页素材：button_exit_normal.png",
+      "used_by": [
+        "project/scenes/settings_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 10334,
+      "sha256": "ffbdca83f57a196449d1b685c7ca1e08fb280be57c3b5f4290be1d041f1475ce",
+      "width": 202,
+      "height": 82,
+      "mode": "RGBA",
+      "path": "project/assets/ui/settings/button_exit_pressed.png",
+      "kind": "image",
+      "category": "系统设置页素材",
+      "status": "required",
+      "purpose": "系统设置页素材：button_exit_pressed.png",
+      "used_by": [
+        "project/scenes/settings_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 7647,
+      "sha256": "4be4dbba14ca7afe985d735223fdbbdae63d6640f859147a776c4b3fb9c2b4a4",
+      "width": 202,
+      "height": 82,
+      "mode": "RGBA",
+      "path": "project/assets/ui/settings/button_reset_normal.png",
+      "kind": "image",
+      "category": "系统设置页素材",
+      "status": "required",
+      "purpose": "系统设置页素材：button_reset_normal.png",
+      "used_by": [
+        "project/scenes/settings_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 9812,
+      "sha256": "0881758deea33df04698404f1534556c8df7591f64c29f267f0a30a392d3715a",
+      "width": 202,
+      "height": 82,
+      "mode": "RGBA",
+      "path": "project/assets/ui/settings/button_reset_pressed.png",
+      "kind": "image",
+      "category": "系统设置页素材",
+      "status": "required",
+      "purpose": "系统设置页素材：button_reset_pressed.png",
+      "used_by": [
+        "project/scenes/settings_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 3877,
+      "sha256": "edb9ce0f2a87c66d73caf858a801b679491f9b40b6199013478ce9a686c70a7e",
+      "width": 224,
+      "height": 41,
+      "mode": "RGBA",
+      "path": "project/assets/ui/settings/button_skip_all_normal.png",
+      "kind": "image",
+      "category": "系统设置页素材",
+      "status": "required",
+      "purpose": "系统设置页素材：button_skip_all_normal.png",
+      "used_by": [
+        "project/scenes/settings_screen.tscn",
+        "project/scripts/ui/settings_screen.gd"
+      ]
+    },
+    {
+      "bytes": 3762,
+      "sha256": "e1ab273e54a7791fcd98860a19916e36e4ee3a065a319d431cf47e4239a8840f",
+      "width": 224,
+      "height": 41,
+      "mode": "RGBA",
+      "path": "project/assets/ui/settings/button_skip_all_pressed.png",
+      "kind": "image",
+      "category": "系统设置页素材",
+      "status": "required",
+      "purpose": "系统设置页素材：button_skip_all_pressed.png",
+      "used_by": [
+        "project/scenes/settings_screen.tscn",
+        "project/scripts/ui/settings_screen.gd"
+      ]
+    },
+    {
+      "bytes": 3869,
+      "sha256": "5ac1f9543d5cc4ede6f6c7172924f1ae7a677d78fb863a44cebaf08e9e3e7b47",
+      "width": 224,
+      "height": 41,
+      "mode": "RGBA",
+      "path": "project/assets/ui/settings/button_skip_read_normal.png",
+      "kind": "image",
+      "category": "系统设置页素材",
+      "status": "required",
+      "purpose": "系统设置页素材：button_skip_read_normal.png",
+      "used_by": [
+        "project/scenes/settings_screen.tscn",
+        "project/scripts/ui/settings_screen.gd"
+      ]
+    },
+    {
+      "bytes": 3674,
+      "sha256": "76cb61626dcc2aa26a7672e88f825756c9af440e8187e9e465c2f6a30a85bfc7",
+      "width": 224,
+      "height": 41,
+      "mode": "RGBA",
+      "path": "project/assets/ui/settings/button_skip_read_pressed.png",
+      "kind": "image",
+      "category": "系统设置页素材",
+      "status": "required",
+      "purpose": "系统设置页素材：button_skip_read_pressed.png",
+      "used_by": [
+        "project/scenes/settings_screen.tscn",
+        "project/scripts/ui/settings_screen.gd"
+      ]
+    },
+    {
+      "bytes": 8056,
+      "sha256": "f8925a14c72aff0d73146c3855b414787dc076cd18410647fea98f49e993613d",
+      "width": 202,
+      "height": 82,
+      "mode": "RGBA",
+      "path": "project/assets/ui/settings/button_title_normal.png",
+      "kind": "image",
+      "category": "系统设置页素材",
+      "status": "required",
+      "purpose": "系统设置页素材：button_title_normal.png",
+      "used_by": [
+        "project/scenes/settings_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 9806,
+      "sha256": "d4a8a6ba476d3167d9fec7fd6806a21376574b48b484349ab6a31254cd7898ce",
+      "width": 202,
+      "height": 82,
+      "mode": "RGBA",
+      "path": "project/assets/ui/settings/button_title_pressed.png",
+      "kind": "image",
+      "category": "系统设置页素材",
+      "status": "required",
+      "purpose": "系统设置页素材：button_title_pressed.png",
+      "used_by": [
+        "project/scenes/settings_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 4033,
+      "sha256": "589115a2adcd0da7cdc57db0f709dc99c703bc908b847ce1cbd00871231101e7",
+      "width": 224,
+      "height": 41,
+      "mode": "RGBA",
+      "path": "project/assets/ui/settings/button_voice_click_normal.png",
+      "kind": "image",
+      "category": "系统设置页素材",
+      "status": "required",
+      "purpose": "系统设置页素材：button_voice_click_normal.png",
+      "used_by": [
+        "project/scenes/settings_screen.tscn",
+        "project/scripts/ui/settings_screen.gd"
+      ]
+    },
+    {
+      "bytes": 3667,
+      "sha256": "92c16e54de06647c25666b163d02ba994275d6f979978556843c167d5f8967a6",
+      "width": 224,
+      "height": 41,
+      "mode": "RGBA",
+      "path": "project/assets/ui/settings/button_voice_click_pressed.png",
+      "kind": "image",
+      "category": "系统设置页素材",
+      "status": "required",
+      "purpose": "系统设置页素材：button_voice_click_pressed.png",
+      "used_by": [
+        "project/scenes/settings_screen.tscn",
+        "project/scripts/ui/settings_screen.gd"
+      ]
+    },
+    {
+      "bytes": 5143,
+      "sha256": "802e200afa0d56f0684c7c2bb35dbf3f1d228d4a98c58a7128a44b8ce302568a",
+      "width": 224,
+      "height": 41,
+      "mode": "RGBA",
+      "path": "project/assets/ui/settings/button_voice_next_normal.png",
+      "kind": "image",
+      "category": "系统设置页素材",
+      "status": "required",
+      "purpose": "系统设置页素材：button_voice_next_normal.png",
+      "used_by": [
+        "project/scenes/settings_screen.tscn",
+        "project/scripts/ui/settings_screen.gd"
+      ]
+    },
+    {
+      "bytes": 4586,
+      "sha256": "82d20e09ffc8dd37d679d318d0ba537916bc6b8452ed72f9f5ac826de14bfb61",
+      "width": 224,
+      "height": 41,
+      "mode": "RGBA",
+      "path": "project/assets/ui/settings/button_voice_next_pressed.png",
+      "kind": "image",
+      "category": "系统设置页素材",
+      "status": "required",
+      "purpose": "系统设置页素材：button_voice_next_pressed.png",
+      "used_by": [
+        "project/scenes/settings_screen.tscn",
+        "project/scripts/ui/settings_screen.gd"
+      ]
+    },
+    {
+      "bytes": 1584,
+      "sha256": "e661c0951aba70772d565a96ab58374fb189ace94af867fe90562fd9337d045b",
+      "width": 478,
+      "height": 41,
+      "mode": "RGBA",
+      "path": "project/assets/ui/settings/language_bg.png",
+      "kind": "image",
+      "category": "系统设置页素材",
+      "status": "required",
+      "purpose": "系统设置页素材：language_bg.png",
+      "used_by": [
+        "project/scenes/settings_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 1264,
+      "sha256": "a0c20afb2031d8a18815fd58fd19b15ea5002a7b726f0084689d56264d58b914",
+      "width": 38,
+      "height": 41,
+      "mode": "RGBA",
+      "path": "project/assets/ui/settings/language_next_normal.png",
+      "kind": "image",
+      "category": "系统设置页素材",
+      "status": "required",
+      "purpose": "系统设置页素材：language_next_normal.png",
+      "used_by": [
+        "project/scenes/settings_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 1270,
+      "sha256": "244aaa235203fa6d33e43ca3c8e7dbdeeb6fea3e0b6b0a97bca0490f64c7bb2e",
+      "width": 38,
+      "height": 41,
+      "mode": "RGBA",
+      "path": "project/assets/ui/settings/language_next_pressed.png",
+      "kind": "image",
+      "category": "系统设置页素材",
+      "status": "required",
+      "purpose": "系统设置页素材：language_next_pressed.png",
+      "used_by": [
+        "project/scenes/settings_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 1268,
+      "sha256": "81778eb756dd616b4fd74968987ee7773d36ca44f926f9feeb0c314ed1e15326",
+      "width": 38,
+      "height": 41,
+      "mode": "RGBA",
+      "path": "project/assets/ui/settings/language_prev_normal.png",
+      "kind": "image",
+      "category": "系统设置页素材",
+      "status": "required",
+      "purpose": "系统设置页素材：language_prev_normal.png",
+      "used_by": [
+        "project/scenes/settings_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 1363,
+      "sha256": "b4d3ad64e39f4ea7a6c0e8b808954757509de02767b35978bbf0afa4c15d65c9",
+      "width": 38,
+      "height": 41,
+      "mode": "RGBA",
+      "path": "project/assets/ui/settings/language_prev_pressed.png",
+      "kind": "image",
+      "category": "系统设置页素材",
+      "status": "required",
+      "purpose": "系统设置页素材：language_prev_pressed.png",
+      "used_by": [
+        "project/scenes/settings_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 1180456,
+      "sha256": "edfff7d7c6c7d22ad9403469e95577b177772f47f0f8458d76477cfd32af3558",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGBA",
+      "path": "project/assets/ui/settings/settings_bg.png",
+      "kind": "image",
+      "category": "系统设置页素材",
+      "status": "required",
+      "purpose": "系统设置页素材：settings_bg.png",
+      "used_by": [
+        "project/scenes/settings_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 22472,
+      "sha256": "eb3273fc8f7ea6596a8feb2c02e4493bf94a9eada2bf4b70b825f3d894499393",
+      "width": 548,
+      "height": 132,
+      "mode": "RGBA",
+      "path": "project/assets/ui/settings/settings_label_bg.png",
+      "kind": "image",
+      "category": "系统设置页素材",
+      "status": "required",
+      "purpose": "系统设置页素材：settings_label_bg.png",
+      "used_by": [
+        "project/scenes/settings_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 38088,
+      "sha256": "0e265fec5ae669f1bc153e08ace721837eeb7993de2171c4b66948c46f14d634",
+      "width": 261,
+      "height": 287,
+      "mode": "RGBA",
+      "path": "project/assets/ui/settings/settings_title.png",
+      "kind": "image",
+      "category": "系统设置页素材",
+      "status": "required",
+      "purpose": "系统设置页素材：settings_title.png",
+      "used_by": [
+        "project/scenes/settings_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 555,
+      "sha256": "55a296667515bb8c81d8eb8cf425024a612258f6ec495a19219c54a760a54b2b",
+      "width": 29,
+      "height": 26,
+      "mode": "RGBA",
+      "path": "project/assets/ui/settings/slider_handle_normal.png",
+      "kind": "image",
+      "category": "系统设置页素材",
+      "status": "required",
+      "purpose": "系统设置页素材：slider_handle_normal.png",
+      "used_by": [
+        "project/scenes/settings_screen.tscn",
+        "project/scripts/ui/settings_screen.gd"
+      ]
+    },
+    {
+      "bytes": 858,
+      "sha256": "2e729016bbc9ddf2a5b5f9ca4cadc9d5814f807cddecffb3a1bdfa3d1de3a919",
+      "width": 29,
+      "height": 26,
+      "mode": "RGBA",
+      "path": "project/assets/ui/settings/slider_handle_pressed.png",
+      "kind": "image",
+      "category": "系统设置页素材",
+      "status": "required",
+      "purpose": "系统设置页素材：slider_handle_pressed.png",
+      "used_by": [
+        "project/scripts/ui/settings_screen.gd"
+      ]
+    },
+    {
+      "bytes": 821,
+      "sha256": "adda81d74cec519632171954c79c1c9bd9911188b6480389a70888f96cd24d03",
+      "width": 477,
+      "height": 12,
+      "mode": "RGBA",
+      "path": "project/assets/ui/settings/slider_track.png",
+      "kind": "image",
+      "category": "系统设置页素材",
+      "status": "required",
+      "purpose": "系统设置页素材：slider_track.png",
+      "used_by": [
+        "project/scenes/settings_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 13153520,
+      "sha256": "04cd127eef790a7bf1b6320586cbd8282a520005f0fcde7296b6612c4c0a6468",
+      "path": "project/assets/ui/settings/fonts/source_han_serif_cn_bold.otf",
+      "kind": "font",
+      "category": "设置页/面板字体",
+      "status": "required",
+      "purpose": "设置页加粗字体",
+      "used_by": [
+        "project/scenes/settings_screen.tscn"
+      ]
+    },
+    {
+      "bytes": 23861812,
+      "sha256": "d975b0960c521878e978971afd2ba613ff259e9f26ee4d75623647d657c9f8c9",
+      "path": "project/assets/ui/settings/fonts/source_han_serif_sc_semibold.otf",
+      "kind": "font",
+      "category": "设置页/面板字体",
+      "status": "required",
+      "purpose": "设置页/存读档界面 SemiBold 字体",
+      "used_by": [
+        "project/scenes/continue_screen.tscn",
+        "project/scenes/settings_screen.tscn",
+        "project/scenes/story_saveload_panel.tscn",
+        "project/scenes/story_screen.tscn",
+        "project/scripts/ui/story_plotmap_panel.gd",
+        "project/scripts/ui/story_saveload_panel.gd"
+      ]
+    },
+    {
+      "bytes": 16543,
+      "sha256": "ae11df0f70c35cf136cbb3e60c28a8c33a425e78b272529707ef6026b7ac8000",
+      "width": 1920,
+      "height": 1080,
+      "mode": "RGBA",
+      "path": "project/assets/ui/exit_confirmation/smallwindow_b_bg.png",
+      "kind": "image",
+      "category": "退出确认弹窗素材",
+      "status": "required",
+      "purpose": "退出确认弹窗素材：smallwindow_b_bg.png",
+      "used_by": [
+        "project/scenes/exit_confirmation.tscn"
+      ]
+    },
+    {
+      "bytes": 9347,
+      "sha256": "7653b2e51233488ed1ba3b849272b41fce2a10bf7ec38cc3f4ff48a196cc99f2",
+      "width": 298,
+      "height": 68,
+      "mode": "RGBA",
+      "path": "project/assets/ui/exit_confirmation/smallwindow_button_cancel_click.png",
+      "kind": "image",
+      "category": "退出确认弹窗素材",
+      "status": "required",
+      "purpose": "退出确认弹窗素材：smallwindow_button_cancel_click.png",
+      "used_by": [
+        "project/scenes/exit_confirmation.tscn"
+      ]
+    },
+    {
+      "bytes": 6228,
+      "sha256": "a51a4026fe26cc8e890dff1840d0db2ff1e268a789c96519d5040b318259c924",
+      "width": 298,
+      "height": 68,
+      "mode": "RGBA",
+      "path": "project/assets/ui/exit_confirmation/smallwindow_button_cancel_normal.png",
+      "kind": "image",
+      "category": "退出确认弹窗素材",
+      "status": "required",
+      "purpose": "退出确认弹窗素材：smallwindow_button_cancel_normal.png",
+      "used_by": [
+        "project/scenes/exit_confirmation.tscn"
+      ]
+    },
+    {
+      "bytes": 9663,
+      "sha256": "2751d40fadaa53d9ad1a05b0421d4d0c2a60511f487a1c9b549ec31693d8fe2c",
+      "width": 298,
+      "height": 68,
+      "mode": "RGBA",
+      "path": "project/assets/ui/exit_confirmation/smallwindow_button_sure_click.png",
+      "kind": "image",
+      "category": "退出确认弹窗素材",
+      "status": "required",
+      "purpose": "退出确认弹窗素材：smallwindow_button_sure_click.png",
+      "used_by": [
+        "project/scenes/exit_confirmation.tscn"
+      ]
+    },
+    {
+      "bytes": 6367,
+      "sha256": "11ab0e1abcd124cd420730e5eb7a38d7b8f171a14d99102703a463f833ba0735",
+      "width": 298,
+      "height": 68,
+      "mode": "RGBA",
+      "path": "project/assets/ui/exit_confirmation/smallwindow_button_sure_normal.png",
+      "kind": "image",
+      "category": "退出确认弹窗素材",
+      "status": "required",
+      "purpose": "退出确认弹窗素材：smallwindow_button_sure_normal.png",
+      "used_by": [
+        "project/scenes/exit_confirmation.tscn"
+      ]
+    },
+    {
+      "bytes": 7456,
+      "sha256": "3138c0fe6f6a1c6c47b66795103c1e0161e216f557e0a493a031b1cc52bf8980",
+      "width": 302,
+      "height": 43,
+      "mode": "RGBA",
+      "path": "project/assets/ui/exit_confirmation/smallwindow_text.png",
+      "kind": "image",
+      "category": "退出确认弹窗素材",
+      "status": "required",
+      "purpose": "退出确认弹窗素材：smallwindow_text.png",
+      "used_by": [
+        "project/scenes/exit_confirmation.tscn"
+      ]
+    }
+  ],
+  "private_content_inputs": [
+    {
+      "path": "序章.txt",
+      "note": "原始序章文本（构建 chapter.json 的行号来源，私有内容）",
+      "present": true,
+      "bytes": 40197,
+      "sha256": "4df74d7f9f44837efff079f156cceeebc1b7aef7ece8fb437a5b19b69c628f91",
+      "type": "file"
+    },
+    {
+      "path": "序章_演出脚本_初稿.md",
+      "note": "最新版演出脚本（chapter.json 的镜头/对白/画面调度来源，私有内容）",
+      "present": true,
+      "bytes": 81985,
+      "sha256": "33b6667b5137a892879373b1797cc91076742095fcdf2dfcdcb44ee9f9985410",
+      "type": "file"
+    },
+    {
+      "path": "饿殍余生渡_成品图_20261230.zip",
+      "note": "2026-12-30 成品图压缩包（构建 chapter.json 时优先采用的成品素材包）",
+      "present": true,
+      "bytes": 70248258,
+      "sha256": "b1db6cdaf85fc2c3651bb2d7a380ad17e5897046a76986b6331ffd35392e178a",
+      "type": "file"
+    },
+    {
+      "path": "哀鸿素材/哀鸿：城破十日记 全图片",
+      "note": "私有素材根目录（placeholder/选定素材来源；开发机本地文件，不随仓库分发）",
+      "present": true,
+      "type": "directory",
+      "file_count": 1228,
+      "bytes": 2526773684
+    },
+    {
+      "path": "序章_补图清单_v1.md",
+      "note": "旧版补图清单（仅本地参考）",
+      "present": true,
+      "bytes": 4711,
+      "sha256": "7bcb715542f89fa397845bd4f83b3428be0e730b9e0500b5e89d5c88480264b5",
+      "type": "file"
+    },
+    {
+      "path": "序章_夜谈补图清单_v2.md",
+      "note": "夜谈补图清单（仅本地参考）",
+      "present": true,
+      "bytes": 4868,
+      "sha256": "0c7f02da1376779841acf01069d4396011bb4f0d5bc0af26ab64cc8d509a82fb",
+      "type": "file"
+    }
+  ]
+}

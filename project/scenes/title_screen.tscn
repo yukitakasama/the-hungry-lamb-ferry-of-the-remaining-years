@@ -1,0 +1,375 @@
+[gd_scene load_steps=30 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/title_screen.gd" id="1_title"]
+[ext_resource type="Texture2D" path="res://assets/ui/title/title_bg.png" id="2_bg"]
+[ext_resource type="Texture2D" path="res://assets/ui/title/title_characters.png" id="3_characters"]
+[ext_resource type="Texture2D" path="res://assets/ui/title/title_logo.png" id="4_logo"]
+[ext_resource type="Texture2D" path="res://assets/ui/title/title_button_start_normal.png" id="5_start_n"]
+[ext_resource type="Texture2D" path="res://assets/ui/title/title_button_start_click.png" id="6_start_c"]
+[ext_resource type="Texture2D" path="res://assets/ui/title/title_button_continue_normal.png" id="7_continue_n"]
+[ext_resource type="Texture2D" path="res://assets/ui/title/title_button_continue_click.png" id="8_continue_c"]
+[ext_resource type="Texture2D" path="res://assets/ui/title/title_button_load_normal.png" id="9_load_n"]
+[ext_resource type="Texture2D" path="res://assets/ui/title/title_button_load_click.png" id="10_load_c"]
+[ext_resource type="Texture2D" path="res://assets/ui/title/title_button_extra_normal.png" id="11_extra_n"]
+[ext_resource type="Texture2D" path="res://assets/ui/title/title_button_extra_click.png" id="12_extra_c"]
+[ext_resource type="Texture2D" path="res://assets/ui/title/title_button_sys_normal.png" id="13_sys_n"]
+[ext_resource type="Texture2D" path="res://assets/ui/title/title_button_sys_click.png" id="14_sys_c"]
+[ext_resource type="Texture2D" path="res://assets/ui/title/title_button_exit_normal.png" id="15_exit_n"]
+[ext_resource type="Texture2D" path="res://assets/ui/title/title_button_exit_click.png" id="16_exit_c"]
+[ext_resource type="PackedScene" path="res://scenes/settings_screen.tscn" id="17_settings"]
+[ext_resource type="PackedScene" path="res://scenes/exit_confirmation.tscn" id="18_exit_confirmation"]
+[ext_resource type="PackedScene" path="res://scenes/continue_screen.tscn" id="19_continue"]
+[ext_resource type="PackedScene" path="res://scenes/extra_screen.tscn" id="20_extra"]
+[ext_resource type="Shader" path="res://assets/ui/title/title_motion.gdshader" id="21_motion"]
+[ext_resource type="Texture2D" path="res://assets/ui/title/title_motion_mask.png" id="22_motion_mask"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+bg_color = Color(0.055, 0.063, 0.067, 0.97)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.66, 0.55, 0.34, 0.9)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+shadow_color = Color(0, 0, 0, 0.55)
+shadow_size = 24
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_button_normal"]
+bg_color = Color(0.1, 0.115, 0.12, 0.96)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.45, 0.39, 0.28, 0.9)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_button_hover"]
+bg_color = Color(0.18, 0.19, 0.18, 0.98)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.78, 0.63, 0.34, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_button_pressed"]
+bg_color = Color(0.24, 0.22, 0.16, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.95, 0.76, 0.38, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_button_focus"]
+bg_color = Color(0, 0, 0, 0)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.9, 0.71, 0.34, 1)
+corner_radius_top_left = 5
+corner_radius_top_right = 5
+corner_radius_bottom_right = 5
+corner_radius_bottom_left = 5
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_title_motion"]
+shader = ExtResource("21_motion")
+shader_parameter/source_texture = ExtResource("2_bg")
+shader_parameter/motion_mask = ExtResource("22_motion_mask")
+shader_parameter/motion_strength = 1.0
+shader_parameter/flow_speed = 1.0
+shader_parameter/time_override = -1.0
+
+[node name="TitleScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_title")
+
+[node name="Background" type="TextureRect" parent="."]
+texture_filter = 1
+material = SubResource("ShaderMaterial_title_motion")
+layout_mode = 0
+offset_left = -120.0
+offset_top = 0.0
+offset_right = 2040.0
+offset_bottom = 1080.0
+mouse_filter = 2
+texture = ExtResource("2_bg")
+expand_mode = 1
+stretch_mode = 3
+
+[node name="Characters" type="TextureRect" parent="."]
+visible = false
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("3_characters")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Logo" type="TextureRect" parent="."]
+texture_filter = 1
+layout_mode = 0
+offset_right = 443.0
+offset_bottom = 544.0
+mouse_filter = 2
+texture = ExtResource("4_logo")
+expand_mode = 1
+stretch_mode = 0
+
+[node name="Menu" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="StartButton" type="TextureButton" parent="Menu"]
+unique_name_in_owner = true
+texture_filter = 1
+layout_mode = 0
+offset_left = 140.5
+offset_top = 565.0
+offset_right = 403.5
+offset_bottom = 659.0
+focus_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("5_start_n")
+texture_pressed = ExtResource("6_start_c")
+texture_hover = ExtResource("5_start_n")
+texture_focused = ExtResource("5_start_n")
+ignore_texture_size = true
+stretch_mode = 0
+tooltip_text = "从头开始"
+
+[node name="ContinueButton" type="TextureButton" parent="Menu"]
+unique_name_in_owner = true
+texture_filter = 1
+layout_mode = 0
+offset_left = 140.5
+offset_top = 665.0
+offset_right = 403.5
+offset_bottom = 759.0
+focus_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("7_continue_n")
+texture_pressed = ExtResource("8_continue_c")
+texture_hover = ExtResource("7_continue_n")
+texture_focused = ExtResource("7_continue_n")
+ignore_texture_size = true
+stretch_mode = 0
+tooltip_text = "继续旅途"
+
+[node name="LoadButton" type="TextureButton" parent="Menu"]
+unique_name_in_owner = true
+texture_filter = 1
+layout_mode = 0
+offset_left = 140.5
+offset_top = 759.0
+offset_right = 403.5
+offset_bottom = 853.0
+focus_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("9_load_n")
+texture_pressed = ExtResource("10_load_c")
+texture_hover = ExtResource("9_load_n")
+texture_focused = ExtResource("9_load_n")
+ignore_texture_size = true
+stretch_mode = 0
+tooltip_text = "思绪整理"
+
+[node name="ExtraButton" type="TextureButton" parent="Menu"]
+unique_name_in_owner = true
+texture_filter = 1
+layout_mode = 0
+offset_left = 140.5
+offset_top = 865.0
+offset_right = 403.5
+offset_bottom = 959.0
+focus_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("11_extra_n")
+texture_pressed = ExtResource("12_extra_c")
+texture_hover = ExtResource("11_extra_n")
+texture_focused = ExtResource("11_extra_n")
+ignore_texture_size = true
+stretch_mode = 0
+tooltip_text = "驻足回想"
+
+[node name="SysButton" type="TextureButton" parent="Menu"]
+unique_name_in_owner = true
+texture_filter = 1
+layout_mode = 0
+offset_left = 1657.3
+offset_top = 968.2
+offset_right = 1769.1
+offset_bottom = 1080.0
+focus_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("13_sys_n")
+texture_pressed = ExtResource("14_sys_c")
+texture_hover = ExtResource("13_sys_n")
+texture_focused = ExtResource("13_sys_n")
+ignore_texture_size = true
+stretch_mode = 0
+tooltip_text = "设置"
+
+[node name="ExitButton" type="TextureButton" parent="Menu"]
+unique_name_in_owner = true
+texture_filter = 1
+layout_mode = 0
+offset_left = 1785.2
+offset_top = 968.2
+offset_right = 1897.0
+offset_bottom = 1080.0
+focus_mode = 2
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("15_exit_n")
+texture_pressed = ExtResource("16_exit_c")
+texture_hover = ExtResource("15_exit_n")
+texture_focused = ExtResource("15_exit_n")
+ignore_texture_size = true
+stretch_mode = 0
+tooltip_text = "退出"
+
+[node name="SettingsScreen" parent="." instance=ExtResource("17_settings")]
+unique_name_in_owner = true
+visible = false
+
+[node name="ContinueScreen" parent="." instance=ExtResource("19_continue")]
+unique_name_in_owner = true
+visible = false
+
+[node name="ExtraScreen" parent="." instance=ExtResource("20_extra")]
+unique_name_in_owner = true
+visible = false
+
+[node name="ExitConfirmation" parent="." instance=ExtResource("18_exit_confirmation")]
+unique_name_in_owner = true
+visible = false
+
+[node name="Fade" type="ColorRect" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0)
+
+[node name="Modal" type="Control" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+
+[node name="Backdrop" type="ColorRect" parent="Modal"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+color = Color(0.015, 0.018, 0.02, 0.62)
+
+[node name="Panel" type="PanelContainer" parent="Modal"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -340.0
+offset_top = -180.0
+offset_right = 340.0
+offset_bottom = 180.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="Margin" type="MarginContainer" parent="Modal/Panel"]
+layout_mode = 2
+theme_override_constants/margin_left = 38
+theme_override_constants/margin_top = 30
+theme_override_constants/margin_right = 38
+theme_override_constants/margin_bottom = 28
+
+[node name="VBox" type="VBoxContainer" parent="Modal/Panel/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 18
+alignment = 1
+
+[node name="ModalTitle" type="Label" parent="Modal/Panel/Margin/VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.93, 0.84, 0.62, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.8)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 36
+text = "占位页"
+horizontal_alignment = 1
+
+[node name="Divider" type="HSeparator" parent="Modal/Panel/Margin/VBox"]
+layout_mode = 2
+theme_override_colors/separator = Color(0.54, 0.46, 0.31, 0.8)
+
+[node name="ModalBody" type="Label" parent="Modal/Panel/Margin/VBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(620, 120)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.86, 0.87, 0.83, 1)
+theme_override_font_sizes/font_size = 23
+text = "此功能将在后续版本开放。"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="CloseButton" type="Button" parent="Modal/Panel/Margin/VBox"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(180, 54)
+layout_mode = 2
+size_flags_horizontal = 4
+focus_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.9, 0.91, 0.87, 1)
+theme_override_colors/font_hover_color = Color(1, 0.9, 0.61, 1)
+theme_override_colors/font_pressed_color = Color(1, 0.82, 0.43, 1)
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_button_normal")
+theme_override_styles/hover = SubResource("StyleBoxFlat_button_hover")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_button_pressed")
+theme_override_styles/focus = SubResource("StyleBoxFlat_button_focus")
+text = "返 回"

@@ -1,0 +1,60 @@
+# Godot 生成缓存与导出产物（不提交）
+.godot/
+project/.godot/
+.export_tools/
+project/.export_tools/
+tmp/
+build/
+*.tmp
+*.gd.map
+project/.gdmaim/source_maps/
+project/.gdmaim/cache/
+project/.gdmaim/backup/
+.gdmaim/source_maps/
+.gdmaim/cache/
+.gdmaim/backup/
+__pycache__/
+*.pyc
+
+# 验收、输出与临时环境（本地保留）
+verification/
+outputs/
+.tmp_quark_profile/
+
+# ============================================================
+# 素材与游戏内容：不随 MIT 代码仓库开源/分发
+# 期望的仓库相对路径、规格与校验值见 ASSET_INDEX.md / docs/assets.manifest.json
+# ============================================================
+# 图像、音频、字体、视频、压缩包、表格
+*.png
+*.jpg
+*.jpeg
+*.wav
+*.ogg
+*.mp3
+*.otf
+*.ttf
+*.ogv
+*.webm
+*.mp4
+*.zip
+*.xlsx
+# Godot 为本地素材生成的导入元数据（素材补齐后由编辑器重新生成）
+project/assets/ui/**/*.import
+project/icon.png.import
+project/icon.png.uid
+# 剧情运行数据与私有剧本/素材清单（由本地私有内容生成）
+/project/assets/ui/story/prologue/chapter.json
+/project/assets/ui/story/movie/
+/序章.txt
+/序章_演出脚本_初稿.md
+/序章_补图清单_v1.md
+/序章_夜谈补图清单_v2.md
+/序章演出脚本_最新版及素材_*/
+/分享包清单.txt
+/饿殍余生渡_成品图_*.zip
+/1FA3DA9FF7BDF5CD3B22DA31AE0C6CF2.png
+# 其他项目/私有素材包（仅本机保留）
+/哀鸿素材/
+/哀鸿素材*
+/可复用背景图*

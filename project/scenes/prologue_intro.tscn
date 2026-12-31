@@ -1,0 +1,204 @@
+[gd_scene load_steps=11 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/prologue_intro.gd" id="1_script"]
+[ext_resource type="Shader" path="res://assets/ui/story/intro/backdrop.gdshader" id="2_backdrop_shader"]
+[ext_resource type="Shader" path="res://assets/ui/story/intro/character_panel.gdshader" id="3_panel_shader"]
+[ext_resource type="Texture2D" path="res://assets/ui/story/intro/intro_character.jpg" id="4_character"]
+[ext_resource type="Shader" path="res://assets/ui/story/intro/ink_band.gdshader" id="5_band_shader"]
+[ext_resource type="FontFile" path="res://assets/ui/story/fonts/source_han_serif_cn_bold.otf" id="6_serif_bold"]
+[ext_resource type="FontFile" path="res://assets/ui/story/intro/MaShanZheng-Regular.ttf" id="7_title_font"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_backdrop"]
+shader = ExtResource("2_backdrop_shader")
+shader_parameter/base_color = Color(0.04, 0.05, 0.068, 1)
+shader_parameter/edge_color = Color(0.055, 0.066, 0.083, 1)
+shader_parameter/vignette_strength = 0.58
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_panel"]
+shader = ExtResource("3_panel_shader")
+shader_parameter/reveal = 0.0
+shader_parameter/zoom = 1.075
+shader_parameter/focus_x = 0.565
+shader_parameter/focus_y = 0.495
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_band"]
+shader = ExtResource("5_band_shader")
+shader_parameter/band_reveal = 0.0
+shader_parameter/band_opacity = 1.0
+
+[sub_resource type="FontVariation" id="FontVariation_meta"]
+base_font = ExtResource("6_serif_bold")
+spacing_glyph = 2
+
+[node name="PrologueIntro" type="Control"]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 0
+script = ExtResource("1_script")
+
+[node name="Backdrop" type="ColorRect" parent="."]
+unique_name_in_owner = true
+material = SubResource("ShaderMaterial_backdrop")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="CharacterPanel" type="TextureRect" parent="."]
+unique_name_in_owner = true
+z_index = 1
+texture_filter = 1
+material = SubResource("ShaderMaterial_panel")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("4_character")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="InkBand" type="ColorRect" parent="."]
+unique_name_in_owner = true
+material = SubResource("ShaderMaterial_band")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="TextGroup" type="Control" parent="."]
+unique_name_in_owner = true
+z_index = 2
+modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="ChapterMeta" type="Control" parent="TextGroup"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_right = 480.0
+offset_bottom = 240.0
+mouse_filter = 2
+
+[node name="MetaChapter" type="Label" parent="TextGroup/ChapterMeta"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 300.0
+offset_top = 458.0
+offset_right = 445.0
+offset_bottom = 496.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.8, 0.82, 0.79, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.7)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_fonts/font = SubResource("FontVariation_meta")
+theme_override_font_sizes/font_size = 22
+text = "-  良  -"
+vertical_alignment = 1
+
+[node name="MetaPrologue" type="Label" parent="TextGroup/ChapterMeta"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 300.0
+offset_top = 498.0
+offset_right = 475.0
+offset_bottom = 536.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.8, 0.82, 0.79, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.7)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_fonts/font = SubResource("FontVariation_meta")
+theme_override_font_sizes/font_size = 22
+text = "-  序章  -"
+vertical_alignment = 1
+
+[node name="TitleGlow" type="Label" parent="TextGroup"]
+unique_name_in_owner = true
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 452.0
+offset_top = 405.0
+offset_right = 705.0
+offset_bottom = 565.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(1, 1, 1, 0.3)
+theme_override_colors/font_outline_color = Color(0.95, 0.98, 1, 0.6)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("7_title_font")
+theme_override_font_sizes/font_size = 108
+text = "同舟"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ChapterTitle" type="Label" parent="TextGroup"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 452.0
+offset_top = 405.0
+offset_right = 705.0
+offset_bottom = 565.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.96, 0.97, 0.95, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.78)
+theme_override_constants/shadow_offset_x = 3
+theme_override_constants/shadow_offset_y = 4
+theme_override_constants/shadow_outline_size = 2
+theme_override_fonts/font = ExtResource("7_title_font")
+theme_override_font_sizes/font_size = 108
+text = "同舟"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="YearGlow" type="Label" parent="TextGroup"]
+unique_name_in_owner = true
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+offset_left = 724.0
+offset_top = 460.0
+offset_right = 925.0
+offset_bottom = 532.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(1, 1, 1, 0.25)
+theme_override_colors/font_outline_color = Color(0.95, 0.98, 1, 0.55)
+theme_override_constants/outline_size = 7
+theme_override_fonts/font = SubResource("FontVariation_meta")
+theme_override_font_sizes/font_size = 46
+text = "1645年"
+vertical_alignment = 1
+
+[node name="YearLabel" type="Label" parent="TextGroup"]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 724.0
+offset_top = 460.0
+offset_right = 925.0
+offset_bottom = 532.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.93, 0.94, 0.91, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.7)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 3
+theme_override_fonts/font = SubResource("FontVariation_meta")
+theme_override_font_sizes/font_size = 46
+text = "1645年"
+vertical_alignment = 1
