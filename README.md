@@ -1,5 +1,7 @@
 # 饿殍：余生渡 · 序章视觉小说与系统 UI 工程
 
+**The Hungry Lamb: Ferry of the Remaining Years** — Prologue Visual Novel & System UI Prototype
+
 Godot 4.7.2 工程：标题主界面、5.2 秒“同舟 1645年”序章入场演出、“继续旅途”“驻足回想”、系统设置、退出确认，以及截止到原文 L310、共 299 句的序章视觉小说舞台。序章已支持真实 32 档存读档、剧情导图、历史记录与演出内设置。
 
 ## 开源许可与仓库边界
