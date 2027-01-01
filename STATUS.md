@@ -70,10 +70,12 @@
 实际执行：
 
 - `npm test`（完整本地工作区，Node.js）：26 个测试项，26 通过、0 失败，包含公开静态检查及仅完整工作区可做的私有剧情/素材/翻译/生产包/APK 哈希核对。CI 环境无私有内容时，对应项会显式跳过。
+- 干净公开克隆（无私有内容）的 `npm test`：26 项中 22 通过、4 项按条件显式跳过、0 失败；说明公开 CI 可独立运行，私有的剧情/素材/翻译/生产包/APK 校验不被误报为通过。
 - `npm run agent:manifest` 与快照 SHA-256：实际重建清单成功（57 个文件），随后 `npm test` 验证每个上游文件的字节数、SHA-256 与 `agent/UPSTREAM.json` 一致；MCP JSON/TOML/Shell 模板均保留占位符，测试全部通过。
+- GitHub Actions：提交 `259c06f` 的首次 `Repository CI` 运行（run `53153199629`，<https://github.com/yukitakasama/the-hungry-lamb-ferry-of-the-remaining-years/actions/runs/53153199629>）在 `repository-checks` 任务成功，日志汇总 26 项、22 通过、4 跳过、0 失败。随后把 `actions/checkout`、`actions/setup-node` 升级到 `v7.0.1`/`v7.2.0` 以消除 Node 20 Action 弃用警告；新提交的远端结果以该次 Actions 页面为准。
 - `git diff --check`、暂存文件清单与 `git ls-files`：本次只新增/更新规范、测试、CI、契约、上游公开 Skill/MCP 模板及说明；无私有素材/剧情/翻译/构建产物或真实令牌。
 - 本地 APK 哈希与产物存在性：与迁移时一致，APK 校验 OK；本轮未重新构建、未启动成品、未做真机测试。
-- GitHub Actions 远端结果不在仓库文档里预写；以对应提交在 GitHub Actions 中的 `repository-checks` 实际结果为准。
+- 远端 CI 只验证公开内容；每次新提交的远端结果以对应提交在 GitHub Actions 中的 `repository-checks` 实际结果为准，不在提交前预写。
 
 ### 迁移时验证（2027-01-01）
 
