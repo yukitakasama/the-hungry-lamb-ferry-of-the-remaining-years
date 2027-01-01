@@ -5,6 +5,7 @@
 ## 1. 引擎与工程基线
 
 - 制作工具：NarraLeaf Studio。
+- 引擎源码上游：[`NarraLeaf/NarraLeaf-Studio`](https://github.com/NarraLeaf/NarraLeaf-Studio)，默认分支 `master`；本次核对到最新 Release 为 `v2.0.5`（标签提交 `3b2a3689d76b5dd7f0c38aae12dd382725bc6719`）。该仓库是独立引擎上游，不是本游戏项目远端。
 - 本地生产包（桌面与 Web 暂存包的 `pack.json`）记录 `runtimeVersion: "2.0.5"`、`engineVersion: "1.5.0"`、包 `schemaVersion: 2`。
 - 工程版本 `1.0.0`，应用标识 `the-hungry-lamb-ferry-of-the-remaining-years`，设计分辨率 1920×1080。
 - 编辑器数据的结构版本：剧情文档 `schemaVersion: 33`，界面文档 `schemaVersion: 15`，蓝图文档 `schemaVersion: 14`，角色服务 `version: 2`。
