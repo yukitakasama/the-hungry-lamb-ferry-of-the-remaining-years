@@ -78,7 +78,7 @@
 - [写作规范](docs/WRITING_STYLE_GUIDE.md)：语言、术语、格式、事实与验证表述、隐私与版权边界。
 - [PR 规范](docs/PR_GUIDELINES.md)：分支与标题、风险分级（R0/R1/R2）、描述必须包含的内容和各类型变更的附加要求。
 - [Review 规范](docs/REVIEW_GUIDELINES.md)：评审流程、评论分级、检查清单与批准含义。
-- [合并标准](docs/MERGE_CRITERIA.md)：必需的 CI 与批准条件、squash/rebase 规则、单人维护例外和分支保护建议。
+- [合并标准](docs/MERGE_CRITERIA.md)：必需的 CI 与批准条件、squash/rebase 规则、单人维护例外、管理员例外和已启用的分支保护配置。
 - [引擎 Skill 与 MCP 接入](agent/README.md)：如何启用 Studio 内置 MCP、各客户端模板、Skill 安装与上游同步。
 
 仓库检查使用 Node.js 22+ 与 Git，无第三方 npm 依赖：
@@ -88,6 +88,8 @@ npm test
 ```
 
 它校验工程 JSON 与 `config/repo-contract.json` 的一致性、公开边界与忽略规则、敏感信息与个人路径、Markdown 链接/格式、契约数字同步，以及上游 Skill/MCP 快照的完整性和占位符。完整工作区存在私有内容时还会额外核对剧情、素材、翻译、生产包和本地产物哈希；公开克隆会明确跳过这些私有检查。GitHub Actions 工作流 [`.github/workflows/ci.yml`](.github/workflows/ci.yml) 在 PR 与 `main` 推送时运行同一命令，必需检查名为 `repository-checks`。
+
+`main` 已在 GitHub 启用分支保护：PR 合并、检查最新且分支为最新、批准与 CODEOWNER 审查、解决对话、线性历史和禁止强推/删除；管理员例外与单人维护说明见合并标准与 [`STATUS.md`](STATUS.md)。
 
 ## 目录结构
 
