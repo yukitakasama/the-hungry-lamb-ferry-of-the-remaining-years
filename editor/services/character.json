@@ -1,0 +1,356 @@
+{
+  "characters": [
+    {
+      "profile": {
+        "appearance": {
+          "avatars": {
+            "p17i": {
+              "baked": "f23fb8a9"
+            },
+            "p28b": {
+              "baked": "3995a925"
+            },
+            "p35i": {
+              "baked": "725dfdd0"
+            },
+            "p43i": {
+              "baked": "e007336e"
+            },
+            "p50o": {
+              "baked": "2cc7be52"
+            },
+            "p6x0": {
+              "baked": "28281fd1"
+            },
+            "p7n0": {
+              "baked": "bdb67c32"
+            }
+          },
+          "defaultPoseId": "p17i",
+          "kind": "preset",
+          "poses": [
+            {
+              "assetId": "211aa1d6-4c0f-4376-b7ea-3a160819db99",
+              "id": "p17i",
+              "name": "normal",
+              "portrait": {
+                "h": 0.19045059394836428,
+                "w": 0.4125283623430273,
+                "x": 0.3162959797718034,
+                "y": 0
+              }
+            },
+            {
+              "assetId": "c0b560f1-88f7-4853-93b9-51cf905080c5",
+              "id": "p28b",
+              "name": "worried",
+              "portrait": {
+                "h": 0.19017822456359865,
+                "w": 0.41193839255653136,
+                "x": 0.3165881759423211,
+                "y": 0
+              }
+            },
+            {
+              "assetId": "2437f1bf-95dc-4795-9175-086bef7cbc50",
+              "id": "p35i",
+              "name": "playful",
+              "portrait": {
+                "h": 0.1902529926300049,
+                "w": 0.412100345046942,
+                "x": 0.3167812175268731,
+                "y": 0
+              }
+            },
+            {
+              "assetId": "9112dc49-0d99-48a9-bb9c-eb50c66d72fa",
+              "id": "p43i",
+              "name": "angry",
+              "portrait": {
+                "h": 0.18982725524902347,
+                "w": 0.41117817021449127,
+                "x": 0.31689319817167755,
+                "y": 0
+              }
+            },
+            {
+              "assetId": "06edf55a-0b69-4815-b8e0-176c6fa8b58d",
+              "id": "p50o",
+              "name": "happy",
+              "portrait": {
+                "h": 0.1900050964355469,
+                "w": 0.411563385780968,
+                "x": 0.3166273605952624,
+                "y": 0
+              }
+            },
+            {
+              "assetId": "f4230ffa-5475-442a-96e7-5c4a2de1a11f",
+              "id": "p6x0",
+              "name": "resigned",
+              "portrait": {
+                "h": 0.1901896266937256,
+                "w": 0.411963090311319,
+                "x": 0.3169824641534137,
+                "y": 0
+              }
+            },
+            {
+              "assetId": "1b629569-e537-40b9-b2cc-959a380e358d",
+              "id": "p7n0",
+              "name": "firm",
+              "portrait": {
+                "h": 0.19031404876708988,
+                "w": 0.4122325966074149,
+                "x": 0.3165608857082546,
+                "y": 0
+              }
+            }
+          ]
+        },
+        "attributes": {},
+        "color": "#FFF2DB",
+        "description": "",
+        "entranceTransform": {
+          "position": {
+            "xalign": 0.5,
+            "xoffset": 0,
+            "yalign": 0.5,
+            "yoffset": -427
+          },
+          "zoom": 0.87
+        },
+        "groupId": "771a0d76-ff77-4cf8-a034-57bedb9a7275",
+        "id": "801be1fd-4d8d-410a-b298-de1320ccafe6",
+        "name": "满穗",
+        "nicknames": [],
+        "tags": [],
+        "thumbnail": null
+      }
+    },
+    {
+      "profile": {
+        "appearance": {
+          "avatars": {
+            "p8ti": {
+              "baked": "d7c778d1"
+            },
+            "p9z7": {
+              "baked": "902a40f8"
+            },
+            "pani": {
+              "baked": "2b889495"
+            },
+            "pbf1": {
+              "baked": "92f86440"
+            },
+            "pcr7": {
+              "baked": "41747122"
+            },
+            "pdyo": {
+              "baked": "d9bec9d7"
+            },
+            "pes2": {
+              "baked": "38b53add"
+            },
+            "pfci": {
+              "baked": "3e1b77d3"
+            },
+            "pgmz": {
+              "baked": "b5932e07"
+            }
+          },
+          "defaultPoseId": "p8ti",
+          "kind": "preset",
+          "poses": [
+            {
+              "assetId": "2d13e347-e5c6-4c27-ba95-af3bce366c07",
+              "id": "p8ti",
+              "name": "normal",
+              "portrait": {
+                "h": 0.1502243061065674,
+                "w": 0.36286359886433595,
+                "x": 0.2887643367627487,
+                "y": 0
+              }
+            },
+            {
+              "assetId": "319a7650-b6ff-4dee-aa6b-f489ff19494a",
+              "id": "p9z7",
+              "name": "curious",
+              "portrait": {
+                "h": 0.14996559524536135,
+                "w": 0.36223868831160605,
+                "x": 0.282592790467676,
+                "y": 0
+              }
+            },
+            {
+              "assetId": "92d5d62f-59b7-4853-886a-75051ee7a59e",
+              "id": "pani",
+              "name": "stunned",
+              "portrait": {
+                "h": 0.1495667476654053,
+                "w": 0.3612752805115492,
+                "x": 0.2896120541722129,
+                "y": 0
+              }
+            },
+            {
+              "assetId": "1c1b8234-0990-4fef-b890-5448be44460b",
+              "id": "pbf1",
+              "name": "helpless",
+              "portrait": {
+                "h": 0.15010485076904298,
+                "w": 0.36257505705108956,
+                "x": 0.2889236961178284,
+                "y": 0
+              }
+            },
+            {
+              "assetId": "efb07cbe-e72a-4064-8bca-061316312153",
+              "id": "pcr7",
+              "name": "satisfied",
+              "portrait": {
+                "h": 0.15178068351745608,
+                "w": 0.36662299521731756,
+                "x": 0.2871305457424001,
+                "y": 0
+              }
+            },
+            {
+              "assetId": "c2104e05-881f-4a82-beb7-7d920aa2b2ba",
+              "id": "pdyo",
+              "name": "firm",
+              "portrait": {
+                "h": 0.15039661979675295,
+                "w": 0.36327981889806316,
+                "x": 0.2886907558130392,
+                "y": 0
+              }
+            },
+            {
+              "assetId": "721851b3-9d1d-4ba5-a4a5-ece9df0292aa",
+              "id": "pes2",
+              "name": "surprised",
+              "portrait": {
+                "h": 0.15133764266967775,
+                "w": 0.36555283952390594,
+                "x": 0.28025581324901694,
+                "y": 0
+              }
+            },
+            {
+              "assetId": "c8c4d82b-0851-427a-94e0-a526c3a0a1b9",
+              "id": "pfci",
+              "name": "laugh",
+              "portrait": {
+                "h": 0.1521402645111084,
+                "w": 0.3674915554178708,
+                "x": 0.28660297065548407,
+                "y": 0
+              }
+            },
+            {
+              "assetId": "e6a59448-d34d-4cae-8d29-12275e13d554",
+              "id": "pgmz",
+              "name": "angry",
+              "portrait": {
+                "h": 0.1516346054077149,
+                "w": 0.36627014666710767,
+                "x": 0.28733806834638476,
+                "y": 0
+              }
+            }
+          ]
+        },
+        "attributes": {},
+        "color": "#FFF2DB",
+        "description": "",
+        "entranceTransform": {
+          "position": {
+            "xalign": 0.5,
+            "yalign": 0.5,
+            "yoffset": -22
+          },
+          "zoom": 0.437
+        },
+        "groupId": "771a0d76-ff77-4cf8-a034-57bedb9a7275",
+        "id": "b3c75490-a564-4399-aea3-009795cad89a",
+        "name": "良",
+        "nicknames": [],
+        "tags": [],
+        "thumbnail": null
+      }
+    },
+    {
+      "profile": {
+        "appearance": {
+          "defaultPoseId": null,
+          "kind": "preset",
+          "poses": []
+        },
+        "attributes": {},
+        "color": "#FFF2DB",
+        "description": "",
+        "groupId": "87126832-9c06-4762-93ca-276b3191cab4",
+        "id": "c900680f-6381-4168-93e7-7fb12b0312f1",
+        "name": "店小二",
+        "nicknames": [],
+        "tags": [],
+        "thumbnail": null
+      }
+    },
+    {
+      "profile": {
+        "appearance": {
+          "defaultPoseId": null,
+          "kind": "preset",
+          "poses": []
+        },
+        "attributes": {},
+        "color": "#FFF2DB",
+        "description": "",
+        "groupId": "87126832-9c06-4762-93ca-276b3191cab4",
+        "id": "962a5b03-4231-4360-9403-adf3a1b42dd6",
+        "name": "船夫",
+        "nicknames": [],
+        "tags": [],
+        "thumbnail": null
+      }
+    },
+    {
+      "profile": {
+        "appearance": {
+          "defaultPoseId": null,
+          "kind": "preset",
+          "poses": []
+        },
+        "attributes": {},
+        "color": "#FFF2DB",
+        "description": "",
+        "groupId": "87126832-9c06-4762-93ca-276b3191cab4",
+        "id": "5efb653c-2ece-4bf3-aa5d-20a3ab1a8bd9",
+        "name": "车夫",
+        "nicknames": [],
+        "tags": [],
+        "thumbnail": null
+      }
+    }
+  ],
+  "groups": {
+    "771a0d76-ff77-4cf8-a034-57bedb9a7275": {
+      "createdAt": 1798801554554,
+      "id": "771a0d76-ff77-4cf8-a034-57bedb9a7275",
+      "name": "主角",
+      "updatedAt": 1798801554554
+    },
+    "87126832-9c06-4762-93ca-276b3191cab4": {
+      "createdAt": 1798801571170,
+      "id": "87126832-9c06-4762-93ca-276b3191cab4",
+      "name": "配角",
+      "updatedAt": 1798801571170
+    }
+  },
+  "version": 2
+}

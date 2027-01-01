@@ -1,0 +1,134 @@
+{
+  "colors": [
+    {
+      "builtin": true,
+      "id": "primary",
+      "value": "#C7A157"
+    },
+    {
+      "builtin": true,
+      "id": "secondary",
+      "value": "#736347"
+    },
+    {
+      "builtin": true,
+      "id": "background",
+      "value": "#0E1011"
+    },
+    {
+      "builtin": true,
+      "id": "foreground",
+      "value": "#F5EFE3"
+    },
+    {
+      "builtin": true,
+      "id": "button.primary",
+      "value": "#1A1D1F"
+    },
+    {
+      "builtin": true,
+      "id": "button.secondary",
+      "value": "#3D3829"
+    },
+    {
+      "builtin": true,
+      "id": "button.border",
+      "value": "#736347"
+    },
+    {
+      "builtin": true,
+      "id": "button.text",
+      "value": "#F5EFE3"
+    },
+    {
+      "builtin": true,
+      "id": "button.shadow",
+      "value": "rgba(0,0,0,0.55)"
+    },
+    {
+      "builtin": true,
+      "id": "container.background",
+      "value": "#15171A"
+    },
+    {
+      "builtin": true,
+      "id": "container.border",
+      "value": "#736347"
+    },
+    {
+      "builtin": true,
+      "id": "container.shadow",
+      "value": "rgba(0,0,0,0.55)"
+    },
+    {
+      "builtin": true,
+      "id": "text.primary",
+      "value": "#F5EFE3"
+    },
+    {
+      "builtin": true,
+      "id": "text.muted",
+      "value": "#B8B5A8"
+    },
+    {
+      "builtin": true,
+      "id": "textInput.background",
+      "value": "#0E1011"
+    },
+    {
+      "builtin": true,
+      "id": "textInput.border",
+      "value": "#736347"
+    },
+    {
+      "builtin": true,
+      "id": "textInput.text",
+      "value": "#F5EFE3"
+    },
+    {
+      "id": "pageBackground",
+      "name": "页面背景",
+      "value": "#0E1011"
+    },
+    {
+      "id": "panel",
+      "name": "面板",
+      "value": "#15171A"
+    },
+    {
+      "id": "raisedFill",
+      "name": "上层填充",
+      "value": "#1A1D1F"
+    },
+    {
+      "id": "subtleText",
+      "name": "弱化文字",
+      "value": "#B8B5A8"
+    },
+    {
+      "id": "hoverBorder",
+      "name": "悬停边框",
+      "value": "#C7A157"
+    },
+    {
+      "id": "selectedFill",
+      "name": "选中填充",
+      "value": "#3D3829"
+    }
+  ],
+  "fonts": [
+    {
+      "assetId": "ba4ee6d2-8628-4e9a-8b3e-c34bd704674c"
+    },
+    {
+      "assetId": "0f008350-e669-42d3-b791-88f62a2d730b"
+    },
+    {
+      "assetId": "633c6d7a-20c1-4307-93c6-db42164ec149"
+    },
+    {
+      "assetId": "4ffa2f52-6049-41db-a422-b7d57b8f154c"
+    }
+  ],
+  "schemaVersion": 3
+}

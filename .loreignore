@@ -1,0 +1,16 @@
+# Written by NarraLeaf Studio when version control was enabled for this project.
+# Studio's own copy of these rules is compiled in and it does not read this file,
+# so editing a line changes what the repository stores without changing what
+# Studio reports.
+
+/dist/
+/editor/cache/
+/editor/assets/remote/
+/scripts/.narraleaf/
+.lore
+.nlstudio
+.git
+.DS_Store
+Thumbs.db
+node_modules
+*.nltmp

@@ -1,0 +1,44 @@
+{
+  "entries": {
+    "1ec1a22c-3a43-45ab-b092-7a636866b31d": {
+      "defaultValue": 0,
+      "description": "序章历史已读最大句序号（跨存档，供剧情导图已读统计）",
+      "id": "1ec1a22c-3a43-45ab-b092-7a636866b31d",
+      "name": "prologue_read",
+      "scope": "persistent",
+      "storageKey": "1ec1a22c-3a43-45ab-b092-7a636866b31d",
+      "valueType": "number"
+    },
+    "99b8e0e5-2c68-4d50-8d28-6d48b903a69a": {
+      "defaultValue": 0,
+      "description": "序章当前句序号（1–299），供剧情导图进度显示",
+      "id": "99b8e0e5-2c68-4d50-8d28-6d48b903a69a",
+      "name": "prologue_line",
+      "scope": "saved",
+      "storageKey": "99b8e0e5-2c68-4d50-8d28-6d48b903a69a",
+      "valueType": "number"
+    },
+    "a1bbd280-c1a5-4828-8734-cd6c3a4761d5": {
+      "defaultValue": "",
+      "id": "a1bbd280-c1a5-4828-8734-cd6c3a4761d5",
+      "name": "地点",
+      "scope": "persistent",
+      "storageKey": "a1bbd280-c1a5-4828-8734-cd6c3a4761d5",
+      "valueType": "string"
+    },
+    "c22dc289-c4f4-4294-bb9c-347ffee31e43": {
+      "defaultValue": "next",
+      "description": "语音断句方式：click 点击后中断 / next 播放下句时中断",
+      "id": "c22dc289-c4f4-4294-bb9c-347ffee31e43",
+      "name": "语音断句",
+      "scope": "persistent",
+      "storageKey": "c22dc289-c4f4-4294-bb9c-347ffee31e43",
+      "valueType": "string"
+    }
+  },
+  "meta": {
+    "createdAt": "2027-01-01T10:42:47.768Z",
+    "updatedAt": "2027-01-01T11:32:45.202Z"
+  },
+  "schemaVersion": 2
+}

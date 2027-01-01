@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 2,
+  "stories": [
+    {
+      "id": "a147ec5d-4e9a-434b-8966-478a3dca8706",
+      "name": "饿殍：余生渡",
+      "documentPath": "editor/story/stories/a147ec5d-4e9a-434b-8966-478a3dca8706/storydoc.json",
+      "createdAt": "2027-01-01T10:52:50.575Z",
+      "updatedAt": "2027-01-01T11:08:38.622Z"
+    }
+  ],
+  "meta": {
+    "createdAt": "2027-01-01T10:42:47.676Z",
+    "updatedAt": "2027-01-01T10:52:50.576Z"
+  },
+  "defaultStoryId": "a147ec5d-4e9a-434b-8966-478a3dca8706"
+}

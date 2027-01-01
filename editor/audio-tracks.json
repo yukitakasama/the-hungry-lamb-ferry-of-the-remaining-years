@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "createdAt": "2027-01-01T10:42:45.456Z",
+    "updatedAt": "2027-01-01T10:42:45.456Z"
+  },
+  "schemaVersion": 2,
+  "tracks": [
+    {
+      "builtin": true,
+      "id": "bgm",
+      "loop": true,
+      "name": "音乐",
+      "parentId": null,
+      "volume": 1
+    },
+    {
+      "builtin": true,
+      "id": "sound",
+      "loop": false,
+      "name": "音效",
+      "parentId": null,
+      "volume": 1
+    },
+    {
+      "builtin": true,
+      "id": "voice",
+      "loop": false,
+      "name": "语音",
+      "parentId": null,
+      "volume": 1
+    }
+  ]
+}
