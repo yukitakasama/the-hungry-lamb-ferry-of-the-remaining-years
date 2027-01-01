@@ -5,6 +5,7 @@
 ## 仓库定位
 
 - 这是《饿殍：余生渡》的 **NarraLeaf Studio** 工程配置与文档仓库，当前版本基于引擎 `1.5.0` / 游戏运行时 `2.0.5` / 项目 `1.0.0`，不使用 Godot、GDScript 或旧构建脚本。
+- NarraLeaf Studio 官方引擎源码上游为 [`NarraLeaf/NarraLeaf-Studio`](https://github.com/NarraLeaf/NarraLeaf-Studio)，默认分支 `master`；它是独立引擎仓库，不是本游戏项目远端。升级引擎前先核对该仓库 Release 与当前工程 `engineVersion` / `runtimeVersion` 的兼容性，不把游戏素材、剧情或项目配置推送到引擎仓库。
 - 公开仓库只跟踪白名单里的工程配置、CI、文档与上游 Agent 资源。`assets/`、`resources/characters/`、`editor/story/stories/`、`editor/localization/`、`.nlstudio/`、`.lore/`、`dist/` 都是本地私有/生成内容，已被 `.gitignore` 排除。
 - 公开克隆缺少完整剧情、翻译、素材与角色资源，**不能独立预览/构建完整游戏**。完整创作、试玩与导出在项目所有者的完整私有工作区进行。Agent 在公开克隆中应限于文档、CI、模板与配置结构协作，不伪造缺失内容或提交占位素材来“让它能跑”。
 - 路径只写仓库相对路径；不要在任何入库文件中写本机绝对路径、用户名、主机名、个人邮箱、真实令牌或会话标识。

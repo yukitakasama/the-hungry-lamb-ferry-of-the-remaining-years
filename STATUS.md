@@ -7,6 +7,7 @@
 ## 当前结论
 
 - 项目已从旧 Godot 4.7.2 原型迁移为 **NarraLeaf Studio** 工程，公开仓库的 `main` 已更新为新引擎版本的工程配置与文档；旧 Godot 源码与工具链只保留在 Git 历史。
+- NarraLeaf Studio 官方引擎源码上游为 [`NarraLeaf/NarraLeaf-Studio`](https://github.com/NarraLeaf/NarraLeaf-Studio)（默认分支 `master`，最新 Release `v2.0.5`，许可证 `MPL-2.0`），与本游戏项目仓库分开维护；升级引擎前需核对 Release 与工程版本兼容性。
 - 当前内容为 1 个章节、1 个场景「序章·同舟」，界面覆盖标题、序章入场、对话与存读档等 14 个 surface；完整剧情、繁中翻译、素材和角色烘焙资源仍只在本地，公开仓库缺少它们，不能独立运行或重新构建。
 - 仓库协作体系已补充：写作规范、PR 准备与风险分级、Review 规范、合并标准、PR 模板与 CODEOWNERS 已加入 `main` 的版本控制；默认分支合入门槛见 [`docs/MERGE_CRITERIA.md`](docs/MERGE_CRITERIA.md)。
 - 仓库 CI 已配置：`.github/workflows/ci.yml` 在 PR、推送到 `main` 和手动触发时以 Node.js 22 运行 `npm test`，必需检查名为 `repository-checks`。检查覆盖工程契约、边界/隐私、Markdown、契约数字同步及上游 Skill/MCP 快照；不运行游戏或 Studio。
@@ -32,6 +33,7 @@
 | 写作与审查规范 | 已写入仓库 | 写作规范、PR 规范、Review 规范、合并标准、PR 模板、CODEOWNERS |
 | Agent Skill / MCP | 已收录，需本机配置 | 官方 57 文件快照，`agent/UPSTREAM.json` 记录每个文件大小与 SHA-256；MCP 由本机 Studio 提供，仓库只有模板与说明 |
 | 分支保护 | 已启用并回读核对（管理员例外） | `main`：必需 PR + 1 批准 + CODEOWNER + 最新批准 + 会话解决 + 线性历史 + 禁止强推/删除；必需 `repository-checks` 且要求分支最新。`enforce_admins=false`，所有者可绕过，须按标准记录例外 |
+| NarraLeaf Studio 引擎上游 | 已登记 | 官方仓库 `NarraLeaf/NarraLeaf-Studio`，默认分支 `master`，最新 Release `v2.0.5`，许可证 `MPL-2.0`；本轮未克隆或升级引擎 |
 | 自动化游戏测试 / CI 游戏回归 | 未配置 | 没有 Studio 自动试玩、剧情可达性、存档兼容或目标平台构建测试 |
 
 ## 工程组成
@@ -66,6 +68,12 @@
 - **Agent 资源**：`agent/narraleaf-skills/` 为上游原文；`agent/README.md` 是本项目接入说明；`agent/UPSTREAM.json` 是 57 个文件的来源与哈希清单；`scripts/refresh-upstream-manifest.mjs` 只用于有意同步上游后重建清单。MCP 服务器由本机 NarraLeaf Studio 提供，不在仓库内、不随仓库启动。
 
 ## 验证记录
+
+### NarraLeaf Studio 上游登记（2027-01-01）
+
+- GitHub API 读取 `NarraLeaf/NarraLeaf-Studio`：默认分支 `master`，最新 Release `v2.0.5`（标签提交 `3b2a3689d76b5dd7f0c38aae12dd382725bc6719`），许可证 `MPL-2.0`。
+- 公开基线（无私有内容）执行 `npm test`：Node.js `v26.14.0`，26 项中 22 通过、4 项因无私有内容按条件跳过、0 失败，退出码 `0`。GitHub Actions 使用 Node.js 22，远端结果以该 PR 最新提交的 `repository-checks` 为准。
+- 本轮只登记引擎上游和核对元数据；未克隆引擎源码、未下载 Release、未升级 Studio，也未修改游戏工程内容或构建产物。
 
 ### 本轮规范、CI 与 Agent 资源补充（2027-01-01）
 
