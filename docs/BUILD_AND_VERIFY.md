@@ -48,7 +48,7 @@ npm test
 - `tests/docs.test.mjs`：文档清单、LF 与尾随空格、单 H1、相对链接、README/STATUS/工程说明的版本与关键数字和契约同步、入口文档互链。
 - `tests/agent-resources.test.mjs`：上游 Skill/MCP 快照完整性，逐文件大小与 SHA-256 匹配 `agent/UPSTREAM.json`，配置模板只含占位符，许可与说明齐全。
 
-[`.github/workflows/ci.yml`](../.github/workflows/ci.yml) 在 `pull_request`、推送到 `main`、手动触发时运行 `npm test`（Node 22，`contents: read`），任务/必需状态检查名为 `repository-checks`。合并要求见 [`MERGE_CRITERIA.md`](MERGE_CRITERIA.md)。工作流定义存在不等于 GitHub 后台的分支保护已启用，实际保护状态由维护者记录在 `STATUS.md`。
+[`.github/workflows/ci.yml`](../.github/workflows/ci.yml) 在 `pull_request`、推送到 `main`、手动触发时运行 `npm test`（Node 22，`contents: read`），任务/必需状态检查名为 `repository-checks`。合并要求见 [`MERGE_CRITERIA.md`](MERGE_CRITERIA.md)。工作流定义存在不等于保护已启用；实际保护状态由维护者记录在 `STATUS.md`（2027-01-01 已回读确认启用）。
 
 以下手工命令用于理解各项检查与补充核对，CI 已覆盖其中可自动化的部分。它们可在公开克隆中执行（在 Windows 上可用 Git Bash）：
 
