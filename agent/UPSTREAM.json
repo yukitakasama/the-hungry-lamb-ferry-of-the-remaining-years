@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 1,
+  "upstream": {
+    "repository": "https://github.com/NarraLeaf/NarraLeaf-Studio",
+    "ref": "v2.0.5",
+    "commit": "3b2a3689d76b5dd7f0c38aae12dd382725bc6719",
+    "sourcePath": "resources/agent/skills",
+    "license": "MIT"
+  },
+  "vendoredAt": "2027-01-01",
+  "vendorPath": "agent/narraleaf-skills",
+  "note": "Unmodified snapshot of the official NarraLeaf Studio agent skill and MCP configuration templates. Project-specific onboarding lives in agent/README.md. Regenerate hashes after an intentional upstream update.",
+  "files": {
+    "AGENTS.md": {
+      "bytes": 1396,
+      "sha256": "23bcfc249a00c0aa5b37e677f36fd06422bd657d3c0387fd5c9bcc2c358c80fd"
+    },
+    "LICENSE": {
+      "bytes": 1066,
+      "sha256": "6366d09997d514992642eb1ac0fa8420b79ddd8b2c41b53def13a92a4bca648f"
+    },
+    "README.md": {
+      "bytes": 15186,
+      "sha256": "f72c55581e695f4e6ba6bbb7e0c00075d0f0c13e6dd624dea9676a508a9a5368"
+    },
+    "README.zh-CN.md": {
+      "bytes": 15363,
+      "sha256": "b1fd9f53b2924b4cd4aed75aed55f34e29a597f4329b5967fbcd672372f46929"
+    },
+    "mcp-configs/claude-code.mcp.json": {
+      "bytes": 186,
+      "sha256": "1bf70a564c947654be402fb48c17c48a01927e99bedf7ecf2fb92a109bc0ac61"
+    },
+    "mcp-configs/claude-code.sh": {
+      "bytes": 409,
+      "sha256": "3590dcab5b25c0463a31073256725ea4e185fc902bc69ec9603c2088bf581ce2"
+    },
+    "mcp-configs/claude-desktop-mcp-remote.json": {
+      "bytes": 303,
+      "sha256": "c5761aec9761e5defccb7a83b0e1fd2ea5a811b79ba84c40e5d2b2e17b83f1f7"
+    },
+    "mcp-configs/claude-desktop.json": {
+      "bytes": 137,
+      "sha256": "5ca38ffcbbc698ceff49786828dd5a242a6c5a6e96d52e2bdd908bdf64763db6"
+    },
+    "mcp-configs/codex.toml": {
+      "bytes": 515,
+      "sha256": "21826ebf1584654aad6eac9705c67af67a8bc1e32a398f53b2ddd225d8475c71"
+    },
+    "mcp-configs/cursor.mcp.json": {
+      "bytes": 164,
+      "sha256": "79cd8326c197336f4a4cf662c99c3831bac248424043a1c7edad086b07fabf75"
+    },
+    "mcp-configs/gemini-settings.json": {
+      "bytes": 231,
+      "sha256": "6ac13390943941faebce94396cec9bbe22c0df696bb9241c135e9410e3ab35b7"
+    },
+    "mcp-configs/opencode.json": {
+      "bytes": 252,
+      "sha256": "ddc621aa657e25e8fb43fae08f6659fb72c8b8051173af9324b2bf08c133abc4"
+    },
+    "narraleaf-make-game/SKILL.md": {
+      "bytes": 40511,
+      "sha256": "ffdda2e93422f07611bd8d2b34a0d5f4607dbcd1631f0c0407fee277d204d63a"
+    },
+    "narraleaf-make-game/assets/brief-template.md": {
+      "bytes": 1837,
+      "sha256": "cf134718fe3136da8bfdcb38c5ade2381f74117e8c5e53193d7e8f0ba8f0945c"
+    },
+    "narraleaf-make-game/references/blueprint-format.md": {
+      "bytes": 16965,
+      "sha256": "8e09f28a7363a1ebcb4a72aad765a58fb5d367658358f020bb94b1f2f4c7576a"
+    },
+    "narraleaf-make-game/references/catalog/README.md": {
+      "bytes": 2839,
+      "sha256": "690a320d25edbb7b0e5963d1adf0263d9c6233afb6ed9eed16288cb4f677314d"
+    },
+    "narraleaf-make-game/references/catalog/blueprint-nodes/app.md": {
+      "bytes": 17750,
+      "sha256": "52b29b673b8ebc83c39dfc0c4b99cd701026270d4e6937a634d9836fe511e8a8"
+    },
+    "narraleaf-make-game/references/catalog/blueprint-nodes/button.md": {
+      "bytes": 3510,
+      "sha256": "e14e710bb8b1e7004a3dedadefa5227a016ab10de0875b45297f21cb740cbaec"
+    },
+    "narraleaf-make-game/references/catalog/blueprint-nodes/component.md": {
+      "bytes": 1114,
+      "sha256": "6c17e2515c4d1be1c69374ef380e306bd99c7d0f8ae6feae3862261cdf6eb40d"
+    },
+    "narraleaf-make-game/references/catalog/blueprint-nodes/container.md": {
+      "bytes": 3072,
+      "sha256": "1642d2c3da74d5aa23415bfa50f86c216750f749d486b83a41a3e3c8318110b8"
+    },
+    "narraleaf-make-game/references/catalog/blueprint-nodes/data.md": {
+      "bytes": 53910,
+      "sha256": "f30af149ad2f6954270696ca1cef8bc9e78e85bd7c922dde910cb79e38b4fcb3"
+    },
+    "narraleaf-make-game/references/catalog/blueprint-nodes/debug.md": {
+      "bytes": 1262,
+      "sha256": "b13ee24b0d172fb83a51c494bc03867cbcfed28a8ce1a8f2dcf18c82dd0bb0bb"
+    },
+    "narraleaf-make-game/references/catalog/blueprint-nodes/displayable.md": {
+      "bytes": 8946,
+      "sha256": "d43bf2b04ad35c06f48da3d646af7d4b868323cec3ed8215d776bbcf96fcc6c5"
+    },
+    "narraleaf-make-game/references/catalog/blueprint-nodes/element.md": {
+      "bytes": 81279,
+      "sha256": "6509bddbeec69deb2528f3f47f9bcc3aac10e4bffcb22f8607a554ab09bcd584"
+    },
+    "narraleaf-make-game/references/catalog/blueprint-nodes/events.md": {
+      "bytes": 33538,
+      "sha256": "48791defaa349199efde3a4e1cae08eb955587209f1b8f482b2e945832d48d4b"
+    },
+    "narraleaf-make-game/references/catalog/blueprint-nodes/flow.md": {
+      "bytes": 8663,
+      "sha256": "91e38d3e5aa287d9bbdb1c9fae78e22d51433a323f524fbed7096b313543955d"
+    },
+    "narraleaf-make-game/references/catalog/blueprint-nodes/frame.md": {
+      "bytes": 3959,
+      "sha256": "3d369319be3e17961583169309fc318e6872a811d599573865c3d25ebacd891c"
+    },
+    "narraleaf-make-game/references/catalog/blueprint-nodes/functions.md": {
+      "bytes": 1767,
+      "sha256": "357e4daa30ccac5984ec9df01e278786cc132256ec94000cd7e3e93822dd6298"
+    },
+    "narraleaf-make-game/references/catalog/blueprint-nodes/gallery.md": {
+      "bytes": 8508,
+      "sha256": "c5c844fbc42800c8e6eae7ef274ea20aeb84484b44eaf2be828112668373910b"
+    },
+    "narraleaf-make-game/references/catalog/blueprint-nodes/game.md": {
+      "bytes": 53482,
+      "sha256": "8be25cc1d3e2f86203d32f7715ef7b2627fb270c1bc47d63b424879f62625d2b"
+    },
+    "narraleaf-make-game/references/catalog/blueprint-nodes/image.md": {
+      "bytes": 8098,
+      "sha256": "31a993217387c10e098574f4c424ca32b0a1c4d32a2ea02db91b4b7377b34ea6"
+    },
+    "narraleaf-make-game/references/catalog/blueprint-nodes/input.md": {
+      "bytes": 2812,
+      "sha256": "22f9a817bfda1a75eeb05b50a76c67b74d101ee49cfcb458e5539b8980f3173c"
+    },
+    "narraleaf-make-game/references/catalog/blueprint-nodes/list.md": {
+      "bytes": 17230,
+      "sha256": "a4845350cb42b3047f4f2daa1af95cd7065cf78c2eecc41dcb42ae88129a4887"
+    },
+    "narraleaf-make-game/references/catalog/blueprint-nodes/localization.md": {
+      "bytes": 4650,
+      "sha256": "c2257a03de8ec9bc4431c9b9acc259452e8f3325e419c38ba0454a0d4d0bf5e7"
+    },
+    "narraleaf-make-game/references/catalog/blueprint-nodes/math.md": {
+      "bytes": 15329,
+      "sha256": "371a116b5bab6ef9ed8393541d05c93d45392c47e68c7fb6e5c0a5e694ca3397"
+    },
+    "narraleaf-make-game/references/catalog/blueprint-nodes/network.md": {
+      "bytes": 2900,
+      "sha256": "c086347737f9fd6ff89b8fa0fab9b3e7074debffce1503d997fa0b60aed15f3b"
+    },
+    "narraleaf-make-game/references/catalog/blueprint-nodes/slider.md": {
+      "bytes": 4634,
+      "sha256": "42107b9c67e0947cc8dc5279bdddb5f66b52a65edd833b764a9eabaea2fec1c6"
+    },
+    "narraleaf-make-game/references/catalog/blueprint-nodes/sound.md": {
+      "bytes": 7704,
+      "sha256": "209c292e0c72ca72cfe8f4830e8ccc55fdee5039507c9615b68a0c55bfc39fe2"
+    },
+    "narraleaf-make-game/references/catalog/blueprint-nodes/switch.md": {
+      "bytes": 4366,
+      "sha256": "987eb6bac40cb504c28f14951fd1b5e519101d09c27bcc266f66f1ec200f1732"
+    },
+    "narraleaf-make-game/references/catalog/blueprint-nodes/text-input.md": {
+      "bytes": 1819,
+      "sha256": "f4081422b48f70978638d2bc159f27dc41f5401ef6b617af8c99b77195fbbabd"
+    },
+    "narraleaf-make-game/references/catalog/blueprint-nodes/text.md": {
+      "bytes": 14616,
+      "sha256": "c17ee25ce1370bdd755d4755617c4299cbd9d06ac3822da69a63df8e02db99cc"
+    },
+    "narraleaf-make-game/references/catalog/blueprint-nodes/time.md": {
+      "bytes": 11560,
+      "sha256": "d35e24c9782f37bd9e8fec01ef1decb0497cc2264b081e925eb98686f7fa1407"
+    },
+    "narraleaf-make-game/references/catalog/blueprint-nodes/variables.md": {
+      "bytes": 5118,
+      "sha256": "d86d67a4a7d042a62fbd5e1b452cb3821f1ae01dcf863fdd7581dc19f3e52801"
+    },
+    "narraleaf-make-game/references/catalog/blueprint-nodes/video.md": {
+      "bytes": 9767,
+      "sha256": "0e7d6d5f2c6d059a9057b1336682f6389241eca9f2948045f1bdd009ef2142a6"
+    },
+    "narraleaf-make-game/references/catalog/blueprint-nodes/voice.md": {
+      "bytes": 3151,
+      "sha256": "fd2bb35c196cecd901f499d58dba245a706da7a61e5f99df3f93a5ea8c330c96"
+    },
+    "narraleaf-make-game/references/catalog/help-topics.md": {
+      "bytes": 285774,
+      "sha256": "b7cfd3050e3ef45be9df3914c0d507adbb6c5e636bb6600e9458ad13ce6bb792"
+    },
+    "narraleaf-make-game/references/catalog/shortcuts.md": {
+      "bytes": 23712,
+      "sha256": "7135d18fe16d22197f1f21505bc96ffde079163757427045a52cd0c9a0a5da38"
+    },
+    "narraleaf-make-game/references/catalog/story-commands.md": {
+      "bytes": 33193,
+      "sha256": "e1182c7d4b0c4a3bbce8a431ee5e7bcfa658fb7ee5d5ed7f9f98550138004670"
+    },
+    "narraleaf-make-game/references/catalog/widgets.md": {
+      "bytes": 28451,
+      "sha256": "0044c783d30e3b97a74fe53db8a715bb14f1c16a199a0dff47eadc9ea602d9e0"
+    },
+    "narraleaf-make-game/references/layered-sprites.md": {
+      "bytes": 11027,
+      "sha256": "69f0aa631598f79ba626581029f92f4d94096172f58839faaebf94468d9adc5e"
+    },
+    "narraleaf-make-game/references/localization-and-voice.md": {
+      "bytes": 10917,
+      "sha256": "2bd3f9a584422daecac994ed176193de2a8c9e6cd042a234f1f20f766f5807b2"
+    },
+    "narraleaf-make-game/references/script-adaptation.md": {
+      "bytes": 7616,
+      "sha256": "9be9493f683ea792785037b66ce1fb74117bce11294f2578b01c047cb7f25290"
+    },
+    "narraleaf-make-game/references/story-format.md": {
+      "bytes": 28083,
+      "sha256": "fd11d79c9eb79415adffa3cd8a6c10f964cde7dd984d98de8cc75ab9ceadb1cd"
+    },
+    "narraleaf-make-game/references/troubleshooting.md": {
+      "bytes": 11746,
+      "sha256": "a8eb5deacb32dfffc643a1e97b3a544d51bc2a8f2017a83f6b0382b5f564b7ef"
+    },
+    "narraleaf-make-game/references/ui-design.md": {
+      "bytes": 25224,
+      "sha256": "4acdcb5fd5867a268c52fa8c605a53bc3e9013afcf328cb08f49b6615d0e6d1a"
+    },
+    "narraleaf-make-game/references/ui-format.md": {
+      "bytes": 15422,
+      "sha256": "8073dd72bd97d83cfccb2e2e493c30e3b18316878a145c5e7818f6497d936a28"
+    },
+    "narraleaf-make-game/references/verify-and-ship.md": {
+      "bytes": 17510,
+      "sha256": "58c487cb1f662176a48474247281859f3915d0924742a38b0f2c8f27e2a2393a"
+    }
+  }
+}

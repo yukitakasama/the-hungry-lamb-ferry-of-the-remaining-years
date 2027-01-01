@@ -31,7 +31,7 @@
 | `editor/story/index.json` | 剧情文档索引、默认剧情 ID | 是 |
 | `editor/story/animations/index.json` | 剧情动画索引；当前列表为空 | 是 |
 | `editor/story/stories/**` | 完整剧情正文与结构。当前只有「序章·同舟」一个场景 | **否，本地私有** |
-| `editor/localization/**` | 翻译全文。当前为 `zh-Hant.json`，状态为机器翻译 | **否，本地私有** |
+| `editor/localization/**` | 翻译全文。当前为 `zh-Hant.json`，343 个翻译单元全部标记为机器翻译（`machine`） | **否，本地私有** |
 | `editor/cache/**` | 媒体支持等缓存 | **否，生成数据** |
 
 `uidoc.json` 与 `uigraphs.json` 均由 Studio 的界面/蓝图编辑器维护。它们可以出现在文本 diff 中，但不代表可以安全地只手改一侧：元素 ID、蓝图归属和动作绑定互相关联，修改应通过 Studio 完成并在运行预览中验证。

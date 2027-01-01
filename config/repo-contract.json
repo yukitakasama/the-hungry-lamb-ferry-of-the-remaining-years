@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "project": {
+    "name": "饿殍：余生渡",
+    "identifier": "the-hungry-lamb-ferry-of-the-remaining-years",
+    "version": "1.0.0",
+    "engine": "NarraLeaf Studio",
+    "engineVersion": "1.5.0",
+    "runtimeVersion": "2.0.5",
+    "packSchemaVersion": 2,
+    "resolution": {
+      "width": 1920,
+      "height": 1080
+    },
+    "sourceLocale": "zh",
+    "locales": [
+      "zh",
+      "zh-Hant"
+    ]
+  },
+  "editor": {
+    "story": {
+      "chapters": 1,
+      "scenes": 1,
+      "entrySceneName": "序章·同舟",
+      "blocks": 1568,
+      "blockKinds": {
+        "action": 670,
+        "control": 599,
+        "nodeAction": 299
+      },
+      "animations": 0
+    },
+    "ui": {
+      "surfaces": 14,
+      "components": 4,
+      "elements": 299,
+      "blueprints": 321
+    },
+    "characters": {
+      "total": 5,
+      "groups": 2,
+      "withPoses": 2,
+      "poses": {
+        "满穗": 7,
+        "良": 9
+      }
+    },
+    "variables": {
+      "total": 4,
+      "byScope": {
+        "persistent": 3,
+        "saved": 1
+      }
+    },
+    "saveFields": 1,
+    "audioTracks": [
+      "bgm",
+      "sound",
+      "voice"
+    ]
+  },
+  "localOnly": {
+    "assets": {
+      "images": 1386,
+      "fonts": 4,
+      "audio": 11,
+      "videos": 1,
+      "total": 1402
+    },
+    "characterResourceFiles": 16,
+    "locales": {
+      "zh-Hant": {
+        "units": 343,
+        "statuses": {
+          "machine": 343
+        }
+      }
+    }
+  },
+  "agentResources": {
+    "upstreamRepository": "NarraLeaf/NarraLeaf-Studio",
+    "upstreamRef": "v2.0.5",
+    "upstreamCommit": "3b2a3689d76b5dd7f0c38aae12dd382725bc6719",
+    "sourcePath": "resources/agent/skills",
+    "vendorPath": "agent/narraleaf-skills",
+    "manifestPath": "agent/UPSTREAM.json",
+    "skillPath": "agent/narraleaf-skills/narraleaf-make-game/SKILL.md"
+  }
+}

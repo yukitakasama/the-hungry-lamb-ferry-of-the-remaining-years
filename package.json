@@ -1,0 +1,16 @@
+{
+  "name": "the-hungry-lamb-ferry-of-the-remaining-years-repo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Repository checks, contribution guides and vendored NarraLeaf Studio agent resources for the public project repository.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/repo-integrity.test.mjs tests/docs.test.mjs tests/agent-resources.test.mjs",
+    "check": "npm test",
+    "agent:manifest": "node scripts/refresh-upstream-manifest.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}

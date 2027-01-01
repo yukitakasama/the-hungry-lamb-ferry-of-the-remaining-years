@@ -9,7 +9,7 @@
 3. 通过 Studio 的构建/导出功能选择目标平台。目标平台所需工具链、签名材料和设备由构建者在本机准备，不属于本仓库，也不在本文中记录任何本机路径或凭据。
 4. Studio 将暂存/记录写入 `.nlstudio/`，把成品发布到 `dist/`。两者都在 `.gitignore` 中，不提交。
 
-本次仓库迁移只整理版本、描述与文档，没有重新构建，也没有执行游戏流程回归。下面的产物是迁移前本地已存在的版本，不能据此推断每一种目标都经过真机验证。
+仓库迁移以及后续规范/CI 补充都只整理版本、描述、文档与仓库检查，没有重新构建，也没有执行游戏流程回归。下面的产物是迁移前本地已存在的版本，不能据此推断每一种目标都经过真机验证。
 
 ## 2. 本机已有产物（2027-01-01 快照）
 
@@ -34,7 +34,23 @@
 
 ## 3. 仓库级验证命令
 
-以下检查不依赖本地私有内容，可在公开克隆中执行（需要 Git、Node.js 和常见 shell 工具；在 Windows 上也可用 Git Bash）：
+### 3.0 一键检查与 CI
+
+需要 Node.js 22+ 与 Git；检查没有第三方 npm 依赖，不需要 `npm install`，不访问网络、不启动 Studio：
+
+```bash
+npm test
+```
+
+`npm test` 依次运行三组 Node 内置测试：
+
+- `tests/repo-integrity.test.mjs`：契约版本/数量与 `editor/` 数据一致性、公开边界与受控文件白名单、忽略规则、常见凭据与个人绝对路径扫描、CI/CODEOWNERS/模板存在性。完整工作区存在私有内容时额外核对剧情、素材、翻译、生产包和 `dist/SHA256SUMS`；公开克隆中这些私有检查显式跳过，不计为通过。
+- `tests/docs.test.mjs`：文档清单、LF 与尾随空格、单 H1、相对链接、README/STATUS/工程说明的版本与关键数字和契约同步、入口文档互链。
+- `tests/agent-resources.test.mjs`：上游 Skill/MCP 快照完整性，逐文件大小与 SHA-256 匹配 `agent/UPSTREAM.json`，配置模板只含占位符，许可与说明齐全。
+
+[`.github/workflows/ci.yml`](../.github/workflows/ci.yml) 在 `pull_request`、推送到 `main`、手动触发时运行 `npm test`（Node 22，`contents: read`），任务/必需状态检查名为 `repository-checks`。合并要求见 [`MERGE_CRITERIA.md`](MERGE_CRITERIA.md)。工作流定义存在不等于 GitHub 后台的分支保护已启用，实际保护状态由维护者记录在 `STATUS.md`。
+
+以下手工命令用于理解各项检查与补充核对，CI 已覆盖其中可自动化的部分。它们可在公开克隆中执行（在 Windows 上可用 Git Bash）：
 
 ### 3.1 工程 JSON 可解析
 
@@ -56,13 +72,15 @@ done
 ```bash
 git ls-files
 git check-ignore -v assets/content/ resources/characters/ editor/localization/zh-Hant.json \
-  editor/story/stories/ .nlstudio/ dist/ .lore/ node_modules/
+  editor/story/stories/ .nlstudio/ dist/ .lore/ node_modules/ \
+  .mcp.json opencode.json .cursor/mcp.json .gemini/settings.json agent/example.local.json
 ```
 
 应满足：
 
-- `git ls-files` 只包含根工程文件、白名单内的 `editor/` JSON、`.gitignore`、`.gitattributes`、`.loreignore`、`LICENSE` 与文档。
+- `git ls-files` 只包含根工程文件、白名单内的 `editor/` JSON、`.gitignore`、`.gitattributes`、`.loreignore`、`LICENSE`、文档、协作规范、CI/测试、契约以及 `agent/` 下的上游 Skill/MCP 模板与说明（无真实令牌）。
 - 不存在 `assets/**`、`resources/**`、`editor/localization/**`、`editor/story/stories/**`、`.nlstudio/**`、`.lore/**`、`dist/**` 的任何被跟踪路径。
+- 项目根的本机 MCP 配置（`.mcp.json`、`opencode.json`、`.cursor/mcp.json`、`.gemini/settings.json` 等）与 `*.local.*` 被忽略；上游模板位于 `agent/narraleaf-skills/mcp-configs/`，只含占位符。
 - `git status --porcelain` 为空；完整本地工作区的私有文件只表现为被忽略，不表现为待提交或已修改。
 
 ### 3.3 提交卫生
@@ -86,11 +104,12 @@ git diff --cached --stat
 
 ## 4. 没有验证的内容
 
-- 没有在本仓库内配置或运行游戏自动化测试、CI、类型检查器或旧 Godot 回归。
+- 仓库 CI 只做公开内容的静态/完整性、文档/契约、边界/敏感信息与上游快照校验；不包含游戏运行时自动化测试、类型检查器、Studio UI 自动试玩、构建流程或旧 Godot 回归。`npm test` 通过不等于游戏运行通过。
+- 公开 CI 没有私有素材/剧情/翻译，因此涉及它们的检查在 CI 中跳过；本机完整工作区的 `npm test` 会额外验证这些数据与生产包、APK 哈希。
 - 本次没有重新构建任何目标，没有启动 Web/Windows 成品，也没有在 Android 真机或模拟器安装 APK；因此不声称完整流程通过、所有分支可达或所有平台可运行。
 - `zh-Hant` 翻译条目带 `machine` 状态，尚未经人工逐条审校；公开仓库也不包含翻译全文。
 - 真实玩法验收应在本机完整 Studio 工程中按剧情、界面交互、音画、存档兼容性与目标平台分别执行，并另记结果。
 
-## 5. 迁移时可复现的检查结果
+## 5. 实际执行的检查结果
 
-2027-01-01 迁移时实际执行的检查及结果记录在 [`../STATUS.md`](../STATUS.md) 的“验证记录”一节；若后续修改工程或文档，以届时重新运行的结果为准。
+2027-01-01 迁移、规范与 CI 补充时实际执行的检查及结果记录在 [`../STATUS.md`](../STATUS.md) 的“验证记录”一节；若后续修改工程、文档或工作流，以届时重新运行的结果为准。

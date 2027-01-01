@@ -2,14 +2,17 @@
 
 > 状态快照：2027-01-01
 > 工程版本：1.0.0（NarraLeaf Studio，引擎 1.5.0 / 运行时 2.0.5）
-> 口径：只把实际读取的工程数据、实际执行过的命令和真实存在的本地产物记为已验证；公开仓库不包含私有内容与构建产物。
+> 口径：只把实际读取的工程数据、实际执行过的命令和真实存在的本地产物记为已验证；公开仓库不包含私有内容与构建产物，仓库 CI 也不等于游戏运行验收。
 
 ## 当前结论
 
 - 项目已从旧 Godot 4.7.2 原型迁移为 **NarraLeaf Studio** 工程，公开仓库的 `main` 已更新为新引擎版本的工程配置与文档；旧 Godot 源码与工具链只保留在 Git 历史。
 - 当前内容为 1 个章节、1 个场景「序章·同舟」，界面覆盖标题、序章入场、对话与存读档等 14 个 surface；完整剧情、繁中翻译、素材和角色烘焙资源仍只在本地，公开仓库缺少它们，不能独立运行或重新构建。
-- 公开仓库基线已初始化为 Git 仓库并绑定 `origin/main`，保留远端原历史后以新迁移提交快进推送，不强制改写历史。
-- 本次只改变仓库元数据、文档与版本控制绑定；没有改动本地游戏工程内容，没有重新构建或重跑游戏流程。
+- 仓库协作体系已补充：写作规范、PR 准备与风险分级、Review 规范、合并标准、PR 模板与 CODEOWNERS 已加入 `main` 的版本控制；默认分支合入门槛见 [`docs/MERGE_CRITERIA.md`](docs/MERGE_CRITERIA.md)。
+- 仓库 CI 已配置：`.github/workflows/ci.yml` 在 PR、推送到 `main` 和手动触发时以 Node.js 22 运行 `npm test`，必需检查名为 `repository-checks`。检查覆盖工程契约、边界/隐私、Markdown、契约数字同步及上游 Skill/MCP 快照；不运行游戏或 Studio。
+- NarraLeaf Studio 官方 Agent Skill 与 MCP 配置模板已按上游 `v2.0.5`（commit `3b2a3689d76b5dd7f0c38aae12dd382725bc6719`）固定版本纳入 `agent/narraleaf-skills/`：共 57 个文件、990,549 字节，保留上游 MIT 许可与所有客户端占位符模板，不含真实令牌或引擎运行时。接入说明见 [`agent/README.md`](agent/README.md)。
+- GitHub 后台的分支保护**尚未启用**（本快照核对时返回 `Branch not protected`）。合并标准中关于必需检查、禁止直推、CODEOWNER 与对话解决的要求目前是治理约定，由维护者人工执行；不能把文档或存在工作流文件说成平台已强制。
+- 本次继续只修改仓库规则、文档、测试与上游公开 Agent 资源，不改动本地游戏工程内容，不重新构建或重跑游戏流程。
 
 ## 状态总览
 
@@ -19,12 +22,15 @@
 | 剧情数据 | 本地完整，公开仓库仅索引 | 1 章 / 1 场景；1,568 个块（670 action、599 control、299 nodeAction）；正文 `editor/story/stories/` 被忽略 |
 | 界面与交互蓝图 | 配置已迁移 | `uidoc.json`：14 个界面、4 个组件、299 个元素；`uigraphs.json`：321 个蓝图对象；本次未逐项交互回归 |
 | 角色、变量与设置 | 配置已迁移 | 5 名角色（2 名有立绘，共 16 个姿态）、4 个变量、3 条音频总线、1 个保存字段；头像资源本地私有 |
-| 本地化 | 繁体中文机器翻译存在 | 注册语言 `zh` 与 `zh-Hant`；`zh-Hant.json` 条目带 `machine` 状态，未人工审校，全文不入库 |
+| 本地化 | 繁体中文机器翻译存在 | 注册语言 `zh` 与 `zh-Hant`；`zh-Hant.json` 的 343 个单元全部为 `machine`，未人工审校，全文不入库 |
 | 素材库 | 本地完整，未公开分发 | 1,386 图像、4 字体、11 音频、1 视频；`assets/` 约 2.6 GB 被忽略 |
 | Android 构建 | 本地 APK 存在，哈希校验通过 | 151,490,414 字节，`SHA256SUMS` 校验 OK；本次未重新构建或真机安装 |
 | Web / Windows 构建 | 本地目录存在，未运行验证 | Web 约 222 MB、`win-unpacked` 约 505 MB 且主程序存在；本次未启动 |
-| 自动化测试 / CI | 未配置 | 当前仓库仅有文档、配置与静态检查，不存在旧 Godot 回归脚本或新测试套件 |
-| 公开仓库迁移与远端绑定 | 已完成 | 本地 `main` 父提交为远端旧 `main`；快进推送并建立 upstream；GitHub 描述/主题已更新 |
+| 仓库自动化检查 | 已配置并在本地通过 | Node 内置测试 3 个文件、26 项；GitHub Actions `repository-checks`；仅覆盖公开静态/完整性，不测试游戏行为 |
+| 写作与审查规范 | 已写入仓库 | 写作规范、PR 规范、Review 规范、合并标准、PR 模板、CODEOWNERS |
+| Agent Skill / MCP | 已收录，需本机配置 | 官方 57 文件快照，`agent/UPSTREAM.json` 记录每个文件大小与 SHA-256；MCP 由本机 Studio 提供，仓库只有模板与说明 |
+| 分支保护 | 未启用（人工约定） | 需维护者在 GitHub 设置中启用并核对；启用前平台不会自动阻止直推或强制批准 |
+| 自动化游戏测试 / CI 游戏回归 | 未配置 | 没有 Studio 自动试玩、剧情可达性、存档兼容或目标平台构建测试 |
 
 ## 工程组成
 
@@ -45,31 +51,47 @@
 | 角色烘焙资源 | 16 个文件，约 3.1 MB |
 | 本地产出 | Android APK、Web 目录、Windows 解包目录，均在 `dist/`，不入库 |
 
-## 本次仓库迁移
+公共基线数值登记在 [`config/repo-contract.json`](config/repo-contract.json)，`npm test` 将工程 JSON、文档与它核对；完整私有工作区额外核对本地剧情、素材、翻译、生产包和 APK 哈希。
 
-- 首次在本地工作区建立 Git 仓库，`main` 以远端原 `03a361fc`（旧 Godot 版本）为父提交；新提交只新增新引擎白名单配置、迁移后的文档与规则，并删除旧跟踪文件。
-- 远端绑定：`origin` → `https://github.com/yukitakasama/the-hungry-lamb-ferry-of-the-remaining-years.git`；本地 `main` 跟踪 `origin/main`。
-- GitHub About 描述改为新引擎版本说明，并补充 NarraLeaf Studio / 视觉小说相关主题；不改仓库名、可见性、默认分支，不创建 Release。
-- 发布边界沿用旧仓库：不提交 `assets/`、`resources/characters/`、完整剧情、翻译全文、构建产物、Studio 缓存或含私人身份的 `.lore/`。
+## 仓库治理与 Agent 资源
+
+- **写作**：[`docs/WRITING_STYLE_GUIDE.md`](docs/WRITING_STYLE_GUIDE.md) 规定术语、格式、事实与验证表述、隐私/版权和同步矩阵。
+- **PR 与风险**：[`docs/PR_GUIDELINES.md`](docs/PR_GUIDELINES.md) 与 [`.github/pull_request_template.md`](.github/pull_request_template.md) 规定 R0/R1/R2 分级、必填证据和分类型要求。
+- **Review**：[`docs/REVIEW_GUIDELINES.md`](docs/REVIEW_GUIDELINES.md) 规定评审流程、评论等级、检查清单与审批含义。
+- **合并**：[`docs/MERGE_CRITERIA.md`](docs/MERGE_CRITERIA.md) 规定 CI、批准矩阵、squash/rebase、单人维护例外、紧急回滚和分支保护目标；[`.github/CODEOWNERS`](.github/CODEOWNERS) 指定维护者。
+- **CI**：[`.github/workflows/ci.yml`](.github/workflows/ci.yml) 使用 Node.js 22、`permissions: contents: read`，运行 `npm test`；无第三方 npm 依赖，不需要 `npm install`。
+- **测试**：`tests/repo-integrity.test.mjs`（契约、工程结构、本地产物可选核验、边界、忽略、凭据/路径扫描）、`tests/docs.test.mjs`（Markdown 与文档同步）、`tests/agent-resources.test.mjs`（上游快照、许可、模板占位符）。
+- **Agent 资源**：`agent/narraleaf-skills/` 为上游原文；`agent/README.md` 是本项目接入说明；`agent/UPSTREAM.json` 是 57 个文件的来源与哈希清单；`scripts/refresh-upstream-manifest.mjs` 只用于有意同步上游后重建清单。MCP 服务器由本机 NarraLeaf Studio 提供，不在仓库内、不随仓库启动。
 
 ## 验证记录
 
-迁移当天（2027-01-01）实际执行：
+### 本轮规范、CI 与 Agent 资源补充（2027-01-01）
 
-| 检查 | 命令或方法 | 结果 |
+实际执行：
+
+- `npm test`（完整本地工作区，Node.js）：26 个测试项，26 通过、0 失败，包含公开静态检查及仅完整工作区可做的私有剧情/素材/翻译/生产包/APK 哈希核对。CI 环境无私有内容时，对应项会显式跳过。
+- `npm run agent:manifest` 与快照 SHA-256：实际重建清单成功（57 个文件），随后 `npm test` 验证每个上游文件的字节数、SHA-256 与 `agent/UPSTREAM.json` 一致；MCP JSON/TOML/Shell 模板均保留占位符，测试全部通过。
+- `git diff --check`、暂存文件清单与 `git ls-files`：本次只新增/更新规范、测试、CI、契约、上游公开 Skill/MCP 模板及说明；无私有素材/剧情/翻译/构建产物或真实令牌。
+- 本地 APK 哈希与产物存在性：与迁移时一致，APK 校验 OK；本轮未重新构建、未启动成品、未做真机测试。
+- GitHub Actions 远端结果不在仓库文档里预写；以对应提交在 GitHub Actions 中的 `repository-checks` 实际结果为准。
+
+### 迁移时验证（2027-01-01）
+
+| 检查 | 方法 | 结果 |
 |---|---|---|
-| 工程 JSON 语法 | 用 Node 的 `JSON.parse` 逐个读取 9 个将入库的 `editor/**/*.json` | 全部通过，输出 `JSON_OK` |
+| 工程 JSON 语法 | Node `JSON.parse` 读取 9 个白名单 `editor/**/*.json` | 全部通过 |
 | APK 哈希 | `(cd dist && sha256sum -c SHA256SUMS)` | `饿殍：余生渡-1.0.0-android.apk: OK` |
-| 产物存在性 | 检查 `dist/饿殍：余生渡-1.0.0-web/`、`dist/win-unpacked/饿殍：余生渡.exe` | 均存在；未启动 |
-| 忽略私有内容 | `git check-ignore -v` 检查 `.nlstudio/session.last`、`.lore/config.toml`、`dist/SHA256SUMS`、`assets/content`、`resources/characters/avatars`、完整 `storydoc.json`、`zh-Hant.json`、`editor/cache/media/support.json` | 全部命中 `.gitignore` 对应规则 |
-| 暂存边界 | `git ls-files` 与暂存差异清单 | 只含白名单工程 JSON、项目清单、规则、许可与文档；无私有路径 |
-| 提交格式 | `git diff --cached --check` | 通过，无空白错误 |
-| 远端落地 | `git ls-remote origin refs/heads/main` 对照本地 `HEAD`，并读取 GitHub 仓库元数据/远端文件树 | 推送后核对：远端最新提交等于本地 `main`，旧 Godot 文件已不在远端树中，描述与主题为迁移后内容，本地 upstream 已设置 |
+| 产物存在性 | 检查 Web 目录与 `dist/win-unpacked/饿殍：余生渡.exe` | 均存在；未启动 |
+| 私有内容忽略 | `git check-ignore -v` 检查 `.nlstudio`、`.lore`、`dist`、`assets`、角色资源、完整剧情、翻译、缓存 | 全部命中 `.gitignore` |
+| 暂存边界 | `git ls-files` 与暂存差异 | 无私有路径；迁移提交保留旧历史为父提交 |
+| 远端落地 | `git ls-remote origin refs/heads/main` 对照本地 `HEAD` | 推送后一致；`main` 跟踪 `origin/main` |
 
 ## 限制与未验证
 
 - 公开仓库不含完整剧情、翻译全文、素材与角色烘焙资源，克隆后不能直接打开成完整可玩/可构建工程；这是有意维持的版权边界。
 - 本次没有在 Studio 中打开工程做预览、没有重新构建任何平台、没有在 Android 真机/模拟器安装 APK、没有启动 Web/Windows 产物，也没有逐路由通关或验证自动存档/全部界面交互。
-- 没有自动化游戏测试或 CI。JSON 可解析、APK 哈希正确、文件存在不等于运行时功能通过。
-- 繁体中文是机器翻译初稿；尚未人工校审。
+- 仓库 CI 只检查公开仓库的静态结构、文档/契约、边界与上游资源；它不能验证游戏玩法、音画、存读档或构建产物可运行。26/26 的仓库测试通过不等于游戏运行通过。
+- 分支保护尚未在 GitHub 启用，CODEOWNER/批准/必需检查目前靠人工遵守；维护者启用后应更新本状态并记录核对结果。
+- 繁体中文是机器翻译初稿，尚未人工校审。
+- 上游 Skill/MCP 快照固定在 `v2.0.5`；Studio 升级后应按 `agent/README.md` 同步并重新生成清单，不能假定旧快照覆盖新版本的接口或设置。
 - 新引擎或项目内容后续变化时，应更新本快照并重新执行验证；历史结果不代表未来版本。

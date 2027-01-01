@@ -24,3 +24,12 @@ Thumbs.db
 *.jks
 *.p12
 *.pem
+
+# 本机 Agent / MCP 配置（可能含访问令牌或本机路径）
+.mcp.json
+/opencode.json
+/.cursor/mcp.json
+/.gemini/settings.json
+*.local.json
+*.local.toml
+*.local.sh
